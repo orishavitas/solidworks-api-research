@@ -1,0 +1,22 @@
+{
+  "name": "solidworks-api-research-scripts",
+  "version": "1.0.0",
+  "description": "Phase management and execution scripts for SolidWorks API Research",
+  "type": "module",
+  "scripts": {
+    "run-phase": "node run-phase.js",
+    "validate-phase": "node validate-phase.js",
+    "promote-phase": "node promote-to-next-phase.js"
+  },
+  "keywords": [
+    "solidworks",
+    "api",
+    "research",
+    "phase-management"
+  ],
+  "author": "SolidWorks API Research Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
