@@ -1,31 +1,44 @@
-# Architecture — solidworks-api-research
+# Architecture: SolidWorks API Research System
 
-## Overview
-- **Preset**: automation
-- **Stack**: (fill in stack)
-- **Core flow**: (link to PRD section)
+## System Overview
+Sequential pipeline with human-in-loop at Phase 2 (NotebookLM processing).
 
-## System boundaries
-- Workflows: Orchestration logic
-- Integrations: External system adapters
-- Shared: Utilities
+## Phase 1: Document Acquisition
+**Agent:** Haiku
+**Inputs:** sources.yaml configuration
+**Outputs:** Raw sources organized by type (official/community/examples)
+**Duration:** 2-4 hours
 
-## Workflow Design
-- Trigger:
-- Steps:
-- Output:
+## Phase 2: NotebookLM Processing
+**Operator:** Human with Sonnet support
+**Inputs:** Phase 1 raw sources
+**Outputs:** 7+ baseline summaries, gap analysis
+**Duration:** 4-8 hours
 
-## Integrations
-- Service A:
-- Service B:
+## Phase 3: Specialist Agents (Parallel)
+**Agents:** 3x Haiku running concurrently
+- API Reference Agent
+- Examples Agent (Cookbook)
+- Workflows Agent
+**Inputs:** Phase 2 baseline summaries
+**Outputs:** Structured documentation by type
+**Duration:** 2-4 hours
 
-## Security & privacy (minimum)
-- Auth approach:
-- Data handling:
+## Phase 4: Integration & QA
+**Agent:** Sonnet
+**Inputs:** All Phase 3 outputs
+**Outputs:** Unified knowledge base with cross-references, validation reports
+**Duration:** 1-2 hours
 
-## Observability (minimum)
-- Logs:
-- Metrics:
+## Data Flow
+```
+sources.yaml → Acquisition → raw-sources/
+raw-sources/ → NotebookLM → baseline-summaries/
+baseline-summaries/ → Specialists → {api-ref, cookbook, workflows}/
+{all outputs} → Integration → knowledge-base/
+```
 
-## Decisions (ADRs)
-- Record material decisions in `adr/` using the template.
+## Model Routing
+- Haiku: Execution (scraping, doc generation)
+- Sonnet: Orchestration (coordination, validation)
+- Opus: Not used (planning already complete)
