@@ -1,0 +1,57 @@
+# Phase 1: Document Acquisition Sources Configuration
+
+official_sources:
+  - name: "SolidWorks API Help Documentation"
+    url: "https://help.solidworks.com/API"
+    type: "web_scrape"
+    priority: "critical"
+    output_format: "html"
+    notes: "Main API reference - use WebFetch"
+
+  - name: "SolidWorks API SDK"
+    url: "https://www.solidworks.com/support/downloads"
+    type: "manual_download"
+    priority: "critical"
+    notes: "May require login - document access steps in acquisition-log.md"
+
+  - name: "SolidWorks API Object Model"
+    search_query: "SolidWorks API object model diagram filetype:pdf"
+    type: "web_search"
+    priority: "high"
+    output_format: "pdf"
+
+community_sources:
+  - name: "Stack Overflow - SolidWorks API"
+    url: "https://stackoverflow.com/questions/tagged/solidworks-api"
+    type: "web_scrape"
+    priority: "medium"
+    limit: 500
+    notes: "Focus on accepted answers and high-vote questions"
+
+  - name: "SolidWorks Forums - API Section"
+    url: "https://forum.solidworks.com/community/api"
+    type: "web_scrape"
+    priority: "medium"
+    notes: "Sticky threads and recent activity"
+
+  - name: "GitHub - SolidWorks API Examples"
+    search_query: "solidworks api automation language:csharp stars:>50"
+    type: "github_search"
+    priority: "high"
+    limit: 50
+    notes: "Clone top repositories to examples/"
+
+code_examples:
+  - name: "Official SDK Examples"
+    source: "From SDK download"
+    priority: "critical"
+
+  - name: "Community Code Snippets"
+    sources: ["Stack Overflow", "GitHub"]
+    priority: "medium"
+
+acquisition_settings:
+  timeout_per_source: 300  # 5 minutes
+  retry_attempts: 3
+  user_agent: "Mozilla/5.0 (Research Bot)"
+  rate_limit_delay: 2  # seconds between requests
