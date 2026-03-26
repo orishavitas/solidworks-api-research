@@ -71,13 +71,14 @@ From the [Phase 3 missing-examples analysis](../../../phase-3-specialists/exampl
 
 ### High Priority (2-6 hours each)
 
-| Recipe | Category | Difficulty | Effort |
+| Recipe | Category | Difficulty | Status |
 |---|---|---|---|
-| Extract Bill of Materials to CSV | assemblies | Intermediate | 2-3 hrs |
-| Document Manager API (metadata without SOLIDWORKS) | document-management | Intermediate | 3-4 hrs |
-| Configuration Management | features | Intermediate | 3-4 hrs |
-| PropertyManager Page (full example) | add-ins | Advanced | 6-8 hrs |
-| Generate Drawing Views | drawings | Advanced | 4-6 hrs |
+| Extract Bill of Materials to CSV | assemblies | Intermediate | ✅ Done |
+| Document Manager API (metadata without SOLIDWORKS) | document-management | Intermediate | ✅ Done |
+| Configuration Management | features | Intermediate | ✅ Done |
+| Mass Properties | features | Basic | ✅ Done |
+| Generate Drawing Views | drawings | Advanced | ✅ Done |
+| PropertyManager Page (full example) | add-ins | Advanced | Planned |
 
 ### Medium Priority (4-10 hours each)
 
