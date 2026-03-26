@@ -1,0 +1,13 @@
+{
+  "name": "SolidWorks API Getting Started",
+  "url": "https://help.solidworks.com/2024/english/api/sldworksapi/Getting_Started_with_the_SOLIDWORKS_API.htm",
+  "fetched_at": "2026-03-23",
+  "status": "failed",
+  "http_status": 403,
+  "error": "Forbidden - likely geofencing or authentication requirement",
+  "notes": "Official SolidWorks getting started guide is not accessible via automated fetch. This is part of the official help system which appears to have access restrictions.",
+  "alternative_sources": [
+    "CodeStack Getting Started Guide: https://www.codestack.net/solidworks-api/getting-started/",
+    "Blue Byte Systems Tutorials"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "GitHub SOLIDWORKS API Examples",
+  "search_queries": [
+    "site:github.com solidworks API csharp automation examples",
+    "site:github.com solidworks API VBA macro examples"
+  ],
+  "fetched_at": "2026-03-23",
+  "status": "success",
+  "notes": "Successfully identified 7 major repositories with 300+ combined stars. Covers C#, VBA, VB.NET implementations.",
+  "repositories_found": 7,
+  "key_repos": [
+    {
+      "name": "codestackdev/solidworks-api-examples",
+      "stars": 304,
+      "language": "C#/VB.NET",
+      "focus": "SwEx Framework examples, eDrawings API"
+    },
+    {
+      "name": "xarial/codestack",
+      "stars": 304,
+      "language": "VBA (79.4%)",
+      "focus": "Comprehensive API/PDM/DM examples"
+    },
+    {
+      "name": "BlueByteSystemsInc/SOLIDWORKSVBAMacros",
+      "stars": 13,
+      "language": "VBA",
+      "focus": "Free VBA macro library"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "SOLIDWORKS Forums - API Discussions",
+  "url": "https://forum.solidworks.com/forum-solidworks/vZdAew1mRX2iycY6QPn9Ww/solidworks-api",
+  "fetched_at": "2026-03-23",
+  "status": "success",
+  "notes": "Mapped 8+ active discussion threads covering API basics, learning resources, getting started, documentation issues, and language recommendations. Community is active with responsive contributors. Key takeaway: VBA recommended for beginners, C#/VB.NET for intermediate/advanced developers."
+}

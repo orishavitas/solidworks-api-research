@@ -1,0 +1,7 @@
+{
+  "name": "Stack Overflow - SolidWorks API Questions",
+  "url": "https://stackoverflow.com/questions/tagged/solidworks-api",
+  "fetched_at": "2026-03-23",
+  "status": "partial",
+  "notes": "Direct fetch from Stack Overflow was blocked (bot protection), but search results confirm active community presence. Expected to contain hundreds of Q&A pairs covering beginner to advanced topics. Recommend manual access for latest answers and code examples."
+}

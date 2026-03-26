@@ -1,0 +1,15 @@
+{
+  "name": "CodeStack SOLIDWORKS API Resource",
+  "url": "https://www.codestack.net/solidworks-api/",
+  "github_url": "https://github.com/xarial/codestack",
+  "fetched_at": "2026-03-23",
+  "status": "success",
+  "notes": "Comprehensive community resource with 300+ stars. Contains VBA, C#, VB.NET examples and tutorials. Primary language: VBA (79.4%). Hosted at codestack.net and maintained by Xarial.",
+  "content_sections": [
+    "Main API overview",
+    "Getting started guide (5 application types)",
+    "Object model explanation",
+    "C# stand-alone application development",
+    ".NET integration best practices"
+  ]
+}

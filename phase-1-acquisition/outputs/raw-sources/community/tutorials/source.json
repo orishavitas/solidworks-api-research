@@ -1,0 +1,41 @@
+{
+  "name": "SOLIDWORKS API Tutorials and Learning Resources",
+  "fetched_at": "2026-03-23",
+  "status": "success",
+  "notes": "Successfully acquired multiple tutorial and learning resources covering VBA, C#, and VB.NET development",
+  "sources": [
+    {
+      "name": "Udemy - SOLIDWORKS API Tutorials for Absolute Beginners",
+      "url": "https://www.udemy.com/course/solidworks-api-tutorials-for-absolute-beginners/",
+      "type": "Video Course",
+      "language": "VBA",
+      "last_updated": "April 2024"
+    },
+    {
+      "name": "CodeStack - Getting Started",
+      "url": "https://www.codestack.net/solidworks-api/getting-started/",
+      "type": "Documentation",
+      "languages": ["VBA", "C#", "VB.NET"]
+    },
+    {
+      "name": "CodeStack - C# Stand-Alone Development",
+      "url": "https://www.codestack.net/solidworks-api/getting-started/stand-alone/connect-csharp/",
+      "type": "Tutorial",
+      "language": "C#"
+    },
+    {
+      "name": "Blue Byte Systems - Programming Language Guide",
+      "url": "https://bluebyte.biz/solidworks/solidworks-programming-language-a-beginners-guide-to-c-vba-and-vb-net/",
+      "type": "Tutorial",
+      "languages": ["C#", "VBA", "VB.NET"]
+    }
+  ],
+  "topics_covered": [
+    "VBA macro development",
+    "C# stand-alone applications",
+    "VB.NET development",
+    "Primary Interop Assemblies (PIA)",
+    "Connection methods (Quick, Active Sessions, ROT)",
+    "Learning path recommendations"
+  ]
+}

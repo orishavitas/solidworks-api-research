@@ -1,0 +1,13 @@
+{
+  "name": "SolidWorks Developer Portal",
+  "url": "https://www.solidworks.com/developer",
+  "fetched_at": "2026-03-23",
+  "status": "failed",
+  "error": "Timeout of 60000ms exceeded",
+  "notes": "SolidWorks Developer Portal did not respond within timeout period. May have server issues, high load, or require specific access patterns.",
+  "alternative_sources": [
+    "CodeStack: https://www.codestack.net (comprehensive alternative)",
+    "GitHub repositories with extensive examples",
+    "Blue Byte Systems resources"
+  ]
+}

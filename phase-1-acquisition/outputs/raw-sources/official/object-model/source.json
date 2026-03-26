@@ -1,0 +1,23 @@
+{
+  "name": "SOLIDWORKS API Object Model Reference",
+  "urls": [
+    "https://help.solidworks.com/2024/english/api/sldworksapiprogguide/GettingStarted/SolidWorks_API_Object_Model_Overview.htm",
+    "https://help.solidworks.com/2022/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks.html"
+  ],
+  "fetched_at": "2026-03-23",
+  "status": "partial",
+  "notes": "Official SolidWorks API help pages returned 403 Forbidden. Content compiled from web search results and community sources documenting object model hierarchy.",
+  "source_types": [
+    "Official help search results",
+    "CAD Booster blog",
+    "CodeStack documentation"
+  ],
+  "content_sections": [
+    "ISldWorks interface (top-level application object)",
+    "IModelDoc2 interface",
+    "Document type hierarchies (IPartDoc, IAssemblyDoc, IDrawingDoc)",
+    "Object model navigation methods",
+    "API size and complexity (458 interfaces)",
+    "Documentation best practices"
+  ]
+}
