@@ -78,7 +78,7 @@ From the [Phase 3 missing-examples analysis](../../../phase-3-specialists/exampl
 | Configuration Management | features | Intermediate | ✅ Done |
 | Mass Properties | features | Basic | ✅ Done |
 | Generate Drawing Views | drawings | Advanced | ✅ Done |
-| PropertyManager Page (full example) | add-ins | Advanced | Planned |
+| PropertyManager Page (full example) | add-ins | Advanced | ✅ Done |
 
 ### Medium Priority (4-10 hours each)
 

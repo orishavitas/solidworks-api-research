@@ -1,6 +1,6 @@
 # Cookbook — Recipe Index
 
-**20 recipes** across 6 categories | C# and VBA examples
+**21 recipes** across 6 categories | C# and VBA examples
 **Last Updated:** 2026-03-26
 
 ---
@@ -29,6 +29,7 @@
 | Add a text note to a drawing | [insert-note-annotation](./drawings/insert-note-annotation.md) | Intermediate |
 | Generate drawing views from 3D model | [generate-drawing-views](./drawings/generate-drawing-views.md) | Advanced |
 | Create a SOLIDWORKS add-in | [basic-addin-skeleton](./add-ins/basic-addin-skeleton.md) | Intermediate |
+| Build a custom PropertyManager page | [property-manager-page](./add-ins/property-manager-page.md) | Advanced |
 | List/switch/create configurations | [configuration-management](./features/configuration-management.md) | Intermediate |
 | Get mass, volume, center of mass | [mass-properties](./features/mass-properties.md) | Basic |
 | Read metadata without SOLIDWORKS | [document-manager-metadata](./document-management/document-manager-metadata.md) | Intermediate |
@@ -95,11 +96,12 @@ All three are **Basic** difficulty and should be done before any other recipe.
 
 ---
 
-### Add-ins (1 recipe)
+### Add-ins (2 recipes)
 
 | Recipe | Difficulty | Language | APIs Used |
 |---|---|---|---|
 | [Basic Add-in Skeleton](./add-ins/basic-addin-skeleton.md) | Intermediate | C# | `ISwAddin`, `ICommandManager`, COM registration |
+| [PropertyManager Page — Full Example](./add-ins/property-manager-page.md) | Advanced | C# | `IPropertyManagerPage2`, `IPropertyManagerPageHandler`, controls, events |
 
 ---
 
@@ -134,9 +136,10 @@ Requires understanding of basic connection and document patterns:
 9. [Insert Note Annotation](./drawings/insert-note-annotation.md)
 10. [Basic Add-in Skeleton](./add-ins/basic-addin-skeleton.md)
 
-### Advanced (1 recipe) — Complex multi-step
+### Advanced (2 recipes) — Complex multi-step
 
 1. [Generate Drawing Views](./drawings/generate-drawing-views.md)
+2. [PropertyManager Page — Full Example](./add-ins/property-manager-page.md)
 
 ---
 
