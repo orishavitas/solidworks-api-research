@@ -125,19 +125,14 @@
 
 | Class | What's Verified | What's Missing |
 |---|---|---|
+| IModelDocExtension | CustomPropertyManager, SelectByID2, CreateMassProperty, display states | Full 300+ member list; validate production signatures against official API Help |
+| IFeatureManager | FeatureExtrusion3, FeatureCut3, InsertSketch2, InsertSetFeatureName, ReorderFeature | Full parameter types; validate against official API Help |
 | IPartDoc | GetBodies | Advanced body manipulation |
-| IDrawingDoc | GetCurrentSheet, InsertNote | Advanced sheet/view operations |
+| IDrawingDoc | GetCurrentSheet, InsertNote, CreateDrawViewFromModelView3, InsertProjectedView3 | Advanced sheet/view operations |
 | ISketch | GetSketchPoints2, entity access | Constraint manipulation |
 | ICommandManager | CreateCommandGroup pattern | Command callback details, icon handling |
-| IPropertyManagerPage2 | Show/close, basic controls | Full control catalog, event handling |
+| IPropertyManagerPage2 | Full control catalog, handler pattern, Part Stamp example | — (now well documented) |
 | EModelView | Open, close, basic export | Display control, markup handling |
-
-### Low Confidence (stub — requires official API reference)
-
-| Class | Gap |
-|---|---|
-| IModelDocExtension | 300+ members; only category overview documented |
-| IFeatureManager | No method detail from baseline sources |
 
 ---
 
@@ -212,5 +207,6 @@ Coverage of top 10 community requests: **6/10 fully covered, 2/10 partially cove
 | Anti-Patterns | HIGH | High | High |
 
 **Overall knowledge base status: PRODUCTION-READY for research and development reference**
+**Last updated: 2026-03-26 (Phase 5)** — 21 cookbook recipes, stubs filled for IModelDocExtension + IFeatureManager, event system documented, PropertyManager Page added.
 
 Limitations: Not a replacement for official SOLIDWORKS API Help documentation. Validate method signatures for production use.
