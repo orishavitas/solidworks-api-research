@@ -75,8 +75,8 @@ Creates a boss/base extrusion feature from the currently active sketch. Returns 
 ```csharp
 IFeature FeatureExtrusion3(
     bool   Sd,                  // True = single direction; False = two directions
-    bool   Flip,                // Flip direction of extrusion
-    bool   Dir,                 // Direction: True = normal to sketch; False = reverse
+    bool   Flip,                // Flip side to cut (cuts only); does not reverse a boss
+    bool   Dir,                 // True = reverse the extrusion direction; False = default
     int    T1,                  // End condition type (direction 1) — swEndConditions_e
     int    T2,                  // End condition type (direction 2) — swEndConditions_e
     double d1,                  // Depth (direction 1) in meters
@@ -95,7 +95,7 @@ IFeature FeatureExtrusion3(
     bool   UseFeatScope,        // Use feature scope
     bool   UseAutoSelect,       // Auto-select bodies in scope
     int    T0,                  // Start condition — swStartConditions_e
-    bool   StartOffset,         // Apply offset to start condition
+    double StartOffset,         // Start offset distance in meters (used with an offset start condition)
     bool   FlipStartOffset      // Flip direction of start offset
 );
 ```

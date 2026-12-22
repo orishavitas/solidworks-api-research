@@ -14,11 +14,12 @@ Do NOT load: whole KB folders, `_shared/method.json` (rules.md summarises it), `
 
 ## Process
 1. Confirm SolidWorks is running with the work copy open. Never start or close SolidWorks.
-2. Copy `_templates/step-program.cs` to `output/<job>/<step>.cs`; fill `RunStep` for this step only.
-3. Run `powershell -File _tools/build.ps1 stages/03_build/output/<job>/<step>.cs`.
-4. Run `stages/03_build/output/<job>/bin/<step>.exe "<work copy full path>" <step> SAVE`; read `<step>.result.json`. The program saves only when its measurement passes and every feature error code is zero, so one run is enough.
-5. If the measurement fails, delete the feature this run created and try the other direction or order. Two failures on the same step: stop and report.
-6. Rerun a step only if it skips features that already exist. Otherwise a rerun duplicates geometry.
+2. Read the recipe named for this step. No recipe named: go back to 02 (or 01 for a Small job); do not search the API from here.
+3. Copy `_templates/step-program.cs` to `output/<job>/<step>.cs`; fill `RunStep` for this step only.
+4. Run `powershell -File _tools/build.ps1 stages/03_build/output/<job>/<step>.cs`.
+5. Run `stages/03_build/output/<job>/bin/<step>.exe "<work copy full path>" <step> SAVE`; read `<step>.result.json`. The program saves only when its measurement passes and every feature error code is zero, so one run is enough.
+6. If the measurement fails, delete the feature this run created and try the other direction or order. Two failures on the same step: stop and report.
+7. Rerun a step only if it skips features that already exist. Otherwise a rerun duplicates geometry.
 
 ## Outputs
 - `<step>.cs`, `<step>.result.json` -> `output/<job>/`

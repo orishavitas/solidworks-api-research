@@ -17,7 +17,7 @@ Job: keep every SolidWorks step safe, measured and reported honestly. Target: So
 ## Build loop (every feature)
 
 1. **Guard:** right file (full path), no open sketch.
-2. **Sketch** geometry from dimensions, each with a datum (end or centre, which surface). Show the reading first; no datum, no build.
+2. **Sketch** geometry from dimensions, each with a datum (end or centre, which surface). Show the reading first; no datum, no build. Driving sketches get relations and named dimensions, and `GetConstrainedStatus()` must read fully constrained before the feature is made.
 3. **Create** the feature, scoped to one body when needed. Name it `<PREFIX>_<What>` (one prefix per file).
 4. **Measure** the result against the intended value (0.01-0.02 mm).
 5. **If wrong,** delete the feature, try the other direction or order, measure again. Do not patch.
@@ -78,11 +78,14 @@ Copy both bodies (`Body2.Copy`), intersect the copies (`Operations2`, `SWBODYINT
 | Old export recipes close documents by title, including ones the user had open | Track what your program opened; otherwise never close |
 | Geometry lands in the wrong place | Sketch coordinates are **sketch space**, not world: transform each model point with `Sketch.ModelToSketchTransform` |
 | `AddDimension2` hangs on a value dialog | Turn `swInputDimValOnCreate` off, restore it afterwards |
+| Extrusion goes the wrong way | In `FeatureExtrusion3`, `Dir` reverses it. `Flip` only flips the side a cut removes (2026-12-22) |
 | Connect helper silently starts a second SolidWorks | Do not use connect fallbacks that create an instance |
 
 ## API lookup order
 
-1. A verified card for the task (`kb/verified/`).
+Only after the model is decided and the step has a recipe entry (`_shared/engineer-method.md`). Look up one named method at a time; never list methods by partial name to find an approach.
+
+1. A verified card for the task (`kb/verified/`). If it covers the step, stop here.
 2. `kb/_index.md` to find the right card.
 3. Only the needed section of that KB card. Unverified cards may not compile: check signatures.
 4. Interop DLL (ground truth for names and parameters) or official API help.

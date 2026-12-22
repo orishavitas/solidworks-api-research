@@ -8,8 +8,8 @@ Claude Code on Ori's PC drives a running SolidWorks 2021 through the COM API wit
 |---|---|
 | `stages/` | the SolidWorks job pipeline, in execution order |
 | `kb/` | API knowledge base (shelf); route through `kb/CONTEXT.md` |
-| `_shared/` | factory: `rules.md` (always load), `method.json`, `sw-environment.md` |
-| `_templates/` | starters: step program, clash check, cards, `dims.json` |
+| `_shared/` | factory: `rules.md` (always load), `engineer-method.md` (what to ask, how to decide the model), `method.json`, `sw-environment.md` |
+| `_templates/` | starters: step program, clash check, cards, `brief.md`, `dims.json` |
 | `_tools/` | `build.ps1`, `compile-check.ps1`, `links.py`, `kb_index.py`, `add_frontmatter.py` |
 | `_meta/` | todo, migration map |
 | `_archive/` | retired: v1 pipeline, SwClaudeReview add-in (code kept as evidence), history. Do not load unless a contract points there |
@@ -27,4 +27,4 @@ Claude Code on Ori's PC drives a running SolidWorks 2021 through the COM API wit
 
 ## Always
 
-Load `_shared/rules.md` before any SolidWorks step. Nothing moves to the next stage until the last one's check passes.
+Load `_shared/rules.md` before any SolidWorks step. Decide the model before looking up any API call: ask for missing sketches, references and sizes first, then name a recipe per step (`_shared/engineer-method.md`). Nothing moves to the next stage until the last one's check passes.

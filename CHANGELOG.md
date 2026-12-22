@@ -1,5 +1,11 @@
 ﻿# Changelog
 
+## 2026-12-22 - Engineer method before API lookup
+
+- Added `_shared/engineer-method.md`: size the job, collect preliminary data (sketches, references, interfaces, sizes, process), decide the model, then name a recipe per step. Added `_templates/brief.md`; stages 01-03, `rules.md` and `AGENTS.md` now require it.
+- First verified card: `kb/verified/centre-rectangle-extrude.md`, from the measured first-live-test run. Added `kb/cookbook/features/dimensioned-block.md` (compiles against interop 29.5.1.1, not yet run in SolidWorks).
+- Corrected the `FeatureExtrusion3` card: `StartOffset` is a double, `Flip` is for cuts only, `Dir` reverses the extrusion.
+
 ## 2026-12-22 - SwClaudeReview add-in retired
 
 - Ori retired the SwClaudeReview add-in: Claude Code driving the running SolidWorks through `stages/` and the solidworks-api-driver skill replaces it. Its tracked source, tests, docs and `docs/plugin ref docs/` moved to `_archive/addin-swclaudereview/`; the code stays as layer C evidence of calls that compile against interop 29.5.
