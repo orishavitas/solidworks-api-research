@@ -206,4 +206,4 @@ foreach (IComponent2 comp in comps) { /* process */ }
 - [Patterns Library](../patterns/patterns-library.md) — reusable code blocks for common patterns
 - [Anti-Patterns](../patterns/anti-patterns.md) — what not to do and why
 - [Workflow Guides](../workflows/index.md) — full workflow architecture for production use
-- [Missing Examples](../meta/gaps-and-next-steps.md) — planned additions to the cookbook
+- [Missing Examples](../_meta/gaps-and-next-steps.md) — planned additions to the cookbook

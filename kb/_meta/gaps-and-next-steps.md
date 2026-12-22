@@ -67,7 +67,7 @@ These classes appear in the sources but were not in scope for Phase 3:
 
 ## Missing Cookbook Recipes
 
-From the [Phase 3 missing-examples analysis](../../../phase-3-specialists/examples/outputs/missing-examples.md):
+From the [Phase 3 missing-examples analysis](../../_archive/pipeline-v1/phase-3-specialists/examples/outputs/missing-examples.md):
 
 ### High Priority (2-6 hours each)
 

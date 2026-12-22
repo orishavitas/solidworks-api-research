@@ -359,7 +359,7 @@ swDoc.EditRebuild3();
 
 - [IModelDoc2](../document-management/IModelDoc2.md) — Document that exposes the `FeatureManager` property
 - [IFeature](./IFeature.md) — Individual feature objects returned by creation methods
-- [ISketchManager](./ISketchManager.md) — Creates sketch geometry; accessed via `FeatureManager.SketchManager`
+- ISketchManager — Creates sketch geometry; accessed via `FeatureManager.SketchManager`
 - [IExtrudeFeatureData2](./IExtrudeFeatureData2.md) — Data object for reading/editing extrusion parameters after creation
 
 ## See Also

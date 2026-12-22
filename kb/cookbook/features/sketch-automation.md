@@ -927,5 +927,5 @@ public void InspectSketchEntities(IModelDoc2 swDoc, string sketchFeatureName)
 - [configuration-management.md](../features/configuration-management.md) — Configuration-driven parametric parts often use sketch automation per configuration
 - [suppress-unsuppress-feature.md](../features/suppress-unsuppress-feature.md) — Suppress sketch-based features per configuration
 - [iterate-feature-tree.md](../features/iterate-feature-tree.md) — Walking the feature tree to find and inspect sketch features
-- [select-entities.md](../selections/select-entities.md) — SelectByID2 patterns used throughout sketch automation
+- select-entities.md — SelectByID2 patterns used throughout sketch automation
 - [batch-export-step.md](../document-management/batch-export-step.md) — Export parametric parts built via sketch automation

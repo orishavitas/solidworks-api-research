@@ -1,0 +1,811 @@
+old_path,new_path,icm_role,referrer_count,referrers,note
+.codex/hooks.json,_archive/tooling/.codex/hooks.json,Dead (tooling),0,,points at graphify-out
+.playwright-mcp/console-2026-03-26T07-28-33-694Z.log,untrack,Dead (run debris),0,,gitignore
+.playwright-mcp/console-2026-03-26T07-30-24-400Z.log,untrack,Dead (run debris),0,,gitignore
+.playwright-mcp/console-2026-03-26T11-57-31-003Z.log,untrack,Dead (run debris),0,,gitignore
+.playwright-mcp/console-2026-03-26T12-14-07-182Z.log,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/.last-port,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/.last-token,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/2014-1793278672/content/apex-design-flow.html,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/2014-1793278672/content/waiting-for-apex-inputs.html,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/2014-1793278672/state/events,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/2014-1793278672/state/server-instance-id,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/2014-1793278672/state/server-stopped,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/2014-1793278672/state/server.pid,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/24512-1778145681.39898/content/report-reader-directions.html,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/24512-1778145681.39898/state/server-info,untrack,Dead (run debris),0,,gitignore
+.superpowers/brainstorm/24512-1778145681.39898/state/server.pid,untrack,Dead (run debris),0,,gitignore
+.superpowers/sdd/2026-11-02-batch-material-assignment/progress.md,untrack,Dead (run debris),0,,gitignore
+AGENTS.md,AGENTS.md,Catalog,4,CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md; sessions/2026-05-07.md,"rewrite as ICM entry (<60 lines, routing only)"
+CHANGELOG.md,CHANGELOG.md,Product (status),7,CODEX_HANDOFF.md; docs/superpowers/plans/2026-11-02-batch-material-assignment.md; phase 1/docs/AGENTS.md; phase 1/handoff/2026-05-05.md …,absorb dated status from CLAUDE.md
+CLAUDE.md,CLAUDE.md,Catalog,1,docs/superpowers/plans/2026-11-02-batch-material-assignment.md,becomes one line: @AGENTS.md; content moves to AGENTS.md/_shared
+CODEX_HANDOFF.md,_archive/CODEX_HANDOFF.md,Dead (history),9,AGENTS.md; docs/superpowers/plans/2026-11-02-batch-material-assignment.md; phase 1/docs/AGENTS.md; phase 1/handoff/2026-05-05.md …,stale; facts move to addin/CONTEXT.md
+CODEX_solidworks_API.md,_archive/CODEX_solidworks_API.md,Dead (history),5,AGENTS.md; phase 1/docs/AGENTS.md; phase 1/docs/CODEX_HANDOFF.md; phase 1/solidworks-plugin/PLAN.md …,
+PLANNING.md,_archive/PLANNING.md,Dead (history),0,,
+README.md,README.md,Catalog,9,CHANGELOG.md; phase 1/docs/CHANGELOG.md; phase-1-acquisition/outputs/README.md; phase-3-specialists/api-reference/outputs/README.md …,rewrite for people; link AGENTS.md
+TODO.md,_meta/todo.md,Product (status),7,CODEX_HANDOFF.md; docs/superpowers/plans/2026-11-02-batch-material-assignment.md; phase 1/docs/AGENTS.md; phase 1/handoff/2026-05-05.md …,split KB vs add-in items
+agentos.json,_archive/pipeline-v1/agentos.json,Dead (pipeline),0,,unfilled template
+docs/Architecture.md,_archive/pipeline-v1/docs/Architecture.md,Dead (pipeline),3,docs/agent.md; integrations/agent.md; workflows/agent.md,v1 PRD/plan docs
+docs/Knowledge-Base-Schema.md,_archive/pipeline-v1/docs/Knowledge-Base-Schema.md,Dead (pipeline),0,,v1 PRD/plan docs
+docs/PRD.md,_archive/pipeline-v1/docs/PRD.md,Dead (pipeline),2,docs/agent.md; workflows/agent.md,v1 PRD/plan docs
+docs/Research-Plan.md,_archive/pipeline-v1/docs/Research-Plan.md,Dead (pipeline),0,,v1 PRD/plan docs
+docs/Roadmap.md,_archive/pipeline-v1/docs/Roadmap.md,Dead (pipeline),1,docs/agent.md,v1 PRD/plan docs
+docs/agent.md,_archive/pipeline-v1/docs/agent.md,Dead (pipeline),0,,v1 PRD/plan docs
+docs/ollama-local-agent-setup.html,addin/docs/ollama-local-agent-setup.html,Factory (add-in),1,CHANGELOG.md,add-in reference material
+docs/plugin ref docs/Apex ipad air 13 spec- 080725.pdf,addin/docs/plugin ref docs/Apex ipad air 13 spec- 080725.pdf,Factory (add-in),0,,add-in reference material
+docs/plugin ref docs/CL a3 new logo.slddrt,addin/docs/plugin ref docs/CL a3 new logo.slddrt,Factory (add-in),0,,add-in reference material
+docs/plugin ref docs/ISO-compulocks_barlow.sldstd,addin/docs/plugin ref docs/ISO-compulocks_barlow.sldstd,Factory (add-in),0,,add-in reference material
+docs/plugin ref docs/spec sheet 02.26.slddrt,addin/docs/plugin ref docs/spec sheet 02.26.slddrt,Factory (add-in),6,CHANGELOG.md; CODEX_HANDOFF.md; TODO.md; solidworks-plugin/SwClaudeReview.Tests/Program.cs …,add-in reference material
+docs/superpowers/plans/2026-11-02-batch-material-assignment.md,addin/docs/superpowers/plans/2026-11-02-batch-material-assignment.md,Factory (add-in),1,.superpowers/sdd/2026-11-02-batch-material-assignment/progress.md,add-in reference material
+docs/superpowers/specs/2026-11-02-batch-material-assignment-design.md,addin/docs/superpowers/specs/2026-11-02-batch-material-assignment-design.md,Factory (add-in),1,docs/superpowers/plans/2026-11-02-batch-material-assignment.md,add-in reference material
+docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md,addin/docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md,Factory (add-in),0,,add-in reference material
+graphify-out/.graphify_labels.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/.graphify_root,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/GRAPH_REPORT.md,untrack,Dead (generated),3,.codex/hooks.json; AGENTS.md; sessions/2026-05-07.md,regenerate on demand; gitignore
+graphify-out/cache/007bb4133e7a6e8c9f4bc5bb479fef276826f16060d097198b512167a00e0974.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/02c5444136a1b06ca8acd6758eb96e566c56b14686184167f8281f82d8f634cb.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/0a09bd4ca5da3934a7f0a5fd98e27d6acdd2c7099b6f7785d5cac21379d7384d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/0ad56e66a46d66602b3bd567742460b3db894b7bddb902f5b9bcc22fa0067f80.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/0e8cf1248be95a4374cb8ccfaf1d95546df56eadcec57a65f9841fc3a2f82677.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/1008afd34d537dc14e6f9a7b0cb32248459d14788221a68b4b2ee338f27a628a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/176afd1a6ad1ac7b778fc558dcc323b0a44133df20bdc23c37e922c7ce52b09b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/1877f1647ca6a67c7621bc39d5c8c3fa5914fabb117eac538c7ebdb8e5976a87.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/18ef8a44ca359610bf9c91bd5a70d94844c422af91c41dc4ba2acf11eed79121.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/18f91c984a12076a2c6464dd24f85df7518aa269a0c54ed0d80e804cefd460bc.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/19eabc33fc503580dd4f01ba305d90dc7325bf02aa0435f3f25da3a845a6de15.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/1a56fae40b7c2a6f1fbe31a689b7787428e8e53bd0b120b14dd1ef51c6fdfcfc.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/221ee01799134f3718762fa6fa81edc791916d8ba095a4900e55e729c2537670.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/2544cb2d16f74cf8fd01fc55cfe465801bd9541b56fd8dbe9f14132ab96215bf.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/2731fb6249ad852c4b0ed96cb5e8a7547f05264f0bafa946763c916c159c9ce4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/2af44b07ea1c63a2371576c54582c07c72ae02e4f48b029387c332bc46d80266.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/3db2db49ac3db1b67fb75e322fa9986e7c705be5e128dcd0f04f2a4924541398.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/3e3a302c3c9705bea0e052c40ee7776294c46490a05b5aa022f033ecb19aedf7.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/452296c33f6613719aedd01f40b14d305548092641f06f7b4878f953825d2f0d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/47303cab60af702e91cf549d273f175c0f3f919529f5ca6b5b04f5d17132cf83.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/4f23aef8954beb0f890c7e888def9b1ce8d4f913a8bb140741857d767f25c924.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/561901c70cdc0ba336552621f6e157a52c5006fe6cf02893f39c7b18cf420d0c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/5e707f8c99b75d49e885fc565d68af40fb7cf2d9bf952b764f60febdc278b2eb.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/666d72de28142ee64b5bd3890131e5b2ac3ca4a1b740fbebf0e413ee7afe895f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/6d6942627ac30b8026baae7f1caa300f2324fac6603eb1048c280232c8457d98.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/6f1bd218bf69f8b33c2016ee35d806b2f72cc811fd212991cca1a704c1648085.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/7d75d2c4083801a552a8ca7e09f003bac14a8753be6d2beae340a25a42b62156.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/843861955ae5b2ceae82d582d1860dc5ce5380ef4c92e830e62323dd9ee15519.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/8a36529f3516b60cc22ade2dd3c5ff4826438bc6ce979cb3f61bd8e876379686.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/8e04c6a85a85b69d75880f3e78d9ca8cec1c6ef3e86341f42a0fe67c443de857.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/8e794a5ca593d514f8dd8ae0b03f9d2cf19f33c23a6198498221fa538f895658.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/9625791e0a3a0ec1e3229b71b29a78057a48e7d52f7c909f44533f1ce27f5d41.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/9a1540f4380708e7456601d429ae7137a585dabc108463c3a485693e27e28385.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/9af3611145a01dc9afaf93fc5de9be665f14578fe5e413abfdc82fe50dc47884.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/9dc03b6e1f9bb2ea4c8d6414ec2fec18d829117cecb5cdfb0cd712fc76ad76e3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/a6528c98fee1fcf2777e7cb1710d93c53b218845b5cf16d73f60f43e85a68069.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/a7eb76b5be20bca7493c5c13224f845fa665782c8b213782727c9cf04297ba0d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/aa9697ae27681a79faae30aeaddc4843483493b82f4058b232ab5ff4f12f63d5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/acc15dde9ab7544c0ef03a366c30d288ab44c3385ab4b90719ceb84b2e2d2941.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/af93fd7a01df25b19ee8d85b3e13435f69af4e2051c4e40dde5f4e88b774502b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0015f92108a85e2aca278d7c9b0d844b815e6de888c6e7acba7b4ce05050139b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0031c9ac9e3bb50a5ba49253f12ac2c0a66c0417243796b60cbe5b08ee70be50.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/003b8566a3e77e86a1e0dac9921c54c97a1d0f4949ceba993a0afa1d4e49f040.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/005efc84c9e84d0948401517366c2a7d958d83949c4acb6028930117df5a5488.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/026a342f6028f5c7f6ce40a9ac868b2f05d0aed433c9e22b9b1bcec1fe2dd395.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/02df9c84e6a190a63619fe596df237635b6d4d2d2b25f89362aeacaf86c10ba4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/02f95eeb5f9eff20ed6c83ed115f97ae1f8029e4891094b9584a9be9b2e0157b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/036bafc945c89e09f817dc6551f157711bb78b4bca9aeba1e87f6ebb72bda571.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/036fe8b6dfbe39dee8c19262fe8b082adcddc220202c4626cea1b4a96de092d0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/03caec67df389a3a3029affbb60902822de611bdea5ebf52d028416348a27012.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/04618f779f8345d67b5526161df9e188512a8e22d3a5f39ed37931312940a607.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0462744fae6b8fbe06ff7dbdffd10a7e99c013c125080af1617e619294d74e45.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/046e93263abfe2777b2d1cdccbc2bdc43bcf62007d77ee6651ad519483b1ff0f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/04c2f73b45887e41fc48fba15513d1d7940ff25737526e376d6fc7a8d223e80b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/04c3dee432810c929eb360d12fb3888ee361ae789c6d4572cf0fd55b3b583ce5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/057538bf9e89bdf3c5d1927066c27039b2cf44224faf96d746129c1359ec9b36.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/06e7adfbbf0d97fed36bf9d9a13b57201c2e108a4c38a21b89db6cd8714ecff3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/07c40ada4a7ead734cd97ac9fe7e77871611158283b65433e3f51aac906396e8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/082e9149a7308171e9ba74eb3b0d01ffbd0130d4d3eb045b81b771a269b9df25.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/08f9b733d40335453f540382248abe2e930b4a26e8029118796a4a58f2096066.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0a2bd1d92c1928ba2072337b76f61a902e8203822a1463222ed2f53390c65335.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0b221be92966dfd68d2947f941cd8518f56a3bc7973f689761e370c708bc5a96.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0bdc8a7e2bc24c30558018e082ae181d36aa046e20194312d993ae93e2def966.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0cbe8ae56aea17e362567d455ded09246351f9cc61b1e480ef8548b7cfdf10f4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0d872369d36de5946517ec8923ea2985020f440e46f3c51e6a62c48bf01cd6d1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0e1c12690eff359de8be31617637ac5e97c41c02ee869b572679517c3c82d3b8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0f79231d53b3fb49b8c1c8269a9e97827e457932774ab1bb20e73fef72ff411a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/0fe18e1b207252f88ca417bf41d653bfa2c6def82f1f7bcea52557102d12b0ae.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1005f0e895231c03f3d3fd2745ace671df2267a64584b2b186b37ce76645ccb1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/116b24d01878a20d6729a743e2cf27f3f9d0b1ff3b7ad72e96aa65a12d673be8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1170d5a0524a25667c2874f27737b151065c0f62e39df35d42be8b88667f9d94.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/11770a07fa11b81cd0f5a9fb7c79169fad6eb223880b3d3c407f249a4a06f49a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1187597a52a5a5e018a2a38ecab8727e4318e782197b998d51dcd939b379882d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/11d4859dc4a443dd617384ec61be336e4f86616773f2960410c382d18bae1234.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/124cb9194472f660b5bb651ca95b29fa6b56fe7bb71853ecee17dea14dd8c9c8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/12b2262db340624e1fc03821dcc6cd69d0872bde420e62aee891883a1011cb88.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/143fb8f4d11cd80bd4b21b99da505c56cbc495e7708afc67b48ae8526d547c99.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/145cf55691eede91cb8d9e28380b2b3a11333cb4b5ffaeebd266aa2de51434c7.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1472d68424a2bc0035dd32753a8bb926227bc75095ee400c8c9266ab1b993fd9.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/17b74131793beba1ecb2eee256140d9a6e718953494a4bcf195c84ab20dd8313.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/17cbc069e942d8cae944505f5539fab1568e1618f0c1d5ec5fc9dfa40cc198a3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/191343d3c6fe248ddd9a91c5e81b5d458a468a32d3b6803a474cfc864734dcbe.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/199c6cd93a2dffdb8f7c4d653fa5bf2a8aa6c70102edb930c63da15a3f4a3e5d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/19c39dc46e813168abba39f2d44ae3a73361c47cdcc7396d566f135299bba056.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1a7c0cd4c3125c29ca5f568677a934bad8519a31d64797fec71279f9f75c2d83.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1b32ce6998fa278a914ee1cf01c8a99db861a819c4691edab58f80dc8411181b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1b9d9e3ea44aa3a8ec573778e88c3566c5886bb9037e7211f498558a6cd6cfdb.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1d22b89943817d0bff75a825be0e06db4e04bf3e8ab8d28c5cef7a9806e96304.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1d9434cfa6b23bceb651b6280d298a54fd478e4a07bdd42a7db258e6a2535c6b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1ea8306f3474030347efc8b6013b0ba1185edd1f7905b26a2cad1deee1a35f7e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/1ef0a1528227b794d8395ffc8ff1a69b10e55e65e07e704cd1d7244caf28a947.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/217fdf636d16eb7267de5b3d547612411c1f3b8e37dd461632627de38562dbad.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/224f665f3879762ac5c03126f51b770b3b54a8954f465d4318bc2cb10a0d6b07.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2450bd1104642e52342754516f2332a798b71c12fde9390c24a937227b8871e3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/250a41eb967e01b645e58829d2b4b4b666bfc30895eee8201264f6238c938567.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/25108cbbbca425c33f12bce90ee9f4c62a581fe53e4ef4e2468d4da5c18a5e85.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/25653b9767c28e9fecf8f164a9bd30b5a4dddca0fe6e6bfcfef8049c86a05d8d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/26332b448cef823b73e856a7842d367d76a28d8f02b44665dd1dde81839ad059.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/28bd5e7f0477c78e962bdabc64a172b4d9cdd4fb29e260bed8dcd99c9f5e668c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/28edbea1b7a078d2f43c546cc39dc70170eb595aac16797e58bfcdb267d68a73.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/29174865a976fb9a3dbb310d1b67cca355a1f2bef2d4f2e63bd6477751ba5c32.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2974a8680bc8d7bee6ddd2e0d55f0d77e5eb8679d041212ca91b1946fb5bffd8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/29e2a13240760ff200e3fd4c995ae6b40d0dad3116091d30be5018aedb4595ca.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2b3ba6a05cbe4485310a6a980627b6765020ce109a4770f70305758eafccb16c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2bb33f2d2bc25fd0096ae93afea617633edefbec694eb0d75c018bebe8b48ae0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2bd49ebcb4927df74e95897a6e32ba6cf4e5ddda7a6e5739b576eaf094c9df52.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2be994bc876fa61e602de01c91f867a8ed66218ddd70c01a14e7992b8c3506a9.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2d5f3d7cf4e0affb8beda35a4d7180259ee8615fdc06e9f1459ec213c5d74f85.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2d96cc8f692cd7c1d97e021a72123698f6b7d9f04c10b81ee72161a520b396a2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/2fd45cdc37510d5f8e31909ea83543dd37e233f3787b1f38a332d092983a35bf.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3000fec8b03143a0ed43ffbd658979fcb9e5fb92ddd9b745bcdd646749ea662a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/30430e3a8883a0651a0c717e461139e00890fa9dc1c30a3e2914bd8d1fd7ce85.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3087b457004e75c294755af729b7b7a738225bee62220bd9057563649894c9e8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/30d5d2347343d8e060b4ccb962ec52b54701ee4acaa2f1c29196dc5f03723166.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/30e0b0e282015af04b91181a6350c3a45c368dca51bc4eae61d89bfdc71e4d00.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/30ebbf17f58cf58929ee214beb510eeaaa206e23e9c21c7771e6e12ec31b6511.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/313bfd1d9a99d6fee9cc744b59004c18edff79702056ea1fb7a138d9fa29cd24.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/31502a86f61322c1360e4ca2dae9a1f3ee749347dead1e1b2ab635deefd78f8f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/31b70468b634d20cc8eea52fac16f6ef46168620b11d18221aa1bf7479ed8e1d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/31b75100dd85ae8eb01aa3f03f5ec529c3984bc81e1994262c51e79d0faa35c2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/31c9c0f401fcf428ffb7ad639fbcc07a0af060bfb32befb2a61cd6d182b71498.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3228427632304deb071a4d3a12e2b01bdc70f7f723f0d282eb9c95d1f8dd9c31.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/32c8430abf26cdbeb9ce14b52742a991c1453f72f59785bb3d2999137d88cf27.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3311d50e9222741f01c7344cedba46ca697bc6292121fbc31057a2f1764a25db.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/33394e9cff8f82ca53f6c29fc8ba836c4dcb61b495d84322d237455bd4a84d53.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/333c1f744aef994f958a4df21bb732ce9ac5959004c52f2d2b8a07088cf0be97.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/334aef1e89cf873b1a44ee0cf0eb78393103f176decca5de3f969ca0e75cd67b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/33a5736a40a7bb0a2b404a9a30a8ad35cb5be4a4f7a0810b1afef4fe20545f03.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/33ac43707e1b3a7f4361dd0b83ff636b4b6fe60de4486c23b1921b53b2da0e69.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3550beb4fbf5b2697aae7fe77e58880df99fca9c5127014705036b7657abfd4a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/35f1d18d3ec97b8fca7af8cb5a95a854b7be8f2fe190c06734da2d83c129091c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/364f2d991b8634d20e3ceb0b328c90031d3b51069c933d8cf3f5be4807708a17.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/37a052d47a173a4d49063af3a018777b34331ce25d77ba1e4a6c5d2f25897b26.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/387d3235fb22e05885405b46a7b210cb6c422ffc120d761821f522ee88016f29.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/39dca85465517a73693ed86987e32294c87b8abe6f4042e14bfd9117c2152763.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3ab7fa4834921453bc2a4d50955d42da6abeec1ba76f679c09b0251f8cbd7f6c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3bddbed6c3dbc68820f59b88e15c91e8d499aa00d3fa95190b066c8a7a483d0a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3c8695c81e588f7fe79f3d940c89ba0b45b25ed67e25aed7a3fe58c4700cf6e8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3ceaa942da29a6e74e5851d4a8a3d05400ba6985b75ce9436e530b2d91bf6a14.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3e8972b098eb86d814b7266df0c7ca6a59fe2a2dcbd29914d2d6ccbdce07d0f1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/3ea41de77ba35b2eb5bbb91634e5bdcccdc9458f69e65cc3e212eb379ba1408a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/403b09eea781c24cbf00d0104fd8ecc9e4fdb9c4306341bc67298a068aca6622.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/406579ccb9c94bd19680c9cfb75f0742e92efb22ccde738e306ede1323487f99.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4076cc8856f84d188a7fdb63a186c71bb985a6f8d582f2b187e5cbbf3eb4606b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/420749ae9edb4b3bcac8cd2879c31261543a0787c38892986d0c1ca4ca3dbfc6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4355bd5e7ab8657bc56a7e85f0a4d0fac7e0ca3941a49e1f98f43626ed40bb09.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/44ee515de5459791b43cf30b3202b5b4e809e6dff61495b2a1db5393d817d678.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/455f284d54ab68a0f2030f246926ce1a19638fd9186afdcb87a9a622530f6677.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/464aea77a6d386f18ad41ea71d7ae9ab5f523178c3a07bc270057b7718c65ded.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/47408711bd65a915f26626d6d5436907b03b57ab6dd6e7d9d92fb1f1914addfb.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/47b4284c08a70b7766a764f494cba85382e99268cc4e4867ce4f6d923e43b501.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/47b6dff30da07ecb7e91aace4fe55795ce9b47244fd637b43bf7fbe7b5a33651.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/497d74885b3b2a3acc1785196b65a67bfa6051e178779b351013cf54c6f3013e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4a38101867addffae7775a838b29b8b95c518c75e30624136a051db5f6790e1a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4a8523e3602cf771f331c141dec2e80c399caa4391deccc3836e7112d64fee29.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4aed07b8c5193e95e677f11bb3cb5afc67a81a86ff581ca5a16b38db55f345e6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4afea5fc65702d5738b000d890f0bc1227e6ebdf6eacdd8ed5e9faa0ab64b1e4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4b14a9292b7101ce77b7fd7da74290d651a07fd0933a4a4581eb5777ebed31b9.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4ca42efcb4502c122ee6744270e392e83a2421c6e30e0706d2069ec562cd6f9d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4cc4a76230b8c124a2406783e65375f09fb4def43315163dc97b59e2a09d43f3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4cec08c596d0b7114a048787da5010be95718f7833681e7c42969b0c7bc03a64.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4e9a5587b8af0bec094a1044c65db0d7bfc542d76af223c0d709fd91df10bf0b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4ea921490d9b52c3ae01b9aa898bb750e02398457409013d94e9ab174448acc6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4f22f62c34c60968dc7699ffede6533e5042cb0bd044767b9e72dfd9be12369e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/4fab2159ece27c6dc20191e840a831b63da659efadd81e53ec73a9ae15658fbc.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/504875d677c2dc1c8ea33f49b66ea2890055602fd8c85c6be01fedbfbe68155c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/50a95e399d272bc35f48503af4aa4b6c0f1768895781a44eab2c8cc3505aa5e8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/50c72c1c6f0e90787247427c489400666349808335034e699ca9406943b80dd3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/51c5f24daed85d630321acaf31eb1ef63ca5724a249d3d9374ad482404a6ac6c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5254100989f9045fd920f65942875eff680a6b497e0ae2acd81ffd0651a739b5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/526e450ab89f7c72a48da2fd081ac2c644edf33f92af5bda82adf440e872931d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/52c143ad6860fd1f7543993f649cdb2fbe576cf18b7b6c6a88d6de29a7cd831a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/52ebbc4ac6fbb7ee01a3e07f2e4f3a4113504b6aa62bbb406ba64d317a5963e2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5331559e15444063b18d9b44059cce114de2c9cffdaca4979d08cf9883e98f7c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/53c882762b9fa8caa97e927dab237bb6aff15b2783c2fcdaec059962cbdd7f0a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5467d361867e9d95d0d2ace1bc6f3bea47f9e9f7bba273063f53c4e9ba161239.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/551fbe9f670d666d3b23335299ccb11d8a25d02493680964adefcb1a16f2745d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/55212befb07b9ac45127834583351b3cf5e9ef98fb0e2592c884e21b655e8758.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5595cec5e8a0f62b4164f9e30388006e165d496387b25aaefbf275aabced9521.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5611b0058baf797af7449e742978f163c565ed234e2f0bc9af48ff022d7867e0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/56bb249bf7dafc8e6e2b23cdcd095815fc9d43577ad6a8448a73581c91e14ea5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/56e5328e4d9e3eb720b253149a3f995957a21601378c02625f4962381e593c78.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/57910f3fdc0859a195881b851334d386d86ef0c1dd6a58420462abc223a78d9e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5793067dda0961793693453862dcd7034cd739a8303c6cd2833dbeae09e82f06.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/587ef5c54c28a96d843ec6d53e937611abc035669b9a5d2fd33c6ebd47fdfd31.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/596a766b1bdafe3c40e17d2d157ba4947f6d8a614acec301dc64392e60516731.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/59b4b502504fb2fb26fb816e807807abc42f2a868786473c0eef79ded1355c83.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5a3b27672b6b5333edc43721d85e5ad699749617c3f7207f3067dd1ad359145f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5ae38ce4cdf25414da1fe1854b58d8600450b4236d60bae523eae0c4847520e1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5c0aab28e4b26fcb2581190496f57869967a2bf1e7885cd914231b616986e4ae.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5cdd8378608a1a096408432fa7d45114f3540f84ea4e3957193c00cdf199083a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5d68c99709acc5f0a8fe9669b5e672889be6f15c31d7fcaf66450d0e3a26988c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5d756cb18bc161d2c531e9c4620d4e3ea160d339f8d96a3a0a649ff633a6457e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5da3e32c842d450c562885a4bd5482ea96334bb79b713ab3a45e02c455d595bd.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5da60b47c703d78e4577ab1e64fdae99c4a4d624f2ba1e358060047c957a9b19.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5f0674abf0a7f3f03d11e8e97e79c4508a11dfc5b8efd9a4c510821ce16c8113.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5f0bdd769a61206d794c8b145470e5dc5b371a92c8a1fb980c8c91e8ca6250e3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5f23500ef842a984703db942b99fd3f4673b42fc56aad64df945fa1e91b2478a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5f37f7506e59326883c9ba40c9d22f8f78e504eb7658f4ca1495204f7ed452f1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/5ff153178d6ccf9d61fff3f1aeb265ed540df65ea7b301fcad14b8a2c478a787.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/60055811715748d58051efe95b9a523914c425d86fc7689a71f279b7dbc28d74.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/60f3941dd78de2bc870d392cec5204fef71d0ad4096469c72998bfe02a48f88e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/61908f07ee9659ceb15f3a65590011f40b46a83d0ba3930ac921d1c73f49ab51.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/625aa3c647e3f401f8a3199c0ce55046f5c60723531e391b8292cab3f0ceb833.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/62ce9d64d02b70e178250e534a14af658692607e8c8c6dff1638c39f753ba9ef.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/63d0b66b210275f57723c6d999059d54d91618b17c8828b69840d923a3a13fc7.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/63e0f5511d9f6cf53604766855393d84e7ad742be6e890b1c8886ab71baca7d8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/63f47c6a89ade401fb81970f0e6b2156e2495444c5458d5b1c48f0bf05f7b24d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6503016af22a273181e3589bdf6cb9219c7b268c7b4505923bf15ede5a7bc829.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6685e7ba1778a6a1d1de4388b997ed3a1539b9082ccd7110cbc3b51c63f6d5a7.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6740a10ff1c4bf93840091269220317debe435d60df470cd01effbaa89f0ba4b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/68f67c669c6385da2fa7628610c773b29c26a993608333cfc717a7c6ad35364e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/698f768c37d1256c1981fd6ceb63f74ad7882ddddc749fc62c6290fa426a0af6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6a3ecc6ce9931766ca331525b67055765fdf8c1cfda355c86758b1f5929939b2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6b2d1668b28c4260cd9eb35d859786cad9293ab59a948bf3e1a49f253275a1ac.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6c68e50a02a7d67bf5be64e66571a71d800f61f38f38e0d67559e749178ef0bb.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6d19f8985aea5f552a85332e143d4d687736f6323dcb189bc13d380470ad5584.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6d578b744776fe37d5f7fc6ef17165b6ba7155e7d3d65b5d0a09d06beb669919.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6e94110683b4c2ff701fa6f4d4655004dfe5141bb5dc20945c506dcf6e4b1e47.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6f37f83a99b3bf2f28c2859436c744236dd578b11018709dfc48bcdbbb922230.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6f6acb5a95bd933bc2141a61eff31028b58c9bb0116cc8bb2d48e397f8076b87.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/6ff3061c290f2ab8d31eefd571db3338979327f33abb9957cbfd2e9b7a676b61.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/704f9b18071b611dae83b2ec312edc03e5a6aae59bbb55a576d450b0387f5e9c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/70915e5c143babb0ef68348d985ce6bbd61e2bc4f6c02bff46bcb665b66ea10e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/70c4f144771f961b909888edbffab323a27cfac3bd1e7c18c59632376eff5a5e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/721ecf02d13c0cbc9cd6b2bdb24117e3bf6aa130bf329c83853f37431385ec8a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/72f997691a0c58886e69afb101792ba5da091c7183af372a960a04742adad1c2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/73403a9a65b3e520e944566892ee8a0f9ad282eb81b03ebc655816660b60b65c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/73c425d1081c5f0914848a5a7149e8c7513ee19c0d52228c7e2b80194f9723d9.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/753e47703cdc477a5e501f89e658ac949c200374f33cb56e75ce30a72c8116fa.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/75615b2b18ed18e62909c2f16c43b0b5e7af629ac372f67448c7b5a34ed85b0b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/758332c358e5b95ea7f5025ca688d18473c60a29a464ae992fffd7f957b67292.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/75a8dc60b77c4afd1c44cfa5cf4d4e77df41b2573ab955442c388292ea0e76f7.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/75e3b2675f6ad83ed18dd1bc33d4fadcba37a2ee8214a4637d152ee976939f48.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/78b3e62f43742c220ba66c42c514d3ffc939edb89e086d9ce3e65ced1f9d068a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/790d65d1b4ea11875dd9d36af802c07440ede749f2274bdb2c754c360897829f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/79122e14db39302d41c40a73266aa9ec5dff57dd5c1f4cc68eb2f5f329093841.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7948796d2a4b30c077b67028e7b62e4640124486f46f54f797618382b51b0081.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/79adf3b25cda0079d7d55078db620e455bb866b0f819c86d81ed98d6d9f01391.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/79fa6a2876af3d96d705ab37603283da38583463bba51ea0f25640ee8c6f2982.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7bc488b4d034a00a3c53bda2b9ec3cb5d8052c0a4c302ae962e1e5986df220ef.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7c3945b3a5355ce91b7cc9062ed750d053abdb9feb3ca7d846b9289add0ad066.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7d49fd4bce1ceb886bab7ff66970f41fc7b30400a59b3a4fecd939d6a7314ec2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7fb6d2c854623fc0631ab2a282e8a3eaccdd96308000e53a9914d9b4fcb72f76.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7fc7e6c250ac6ad953b04356a825de2a28e59d5c76c8e85101c1a3231c51cf15.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7fd36c427e6af8655434b7561f517b9768cd96739c922e989603014d5119d9a4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7fe41cfcfebc47109ae1b597729d7523790b0846902bc0f1d971ba2eaa80fd50.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/7fffa75c15a02f4a912296e572f30299256b84c3fe893ef263187304cd0e0a86.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/80a7a5d4dab9a45ad4d65f5ca50384bccac5058cf7ed68f04106f8910b803b0d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/80d6d392af0fddee18061e176749bfa5469591ccfdbddf5d00ca1959b098f2d5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/816a08f160a0471d7939a5a0f466cf04a18d3e3ce7b10e30fd5ace4ef1856304.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/831b3a25b1db54642d9479951da5dc3ca2c3f4acbc289bf78fc583d06b0be0ef.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/83311a85a211a20cfd24586f7f889b8a0af20256de04656d02218dd944e6c533.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/83712ef176ddf5953cb43e2f772cff5c66b08826f3a1a6c1b53c5d70740b6be3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/83894c95e6fc1aff1a6d70eea454999f8776899a74fa300770b88603186cbb3d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/84254e2c4c63e8883a55e8765405e3f6a23bb2a5d14f64c15b4dcb1a755842ce.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/8451e765490f02e7ecf861fab43bb10c68fa16dec7fe9abeb56ab75b833b6fa2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/848b493a5e252df77beb9c36dd759f0545437bcbf85a46fb96edb4279dd85d94.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/85b2a2230279c0ca59adebe2ae472e4f4e592700a4e11b14737cb7200a3451f1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/85fbc1da5f4fd14c7364098b910edf6f381b7c1bd553abf82e9f0f955395fef2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/88f8f6bf95ed527490377a0e5b113afce5e6a928242efac2b56aa5368b682b05.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/895bf8a8aa133b599c593ca71ceae34f1fd1d5a9e02ad533e5655c72b2bc2e4b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/899d4407b2facdcbf5b6d33b6024e579470f8c884149a5da65016facb880f5d2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/8e4098a6371519ff6386161572f42edd3365ff018316b489ac184d99a01d5515.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/8e6ee86c14dcb4b135d3ac83da1a58dcc45c1ae294ee7b27540479c188e26e19.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/8ecad3f56580efd5d8e66d03c2277580c00e3ebaa783266ffccf0de54c4d34b8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/8f4b1abc01efe852198e781431b4aa07f87c0a3edf222b39ac8b406006bfadd9.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/8f92842036909e09b2e736718727f402bb81c187c9e2761d0f18585138a05574.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9026cf7bca3f9971048263e6c3b2a3f6a652d4efd42bf1738f0b416345af768d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/904d285636c0ef26194b767b5f6d84505c56728846af2fda18b7c00742ec2891.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/90587a4a5bb4bd8aad128cdc2d62d1a3c0ad8fb56ab9cd0f3523f98866d47697.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/90836fa2ba5999c025283f232d8573b01d723dfd4d7e65ed1284945157dd3966.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/912ea8a5afb91e32dbaab2146221d94ff611b9f5950751238849f58e9f00fc63.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/914de9a34d94683dc0d0d4dd152d0e845138116eb6b725890f21fddde2b49b30.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/916b45e79abc84938b80dbf25814af760c91a1ca76f2ce1f1965d28cb7b1cad8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/923252236d8b5063b4e2b5b9b73628a6bbadc1ab564413730e7a5d9493f44f6f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9235ece18e725ba9fd5d40b988472a7479caf268f408245bcb44c8447faf3a3a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/92f031bff13d6c1d0e3c8db984349c9a181b02237a5f949ca3e4d7b80a6390ab.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9470f4363c51b03a396f98f340a34194f47be3471d2cfe36779aacda2b2661ba.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/95a6b48007f96db73b94308b036cec13b4fe4f3e535c1a798434c3952ff2d54d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/96cb6e0e18eb62396727277536da7184df49e75e3511232eaa796bc5ba203866.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9782de9bdb177913394cad4ee48f7e9e71d1bd6a40ba51964681d0dae57ba190.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/98620c3178d8a5c618531ebbcbdb1ccb63748c7ffef9be02f56b545f7ada6b30.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/987b406be5c6a5b617904c84b6604a8dcde808113353cb764c7fd27a6b5fe6be.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/987dad16606aea25bea504888fa3565134e5a4004ea845da32bd8b8d01d690d6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9b482da10476a931b7c2c70c6987b22c888c01008cce770ea72a402220d8a4b5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9bd8d8e3eecf854e060a1a44953acd7d63cb335fe5b8614f38157005c2e1fc89.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9bf7b8839f4c0ca0f3eac731056c6e5c53a64e10a655c22dd4020968fe73a34f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9bffae0c17cdb6e971ec6c940222ba11e06554b186fcbccac5556d162bb037fe.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9d8a8f919c255529e65838e3a5388eaa5e2ccc4caea23da1976c80edc4d253a3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9dfdfb8de6f43f3a83fc39c3595347d26b01b85e7de8450a06814169aa191fbc.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9f2d37c0dfea8bc307a8d4d82104ef8ce42f3911905b1bd5a2577a029fa7403a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/9f806a4d514cae91aab85d1e2015c0a96ffb3e90c0c2a73cbf55f0daeb4754c7.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a00dbf4eb97a89e47f5a94ed08f6c34ba8de6f000eb954ddbfe997aa3e39b163.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a042688efe8ddbb09bfe300e67c8cd9f332ce4cd4ffcd13522265dd16a2f5017.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a0aba0db9c6bb6d8a9868af550168243083da0efb431e76b589d3e076fd9e6bd.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a19f49949b6c99a316909f47a14b594e8a9c46a881b31044b85ca24e2a62346b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a1f95e7867e5f12fc52aeb5014ab105ae90a263de7879560efe9bf4a794e362c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a27f8ba774b66298ec2764bcb2d85582bea3b8e12b3e26d5583d3d4763b28926.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a2e6b89004eb790d46bd4612a612cdfaa60e170263b11cb050d03f2e516e0b0a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a2e7f952152cd68f6043f4f33fcff80d8301d540a50c80a675cc96b5c7f066fd.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a30ae7305afd48d319654157f7cbd4b84d4ac8b6f779abc31a227f53a214322b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a33fdd6c8702aba35f732c36a0e47998b8448dd8346e65f283fdb2c3e6b1daf5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a351a3bed41301900acc6ae4b2caeed55365f6acf365b7765d6c08c5814dc07b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a3feb3287261cbd720e605e57f3b6ff1e36e43707ffa357a81695af4c0645f6c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a5e1b5ff64643dc03d058ef8abb646622de3524ec798c6249129bc5998a6d853.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a60e171816f9f59b3fb0792e6744f532a17c9d960cdc3952befe4b9c77728394.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a809699134a8ab7589d222b30dac5b9aa03ad9a9b6abe623099b353bc3b85717.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a8b513b855f00ac97636a83ff8f8011289cc5c9ce785e43ab7721bbf71b0607b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/a9fe398875b46894c2a43fa8df0bb0e501f33a82e4147187bb99b3c8ede4a198.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/aa9e7b2c4f8aeb821bae07d253f012642eba1a856059f21cefbb34e4ece8a78e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/aaa990985f64ed9241dc6acba39d1c462000deecf1fc313b24cb521d295d9fa5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/aab441c94b75efcdbe1f17c7ed3dbd16c4d6d96e453cb2607c3075e76e4d3923.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ab367a077202846fb61f12f915a28eb424d6c5978c3ff87a31a5a5cb6c0f094b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/abdfdd7ba3e930cd5326cba32278556adb8d0423b41f9e77a4463406736e2e35.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/abf118562a068b50c811acb59d6dbcb0c140202777ff85b566ffad7d3b39a530.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ac3c4c08b7e841eed2fae4a0cc22bff1f9090add4a55b1e1d9cf541428935ae1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ad2e8ac0c767d94f911154a8837584b8f4a38d0baabadbede93c6f61de069a1f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ae2c70470d03476cb7ba58dadb93737ace53c4e66ea3b38d49a0f6d032f6044f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ae521c79d9c238208c74fa7b5d1f72848e71eab0c27d2e796a90747543c68a20.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ae6a065934de2ef79c3cf3fc9816bbf0dee6cfb39df5bbc55c9eb9b447f661b0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/af0091e82a34f5cab086d58acdda7a630ad8bf8d96e483274165392640f39727.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b0272a3e69eb420bfcf853b4a95d4cce3699939141837bcc1adaafcde1884f25.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b0765b405d9ae9aaec534d1feb4bde1bdcf2c720c37fc16027020264926626ad.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b30c6252b8f2392e77fc3d93a0462423526e170db5f22e127a92c5f66d0123f4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b3f9666e2b3a8be7208024071c1c886d337c8b0d858cb9bbad53328281286a9c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b4eca0da7767475970a7684c6aa314c934c64799b4c0c2c0de8762678ef5dfb8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b4f9ba8e1a015ccdabb94d58eeb5780677cb2d5c61b55e955f1032cf30fc91e4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b5db4916a712d5f01bdf040bf7de39b03684abbe0da9021c0056c5b95464cfcf.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b79ac260aa8ef6602ef7fd2d375c0c9208e19f366323fd10b56a5fd29f1e7297.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b888a04655fd11e5fead62d12b6ac3e4983dcb7542f2b7267dcd511176397e9a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b8b4a168df8cc35b9063d4bceabd3ab5a14502e2d753f0364a9f35f763333e64.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b91730617d18dc58aa78576477f4e097e3259d988ac60eec88da2237a7c9da5e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/b917e7153965d93f1398f4b98ac9cbd53f80b7141b9680eb25cbb3b24a41d54e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ba2f1e7fc6c314fae552a90db82103144227a4b47d0ea6423ab6981607bd6d16.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ba6e810e85a9cd65ae2bf0c11873726990bbf028e3f9ccebd8ecfa1ab8d58847.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/bb26987b9ebebd51b8230473493cbfeed33c7d36663b11ca3dd1a235a0888d29.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/bb619cbf416fbfe457d9365450ad66f93f6e4c54d8e2af6e322bda7c2a208c23.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/bb80fb368a20bea3db237ee2c306ecfa91c039ff230285124d4d41ecdf1d68ca.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/bb8afa73dac6f69774f175a6625cf30a91f3848d014f290b84615f7fdc367c2a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/be010578e12b5b45d39a5d55934ecdc367c0b9bade3af1617bcf1ed71cf2b61d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c031528ed07e3de7a0511522b29003234b88e459217fd1945cd9950396f84523.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c06eaa957726108e684c56713d7245e0593c41c99800b67c81dc21c29d6f15a3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c12ec41110ffa0eb27343ed268314945e119e6da561810aded91d816cf6a9ef5.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c2229f056b2da208b94e9706c239a552a5be8d9f9f02430e248402bbc1640a09.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c3938111cce6b76eb054a93575de51e7b5b96fd4ba50897778ac9e03b5ba1428.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c3975b5a85fb4cbd1aa0bc894ff153109ce9d5f5a1efdc0b2574e8e40aad06c0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c3c8153967b9150a02328551a5843f333a9fb28fe47dae358fa17dee26f092b0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c4b2933f6da6f3bbedb31a7082b9dd2984c8d99061c8456051a1e80898a4ee70.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c52020a9553527c387c8b7a71fda69cfeec5b2557a911a614ee01bc97126ccab.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c55c15cfbdb8f1d62169fde3adf3660dca7da4f01d2e25f024512c5b3e191dfd.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c58bd8d4cf0004d59fdfa0141068eb89522ed0ee551691d92772ba6102ddac74.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c5b179b4a108c1c792a11a1bab5a131607ff15cb460de669a32b05600a8a364a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c6347d4cec60bcfaf9105ceb8f0325409af85e9307230859ca6a041ffd1386a6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c7129282c5a842f82709f14327a7a42f216fe04a4d8cd5de90b59856d5b16ff7.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c753f78f13945779fc15c534a834dd085857b2b67b271afabffb1c59428c1f53.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c83954fddac76c7321482fcf1288c6394df03adf0f3c535c4f3415bd747c651a.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c8713b2d3c6862a1ac171550bc43d44a70fc5bbb0ed7a03e31023ac957410069.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c9572cb184b9480ea60582c5f23986aa89573345e92db7b9505a61edbb78401f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/c9baa92e9c9eb27ea0aad83761bc796c42ff8a8433173b69f45d30ffe6bfb5d0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/cb24c4507ae919689d2e1dda990b2f95f7471b188c06edad1d284e1b9e7af76e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/cb295bf46c7df6ffc58292e108e9e403b93e9d7388ea467f6be85981053ad84e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/cb9d276e9102f385fed5100b5c3c5cc6b5b665e1c99f4233f8b8dedb9d926caf.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/cc9956e4b93fd95bcc3131de20b7c509f038ef1db95f9667728a440fededa752.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/cebba22c452e5f79c3d1c2a92cba3c79c73b4abd56104ed0010bc4d74ac1cc71.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ced75c5b98ee6931d754708380fb6394879d43a97a50c94da09bcd38c33b46c6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/cf13f8411c148664eb3dfe33124130ed37fd4236bc5719262ad5ed13c69532ce.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/cf6c95dbfde86be3fc094d9894790e0cc34c911fa84f4eac37203232f45c813d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d0123f1b6f8a92f4ab1745365aa3a90a206908af1d560f34aab0570b3daee330.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d1380b09d82f7276e9595e19465a2df0de90813b73877d990b0533ac90f092c1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d2289f7a5a9e3c2f23605a2db063682628b2a1ed2c2626cbcccf1646ac64c2af.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d2475e2606b48a0d966e6b9915ac3a852c6cf97f923a5c03f2e842f0d4d8daf0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d25d6d5538a606c3b1fe9324ad782cdf078fe32fba0fceb9cb5506ea768346a2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d39957f0d88692f7a4a2f45e84c1f331542fbbf0a2ab2dc6b4362aab401f039e.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d39ecfdb0c7f437aa4027602cb7d9af57d77741923297ae7ac950bd339311404.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d4ef1eb2b618c922265ed1260d85cc057a2a5a890c721549c4c1f337ce3ec674.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d50e5db7777c668def58e595018b32127f72f25bf9c870f5bb913323e2d827ae.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d562211b1febd231c56f93e043fb83adcbb58baed1d9e96f98a363870478d7f2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d58942514c2472a6814b6b7dc8c2b068d278c373fd430fe07d9b4af871664583.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d5c0846ba7213da9c02811b709db551331fc1182931fb626a0864d6d95974218.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d6eddcb7c08e1369827cae44dc01d069f4a4cfcd5018026af7e2bc06a7560121.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d6f363f4fbecdbb23b1a0bd9d81f2af2075ed957d098c4359e5a7cff4b3199c2.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d7935a3556b25c9c2163b0c983c711223d4c5a25948c91e69ca7739307349441.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d7c70f05013b51033a4410d600ee2eb7d309e4fc812c7122c72e2100ed86940c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d7e3496078a751f76608a07a0b067448b1d93279e9cd005e80286a019298ebc8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d862a983a3157325a59a66282c3f16cfa00674179840eda9a975a1c8943eb9c8.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/d960d3265085af703e06044c57ba42e64c68d9e7c28ab1a1391c59792b163c06.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/da0324e757cb2ac728b45532f8aaf4a9c97738b08aec5ba7943163c510b40e68.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/da9054ffdd627b9928616b45be18bc94e2e0ca223bfa2b98d00bd6559c4e0ebb.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/db1c98e511399a1a560e83cabecc483f152f4a16932acfaad593e9b75236420b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/dc0a1c0d24f070f2f3262f70f989a4724c0166fefa4e4f25aa4f1d6a5730819d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/dd618b3546eada7cb472b20b126fd4fc52847041582a2de0feaa75613000899b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ddefd1b9737901ade63599caf75d2ee52734c1eb7e884e75ac574cf56b7ac4dd.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ded8a099eb1b2caf5425bf77f77d73f8f479c2fc181cb40b189553194b81acff.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ded8b5d91b8a98e1bfbac656badeb8da95ac1b452ded2f186512ed1e98e35675.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e03dc3c39e069d9061942dd1f8075eb1edfaf6111a0a314e729b3065b0d1328d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e057aa9f06f67744841f3737ee388e87e726f53939ddb7821a84ce2a4b2b39b6.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e080ae93b640ed489c584fa841b0c562a913f04cf4cd02209421206c2bb26c0d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e1abb3a753cd97cd132675208e41843b5053d6dd58da6f06d7b22f7eae1ca663.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e2bea6282c4898ad846ee86afcb14fa00b51969ffa1c31f2da3b5626749c4b80.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e2d825aec8eecbf7157d920030f7b649e57993bd3a7b1315a9b06beff7d3efd4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e574cfc6dd372f01347707731023a1eb3c8646e7cd3dacd97f76696b281f1870.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e5e65ad859c733d49a1c43e98cc030194bf389f87c3d6e7e32e9e94b04ba9454.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e6b89106cfce5b5a2d805860930bf00e53e3a527f41164dd507b2d48e3533dbc.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e7404887a73a0fcb70743a9bc23015f80b4358bdf9656557fb53b7900b9e8cb0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e74b4e6807d76b2f5b721c4c8cb4638e2bbf7e5955f394c5bdf264df3975aa70.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e7d64dc9e35717522c22612a14b09a49b0870451da060b1136f2cc63f194c77d.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e8cf93dfcc7ba2cf00af9ea6c6d2e5458ef0167cb23526b411e93bf5a122e860.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e8cfa4710e38e48e7a8abf0d1916325373acd7c5aefa0464452bfc779bdfa5b4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e8cfdfd09bb687ff62ab674b4801cc45284ecd4ec6750ff980d57c49e6b5a374.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/e975ed51655575d4fe76d39403ceb542de13634a1c81a617df8a1e3729b94f25.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ea2a852edf034079cb7091bbfa34c8c71ed1e513b0b150d1fac56c14ef82e075.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ec7507be279fd055b08fcd3efa2f72720e70ccec57502204817a2791ab30499b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/ec8d01d9b13ffd8925a776c9549380d132cb1faffb3e051ae1923fa2f824873b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/eccef25ca72ef174ae0077fe8d81267b2a27244f469c0a509e6c50c2e0583a4c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f045edddee6063bd244e7305ecf66c370f684b205652efb49e2d0c5be9c66186.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f217fe3c07c2ddc1f780ba48025655abb7da71acd7f901cd9cf0f8c4967951e0.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f2a8bfdfd1040e10612b399c99db8f21498cc08e3078cc11b412ef4a313ef493.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f2d0e13f126480e3655e4b62bd105aae19e5d93ff2bb0eab465cc981e68bd146.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f2e0ca55accd61ecd977c7e7712489dcb338da6a86799a137cc4f79f04cb4fad.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f3dd7fa5219f27f4232da283fba7f659e4cc369b85fc69720de775888f1cf19b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f44d6cb2d28ec12bbc30a53f450f2a4557cea7ac0a5030d914f428db76737633.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f45c7b4e702d98a85e6be11e694f7db47ef7ba68e6bb4491d12c06dcec5a71a4.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f4d677ac0b886e0076b97876bd42dababd50b5a0f6c784a3161dd158dc5a4146.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f59c113e47ab81036982915cd8e79e73ffa680b0be9d957f21c8f03a6ff277c9.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f623a72cbe5e57ceb7f80b151d5269f987648948b91ea494be599e412e64f604.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f7124566ca4ceb197dca92231ac492b03d0c11f5dcbcb24a120c1c0fa2f954ed.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f77e65d5f26b89b4febfbdb9009e7945a80d7a067e6b6d83b027ce8a14034484.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f783ced96b160e08f4277f868f2579a8b16129208ad3ec5ccef36b15f55bc296.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f89c6d0cfa6c7cf750daa658006fb1c8df5d867e3b14cee27fd7d00825d7bc77.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f8fb05ae592c4d218b7b8ee5524ca8e6bba3300c6a2e37aab3a65f0af58f4795.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/f9ed47703f679fcf044ed95bd754d38064635fe264b1d711d63c81e37859c407.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/fc8cf2622933494f850a1c80758c4253ed32ee58c73afef9bc3046c0960c79fe.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/fd4d73faa5bd8d9290a66e2478538c5f1bb0d0f8c031c3959113b4b8931d4280.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/fd79f5e12990e3f5cabe1708841e8a420807f4d457adfed4fc955c0747e9180f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/fe72b20d6d40a0074069d45b1c17aa27f394404f8740a8cc605c2fcccdad50f9.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ast/fe7484eb2465e2f8fc6278531609921f0703f6d598ad5244cd11e71b93b69558.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/ba93a714d9ff1b1d8a85cd78904ac39ed5241ffb2f72f315016c14152ecda149.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/bbba7685cd4d410e75d82b455310b287b909ffe706f0a9629a4f33e25dc2e073.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/bc18bb27ca40b3fec849d4df46f184f0fd0e2110f6b5c46d7a6677385bf0e125.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/be5c691ebb081befabef36d1b5b0876e8f32a765cced346357423031a9316bd3.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/c47a9d36b06e021ba554c79076a67e801bf6420baa05be881a3ca33a0d10ef9b.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/c511f9300ea1376ddec67998dbecffec4d71358c8e26982e41392eeedf6dbbee.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/d0f1aa9b3c6c98b06c655850019ef916592a21cd9e3e8aa8acdbc527827a858f.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/d48e50d06f7a92fa6aaddf9bc415e871a8329eec888700dede0679662e1ae45c.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/d66bac4467b55f8711df15a9f1d995ad512c9bf7558b33cdc81ebc713a9a3858.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/db5c2bc625f655d69ade2301d889af47f54c4d2740e8705b4e9ca88069935c45.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/dd9919691092a6795b66aebbaa4ac837b48f7748d91ddfb3e32d4d2de513c9c1.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/cache/stat-index.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+graphify-out/graph.json,untrack,Dead (generated),2,.codex/hooks.json; sessions/2026-05-07.md,regenerate on demand; gitignore
+graphify-out/manifest.json,untrack,Dead (generated),0,,regenerate on demand; gitignore
+integrations/agent.md,_archive/stubs/integrations/agent.md,Dead (stub),0,,unfilled one-line role
+logs/phase-execution.log,untrack,Dead (run debris),0,,gitignore
+memory/architecture.md,_archive/memory/architecture.md,Dead (history),4,CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md; sessions/2026-05-07.md,session notes
+phase 1/build-output/Newtonsoft.Json.dll,_archive/phase-1-plugin-snapshot/build-output/Newtonsoft.Json.dll,Dead (old snapshot),0,,older plugin scaffold
+phase 1/build-output/SolidWorks.Interop.sldworks.dll,_archive/phase-1-plugin-snapshot/build-output/SolidWorks.Interop.sldworks.dll,Dead (old snapshot),0,,older plugin scaffold
+phase 1/build-output/SolidWorks.Interop.swconst.dll,_archive/phase-1-plugin-snapshot/build-output/SolidWorks.Interop.swconst.dll,Dead (old snapshot),0,,older plugin scaffold
+phase 1/build-output/SolidWorks.Interop.swpublished.dll,_archive/phase-1-plugin-snapshot/build-output/SolidWorks.Interop.swpublished.dll,Dead (old snapshot),0,,older plugin scaffold
+phase 1/build-output/SwClaudeReview.dll,_archive/phase-1-plugin-snapshot/build-output/SwClaudeReview.dll,Dead (old snapshot),0,,older plugin scaffold
+phase 1/build-output/SwClaudeReview.pdb,_archive/phase-1-plugin-snapshot/build-output/SwClaudeReview.pdb,Dead (old snapshot),0,,older plugin scaffold
+phase 1/docs/AGENTS.md,_archive/phase-1-plugin-snapshot/docs/AGENTS.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/docs/CHANGELOG.md,_archive/phase-1-plugin-snapshot/docs/CHANGELOG.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/docs/CODEX_HANDOFF.md,_archive/phase-1-plugin-snapshot/docs/CODEX_HANDOFF.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/docs/CODEX_solidworks_API.md,_archive/phase-1-plugin-snapshot/docs/CODEX_solidworks_API.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/docs/TODO.md,_archive/phase-1-plugin-snapshot/docs/TODO.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/docs/solidworks-api-research-2.md,_archive/phase-1-plugin-snapshot/docs/solidworks-api-research-2.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/handoff/2026-05-05.md,_archive/phase-1-plugin-snapshot/handoff/2026-05-05.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/handoff/architecture.md,_archive/phase-1-plugin-snapshot/handoff/architecture.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/PLAN.md,_archive/phase-1-plugin-snapshot/solidworks-plugin/PLAN.md,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/.gitignore,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/.gitignore,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/Properties/AssemblyInfo.cs,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/Properties/AssemblyInfo.cs,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/SwClaudeReview.csproj,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/SwClaudeReview.csproj,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/SwClaudeReview.sln,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/SwClaudeReview.sln,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/scripts/Register-Admin.ps1,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/scripts/Register-Admin.ps1,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/scripts/Register.bat,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/scripts/Register.bat,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/scripts/Register.ps1,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/scripts/Register.ps1,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/scripts/Unregister.bat,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/scripts/Unregister.bat,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/scripts/register-admin.log,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/scripts/register-admin.log,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/src/ReviewPanel.cs,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/src/ReviewPanel.cs,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/SwClaudeReview/src/SwClaudeReviewAddin.cs,_archive/phase-1-plugin-snapshot/solidworks-plugin/SwClaudeReview/src/SwClaudeReviewAddin.cs,Dead (old snapshot),0,,older plugin scaffold
+phase 1/solidworks-plugin/TASKS.md,_archive/phase-1-plugin-snapshot/solidworks-plugin/TASKS.md,Dead (old snapshot),0,,older plugin scaffold
+phase-1-acquisition/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/agent.md,_archive/pipeline-v1/phase-1-acquisition/agent.md,Dead (pipeline),0,,
+phase-1-acquisition/downloaders/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/downloaders/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/outputs/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/outputs/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/outputs/README.md,_archive/pipeline-v1/phase-1-acquisition/outputs/README.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/acquisition-log.md,_archive/pipeline-v1/phase-1-acquisition/outputs/acquisition-log.md,Dead (pipeline),1,phase-2-notebooklm/agent.md,
+phase-1-acquisition/outputs/raw-sources/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/codestack/content.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/codestack/content.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/codestack/main-content.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/codestack/main-content.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/codestack/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/codestack/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/forums/content.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/forums/content.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/forums/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/forums/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/stackoverflow/content.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/stackoverflow/content.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/stackoverflow/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/stackoverflow/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/tutorials/content.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/tutorials/content.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/community/tutorials/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/community/tutorials/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/examples/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/examples/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/examples/github/repos-found.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/examples/github/repos-found.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/examples/github/repos-summary.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/examples/github/repos-summary.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/examples/github/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/examples/github/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/official/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/official/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/official/developer-portal/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/official/developer-portal/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/official/getting-started/content.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/official/getting-started/content.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/official/getting-started/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/official/getting-started/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/official/object-model/content.md,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/official/object-model/content.md,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/official/object-model/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/official/object-model/source.json,Dead (pipeline),0,,
+phase-1-acquisition/outputs/raw-sources/official/solidworks-api-help/source.json,_archive/pipeline-v1/phase-1-acquisition/outputs/raw-sources/official/solidworks-api-help/source.json,Dead (pipeline),0,,
+phase-1-acquisition/scrapers/.gitkeep,_archive/pipeline-v1/phase-1-acquisition/scrapers/.gitkeep,Dead (pipeline),0,,
+phase-1-acquisition/sources.yaml,_archive/pipeline-v1/phase-1-acquisition/sources.yaml,Dead (pipeline),0,,
+phase-2-notebooklm/.gitkeep,_archive/pipeline-v1/phase-2-notebooklm/.gitkeep,Dead (pipeline),0,,
+phase-2-notebooklm/agent.md,_archive/pipeline-v1/phase-2-notebooklm/agent.md,Dead (pipeline),0,,
+phase-2-notebooklm/inputs/.gitkeep,_archive/pipeline-v1/phase-2-notebooklm/inputs/.gitkeep,Dead (pipeline),0,,
+phase-2-notebooklm/notebooklm-prompts.md,_archive/pipeline-v1/phase-2-notebooklm/notebooklm-prompts.md,Dead (pipeline),0,,
+phase-2-notebooklm/outputs/.gitkeep,_archive/pipeline-v1/phase-2-notebooklm/outputs/.gitkeep,Dead (pipeline),0,,
+phase-2-notebooklm/outputs/baseline-summaries/.gitkeep,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/.gitkeep,Dead (pipeline),0,,
+phase-2-notebooklm/outputs/baseline-summaries/01-api-overview.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/01-api-overview.md,Dead (pipeline),1,phase-3-specialists/api-reference/agent.md,
+phase-2-notebooklm/outputs/baseline-summaries/02-api-categories.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/02-api-categories.md,Dead (pipeline),1,phase-3-specialists/api-reference/agent.md,
+phase-2-notebooklm/outputs/baseline-summaries/03-patterns-idioms.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/03-patterns-idioms.md,Dead (pipeline),0,,
+phase-2-notebooklm/outputs/baseline-summaries/04-code-recipes.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/04-code-recipes.md,Dead (pipeline),0,,
+phase-2-notebooklm/outputs/baseline-summaries/05-use-cases.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/05-use-cases.md,Dead (pipeline),1,phase-3-specialists/examples/agent.md,
+phase-2-notebooklm/outputs/baseline-summaries/06-pain-points.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/06-pain-points.md,Dead (pipeline),1,phase-3-specialists/workflows/agent.md,
+phase-2-notebooklm/outputs/baseline-summaries/07-best-practices.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/baseline-summaries/07-best-practices.md,Dead (pipeline),1,phase-3-specialists/workflows/agent.md,
+phase-2-notebooklm/outputs/phase-2-completion-log.md,_archive/pipeline-v1/phase-2-notebooklm/outputs/phase-2-completion-log.md,Dead (pipeline),0,,
+phase-3-specialists/.gitkeep,_archive/pipeline-v1/phase-3-specialists/.gitkeep,Dead (pipeline),0,,
+phase-3-specialists/agent.md,_archive/pipeline-v1/phase-3-specialists/agent.md,Dead (pipeline),0,,
+phase-3-specialists/api-reference/.gitkeep,_archive/pipeline-v1/phase-3-specialists/api-reference/.gitkeep,Dead (pipeline),0,,
+phase-3-specialists/api-reference/agent.md,_archive/pipeline-v1/phase-3-specialists/api-reference/agent.md,Dead (pipeline),0,,
+phase-3-specialists/api-reference/outputs/.gitkeep,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/.gitkeep,Dead (pipeline),0,,
+phase-3-specialists/api-reference/outputs/README.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/README.md,Dead (pipeline),0,,
+phase-3-specialists/api-reference/outputs/add-ins/ICommandManager.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/add-ins/ICommandManager.md,Dead (duplicate of kb),5,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/add-ins/IPropertyManagerPage2.md; phase-3-specialists/api-reference/outputs/add-ins/ISwAddin.md; phase-3-specialists/api-reference/outputs/api-index.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/add-ins/IPropertyManagerPage2.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/add-ins/IPropertyManagerPage2.md,Dead (duplicate of kb),5,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/add-ins/ICommandManager.md; phase-3-specialists/api-reference/outputs/add-ins/ISwAddin.md; phase-3-specialists/api-reference/outputs/api-index.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/add-ins/ISwAddin.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/add-ins/ISwAddin.md,Dead (duplicate of kb),7,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/add-ins/ICommandManager.md; phase-3-specialists/api-reference/outputs/add-ins/IPropertyManagerPage2.md; phase-3-specialists/api-reference/outputs/api-index.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/api-index.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/api-index.md,Dead (pipeline),1,phase-3-specialists/api-reference/outputs/README.md,
+phase-3-specialists/api-reference/outputs/assemblies/IComponent2.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/assemblies/IComponent2.md,Dead (duplicate of kb),3,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/document-management/IAssemblyDoc.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/coverage-report.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/coverage-report.md,Dead (pipeline),2,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/api-index.md,
+phase-3-specialists/api-reference/outputs/custom-properties/ICustomPropertyManager.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/custom-properties/ICustomPropertyManager.md,Dead (duplicate of kb),6,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/assemblies/IComponent2.md; phase-3-specialists/api-reference/outputs/coverage-report.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/IAssemblyDoc.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/IAssemblyDoc.md,Dead (duplicate of kb),6,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/assemblies/IComponent2.md; phase-3-specialists/api-reference/outputs/coverage-report.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/IConfiguration.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/IConfiguration.md,Dead (duplicate of kb),1,phase-3-specialists/api-reference/outputs/document-management/IConfigurationMgr.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/IConfigurationMgr.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/IConfigurationMgr.md,Dead (duplicate of kb),1,phase-3-specialists/api-reference/outputs/document-management/IConfiguration.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/IDrawingDoc.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/IDrawingDoc.md,Dead (duplicate of kb),4,phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/coverage-report.md; phase-3-specialists/api-reference/outputs/document-management/IModelDoc2.md; phase-3-specialists/api-reference/outputs/document-management/ISldWorks.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/IModelDoc2.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/IModelDoc2.md,Dead (duplicate of kb),16,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/assemblies/IComponent2.md; phase-3-specialists/api-reference/outputs/custom-properties/ICustomPropertyManager.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/IModelDocExtension.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/IModelDocExtension.md,Dead (duplicate of kb),3,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/document-management/IModelDoc2.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/IPartDoc.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/IPartDoc.md,Dead (duplicate of kb),5,phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/coverage-report.md; phase-3-specialists/api-reference/outputs/document-management/IModelDoc2.md; phase-3-specialists/api-reference/outputs/document-management/ISldWorks.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/document-management/ISldWorks.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/document-management/ISldWorks.md,Dead (duplicate of kb),9,phase-3-specialists/api-reference/outputs/README.md; phase-3-specialists/api-reference/outputs/add-ins/ISwAddin.md; phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/coverage-report.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/edrawings/EModelView.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/edrawings/EModelView.md,Dead (duplicate of kb),1,phase-3-specialists/api-reference/outputs/api-index.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/events/DPartDocEvents.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/events/DPartDocEvents.md,Dead (duplicate of kb),2,phase-3-specialists/api-reference/outputs/events/ISldWorksEvents.md; phase-3-specialists/api-reference/outputs/events/event-system-overview.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/events/ISldWorksEvents.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/events/ISldWorksEvents.md,Dead (duplicate of kb),2,phase-3-specialists/api-reference/outputs/events/DPartDocEvents.md; phase-3-specialists/api-reference/outputs/events/event-system-overview.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/events/event-system-overview.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/events/event-system-overview.md,Dead (duplicate of kb),2,phase-3-specialists/api-reference/outputs/events/DPartDocEvents.md; phase-3-specialists/api-reference/outputs/events/ISldWorksEvents.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/features/IExtrudeFeatureData2.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/features/IExtrudeFeatureData2.md,Dead (duplicate of kb),4,phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/features/IFeature.md; phase-3-specialists/api-reference/outputs/features/IFeatureManager.md; phase-3-specialists/api-reference/outputs/features/ISketch.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/features/IFeature.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/features/IFeature.md,Dead (duplicate of kb),10,phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/document-management/IAssemblyDoc.md; phase-3-specialists/api-reference/outputs/document-management/IDrawingDoc.md; phase-3-specialists/api-reference/outputs/document-management/IModelDoc2.md …,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/features/IFeatureManager.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/features/IFeatureManager.md,Dead (duplicate of kb),2,phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/features/ISketch.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/features/ISketch.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/features/ISketch.md,Dead (duplicate of kb),3,phase-3-specialists/api-reference/outputs/api-index.md; phase-3-specialists/api-reference/outputs/features/IExtrudeFeatureData2.md; phase-3-specialists/api-reference/outputs/features/IFeature.md,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/geometry/IMathUtility.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/geometry/IMathUtility.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/api-reference/outputs/geometry/geometry-interfaces.md,_archive/pipeline-v1/phase-3-specialists/api-reference/outputs/geometry/geometry-interfaces.md,Dead (duplicate of kb),1,phase-3-specialists/api-reference/outputs/geometry/IMathUtility.md,byte-identical to a kb file
+phase-3-specialists/examples/.gitkeep,_archive/pipeline-v1/phase-3-specialists/examples/.gitkeep,Dead (pipeline),0,,
+phase-3-specialists/examples/agent.md,_archive/pipeline-v1/phase-3-specialists/examples/agent.md,Dead (pipeline),0,,
+phase-3-specialists/examples/outputs/.gitkeep,_archive/pipeline-v1/phase-3-specialists/examples/outputs/.gitkeep,Dead (pipeline),0,,
+phase-3-specialists/examples/outputs/README.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/README.md,Dead (pipeline),0,,
+phase-3-specialists/examples/outputs/add-ins/basic-addin-skeleton.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/add-ins/basic-addin-skeleton.md,Dead (duplicate of kb),4,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/add-ins/property-manager-page.md; phase-3-specialists/examples/outputs/connection-setup/project-setup-dotnet.md; phase-3-specialists/examples/outputs/cookbook-index.md,byte-identical to a kb file
+phase-3-specialists/examples/outputs/add-ins/property-manager-page.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/add-ins/property-manager-page.md,Dead (duplicate of kb),1,phase-3-specialists/examples/outputs/add-ins/basic-addin-skeleton.md,byte-identical to a kb file
+phase-3-specialists/examples/outputs/assemblies/batch-export-components.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/assemblies/batch-export-components.md,Dead (duplicate of kb),5,phase-3-specialists/examples/outputs/assemblies/extract-bom-to-csv.md; phase-3-specialists/examples/outputs/assemblies/get-components.md; phase-3-specialists/examples/outputs/assemblies/navigate-assembly-tree.md; phase-3-specialists/examples/outputs/cookbook-index.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/assemblies/extract-bom-to-csv.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/assemblies/extract-bom-to-csv.md,Dead (duplicate of kb),1,phase-3-specialists/examples/outputs/features/mass-properties.md,byte-identical to a kb file
+phase-3-specialists/examples/outputs/assemblies/get-components.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/assemblies/get-components.md,Dead (duplicate of kb),7,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/assemblies/batch-export-components.md; phase-3-specialists/examples/outputs/assemblies/extract-bom-to-csv.md; phase-3-specialists/examples/outputs/assemblies/navigate-assembly-tree.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/assemblies/navigate-assembly-tree.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/assemblies/navigate-assembly-tree.md,Dead (duplicate of kb),4,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/assemblies/extract-bom-to-csv.md; phase-3-specialists/examples/outputs/assemblies/get-components.md; phase-3-specialists/examples/outputs/cookbook-index.md,byte-identical to a kb file
+phase-3-specialists/examples/outputs/connection-setup/connect-csharp-standalone.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/connection-setup/connect-csharp-standalone.md,Dead (duplicate of kb),6,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/add-ins/basic-addin-skeleton.md; phase-3-specialists/examples/outputs/add-ins/property-manager-page.md; phase-3-specialists/examples/outputs/connection-setup/connect-vba-macro.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/connection-setup/connect-vba-macro.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/connection-setup/connect-vba-macro.md,Dead (duplicate of kb),4,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/connection-setup/connect-csharp-standalone.md; phase-3-specialists/examples/outputs/connection-setup/project-setup-dotnet.md; phase-3-specialists/examples/outputs/cookbook-index.md,byte-identical to a kb file
+phase-3-specialists/examples/outputs/connection-setup/project-setup-dotnet.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/connection-setup/project-setup-dotnet.md,Dead (duplicate of kb),4,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/connection-setup/connect-csharp-standalone.md; phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/document-management/document-manager-metadata.md,byte-identical to a kb file
+phase-3-specialists/examples/outputs/cookbook-index.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/cookbook-index.md,Dead (pipeline),1,phase-3-specialists/examples/outputs/README.md,
+phase-3-specialists/examples/outputs/data-management/pdm-workflow-automation.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/data-management/pdm-workflow-automation.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/examples/outputs/document-management/batch-export-pdf.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/document-management/batch-export-pdf.md,Dead (duplicate of kb),6,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/document-management/batch-export-step.md; phase-3-specialists/examples/outputs/document-management/open-save-document.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/document-management/batch-export-step.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/document-management/batch-export-step.md,Dead (duplicate of kb),8,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/document-management/batch-export-pdf.md; phase-3-specialists/examples/outputs/document-management/document-manager-metadata.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/document-management/document-manager-metadata.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/document-management/document-manager-metadata.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/examples/outputs/document-management/get-set-custom-properties.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/document-management/get-set-custom-properties.md,Dead (duplicate of kb),9,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/connection-setup/connect-vba-macro.md; phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/data-management/pdm-workflow-automation.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/document-management/open-save-document.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/document-management/open-save-document.md,Dead (duplicate of kb),9,phase-3-specialists/examples/outputs/assemblies/batch-export-components.md; phase-3-specialists/examples/outputs/connection-setup/connect-csharp-standalone.md; phase-3-specialists/examples/outputs/connection-setup/connect-vba-macro.md; phase-3-specialists/examples/outputs/cookbook-index.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/drawings/generate-drawing-views.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/drawings/generate-drawing-views.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/examples/outputs/drawings/insert-note-annotation.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/drawings/insert-note-annotation.md,Dead (duplicate of kb),5,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/document-management/batch-export-pdf.md; phase-3-specialists/examples/outputs/drawings/generate-drawing-views.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/features/configuration-management.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/features/configuration-management.md,Dead (duplicate of kb),1,phase-3-specialists/examples/outputs/features/sketch-automation.md,byte-identical to a kb file
+phase-3-specialists/examples/outputs/features/iterate-feature-tree.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/features/iterate-feature-tree.md,Dead (duplicate of kb),5,phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/features/configuration-management.md; phase-3-specialists/examples/outputs/features/read-extrude-parameters.md; phase-3-specialists/examples/outputs/features/sketch-automation.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/features/mass-properties.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/features/mass-properties.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/examples/outputs/features/read-extrude-parameters.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/features/read-extrude-parameters.md,Dead (duplicate of kb),5,phase-3-specialists/examples/outputs/README.md; phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/features/iterate-feature-tree.md; phase-3-specialists/examples/outputs/features/suppress-unsuppress-feature.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/features/sketch-automation.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/features/sketch-automation.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/examples/outputs/features/suppress-unsuppress-feature.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/features/suppress-unsuppress-feature.md,Dead (duplicate of kb),5,phase-3-specialists/examples/outputs/cookbook-index.md; phase-3-specialists/examples/outputs/features/configuration-management.md; phase-3-specialists/examples/outputs/features/iterate-feature-tree.md; phase-3-specialists/examples/outputs/features/read-extrude-parameters.md …,byte-identical to a kb file
+phase-3-specialists/examples/outputs/missing-examples.md,_archive/pipeline-v1/phase-3-specialists/examples/outputs/missing-examples.md,Dead (pipeline),2,phase-3-specialists/examples/outputs/README.md; phase-4-integration/outputs/knowledge-base/meta/gaps-and-next-steps.md,
+phase-3-specialists/workflows/.gitkeep,_archive/pipeline-v1/phase-3-specialists/workflows/.gitkeep,Dead (pipeline),0,,
+phase-3-specialists/workflows/agent.md,_archive/pipeline-v1/phase-3-specialists/workflows/agent.md,Dead (pipeline),0,,
+phase-3-specialists/workflows/outputs/.gitkeep,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/.gitkeep,Dead (pipeline),0,,
+phase-3-specialists/workflows/outputs/advanced/custom-macro-feature.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/advanced/custom-macro-feature.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/advanced/high-performance-geometry.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/advanced/high-performance-geometry.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/advanced/multi-session-management.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/advanced/multi-session-management.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/anti-patterns.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/anti-patterns.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/best-practices.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/best-practices.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/intermediate/addin-development-workflow.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/intermediate/addin-development-workflow.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/intermediate/assembly-analysis-workflow.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/intermediate/assembly-analysis-workflow.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/intermediate/erp-integration-pattern.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/intermediate/erp-integration-pattern.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/intermediate/event-driven-automation.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/intermediate/event-driven-automation.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/intermediate/standalone-app-architecture.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/intermediate/standalone-app-architecture.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/patterns-library.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/patterns-library.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/simple/batch-file-processor.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/simple/batch-file-processor.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/simple/drawing-pdf-exporter.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/simple/drawing-pdf-exporter.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-3-specialists/workflows/outputs/simple/property-reader-writer.md,_archive/pipeline-v1/phase-3-specialists/workflows/outputs/simple/property-reader-writer.md,Dead (duplicate of kb),0,,byte-identical to a kb file
+phase-4-integration/.gitkeep,_archive/pipeline-v1/phase-4-integration/.gitkeep,Dead (pipeline),0,,
+phase-4-integration/agent.md,_archive/pipeline-v1/phase-4-integration/agent.md,Dead (pipeline),0,,
+phase-4-integration/outputs/.gitkeep,_archive/pipeline-v1/phase-4-integration/outputs/.gitkeep,Dead (pipeline),0,,
+phase-4-integration/outputs/knowledge-base/.gitkeep,kb/.gitkeep,Factory (L3),0,,add frontmatter
+phase-4-integration/outputs/knowledge-base/README.md,kb/README.md,Catalog,0,,regenerate with _tools/index.py
+phase-4-integration/outputs/knowledge-base/api-reference/add-ins/ICommandManager.md,kb/api-reference/add-ins/ICommandManager.md,Factory (L3),5,phase-4-integration/outputs/knowledge-base/api-reference/add-ins/IPropertyManagerPage2.md; phase-4-integration/outputs/knowledge-base/api-reference/add-ins/ISwAddin.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/add-ins/IPropertyManagerPage2.md,kb/api-reference/add-ins/IPropertyManagerPage2.md,Factory (L3),5,phase-4-integration/outputs/knowledge-base/api-reference/add-ins/ICommandManager.md; phase-4-integration/outputs/knowledge-base/api-reference/add-ins/ISwAddin.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/add-ins/ISwAddin.md,kb/api-reference/add-ins/ISwAddin.md,Factory (L3),7,phase-4-integration/outputs/knowledge-base/api-reference/add-ins/ICommandManager.md; phase-4-integration/outputs/knowledge-base/api-reference/add-ins/IPropertyManagerPage2.md; phase-4-integration/outputs/knowledge-base/api-reference/events/ISldWorksEvents.md; phase-4-integration/outputs/knowledge-base/api-reference/events/event-system-overview.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/assemblies/IComponent2.md,kb/api-reference/assemblies/IComponent2.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IAssemblyDoc.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/custom-properties/ICustomPropertyManager.md,kb/api-reference/custom-properties/ICustomPropertyManager.md,Factory (L3),6,phase-4-integration/outputs/knowledge-base/api-reference/assemblies/IComponent2.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDocExtension.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/IAssemblyDoc.md,kb/api-reference/document-management/IAssemblyDoc.md,Factory (L3),7,phase-4-integration/outputs/knowledge-base/api-reference/assemblies/IComponent2.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/ISldWorks.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/IConfiguration.md,kb/api-reference/document-management/IConfiguration.md,Factory (L3),1,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IConfigurationMgr.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/IConfigurationMgr.md,kb/api-reference/document-management/IConfigurationMgr.md,Factory (L3),1,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IConfiguration.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/IDrawingDoc.md,kb/api-reference/document-management/IDrawingDoc.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/ISldWorks.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md,kb/api-reference/document-management/IModelDoc2.md,Factory (L3),17,phase-4-integration/outputs/knowledge-base/api-reference/assemblies/IComponent2.md; phase-4-integration/outputs/knowledge-base/api-reference/custom-properties/ICustomPropertyManager.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IAssemblyDoc.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IConfiguration.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDocExtension.md,kb/api-reference/document-management/IModelDocExtension.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/IPartDoc.md,kb/api-reference/document-management/IPartDoc.md,Factory (L3),5,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/ISldWorks.md; phase-4-integration/outputs/knowledge-base/api-reference/events/DPartDocEvents.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/document-management/ISldWorks.md,kb/api-reference/document-management/ISldWorks.md,Factory (L3),9,phase-4-integration/outputs/knowledge-base/api-reference/add-ins/ISwAddin.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IAssemblyDoc.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IDrawingDoc.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/edrawings/EModelView.md,kb/api-reference/edrawings/EModelView.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/events/DPartDocEvents.md,kb/api-reference/events/DPartDocEvents.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/api-reference/events/ISldWorksEvents.md; phase-4-integration/outputs/knowledge-base/api-reference/events/event-system-overview.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/events/ISldWorksEvents.md,kb/api-reference/events/ISldWorksEvents.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/api-reference/events/DPartDocEvents.md; phase-4-integration/outputs/knowledge-base/api-reference/events/event-system-overview.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/events/event-system-overview.md,kb/api-reference/events/event-system-overview.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/api-reference/events/DPartDocEvents.md; phase-4-integration/outputs/knowledge-base/api-reference/events/ISldWorksEvents.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/features/IExtrudeFeatureData2.md,kb/api-reference/features/IExtrudeFeatureData2.md,Factory (L3),5,phase-4-integration/outputs/knowledge-base/api-reference/features/IFeature.md; phase-4-integration/outputs/knowledge-base/api-reference/features/IFeatureManager.md; phase-4-integration/outputs/knowledge-base/api-reference/features/ISketch.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/features/IFeature.md,kb/api-reference/features/IFeature.md,Factory (L3),12,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IAssemblyDoc.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IDrawingDoc.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDoc2.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDocExtension.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/features/IFeatureManager.md,kb/api-reference/features/IFeatureManager.md,Factory (L3),3,phase-4-integration/outputs/knowledge-base/api-reference/features/ISketch.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/features/ISketch.md,kb/api-reference/features/ISketch.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/api-reference/features/IExtrudeFeatureData2.md; phase-4-integration/outputs/knowledge-base/api-reference/features/IFeature.md; phase-4-integration/outputs/knowledge-base/api-reference/index.md; phase-4-integration/outputs/knowledge-base/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/geometry/IMathUtility.md,kb/api-reference/geometry/IMathUtility.md,Factory (L3),0,,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/geometry/README.md,kb/api-reference/geometry/README.md,Factory (L3),0,,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/geometry/geometry-interfaces.md,kb/api-reference/geometry/geometry-interfaces.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/api-reference/geometry/IMathUtility.md; phase-4-integration/outputs/knowledge-base/api-reference/geometry/README.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/api-reference/index.md,kb/api-reference/index.md,Factory (L3),4,README.md; phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md; phase-4-integration/outputs/knowledge-base/getting-started.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/add-ins/basic-addin-skeleton.md,kb/cookbook/add-ins/basic-addin-skeleton.md,Factory (L3),8,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/add-ins/property-manager-page.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/project-setup-dotnet.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/add-ins/property-manager-page.md,kb/cookbook/add-ins/property-manager-page.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/cookbook/add-ins/basic-addin-skeleton.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/assemblies/batch-export-components.md,kb/cookbook/assemblies/batch-export-components.md,Factory (L3),9,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/extract-bom-to-csv.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/get-components.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/navigate-assembly-tree.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/assemblies/extract-bom-to-csv.md,kb/cookbook/assemblies/extract-bom-to-csv.md,Factory (L3),3,phase-4-integration/outputs/knowledge-base/api-reference/assemblies/IComponent2.md; phase-4-integration/outputs/knowledge-base/cookbook/features/mass-properties.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/assemblies/get-components.md,kb/cookbook/assemblies/get-components.md,Factory (L3),10,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/api-reference/assemblies/IComponent2.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/batch-export-components.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/extract-bom-to-csv.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/assemblies/navigate-assembly-tree.md,kb/cookbook/assemblies/navigate-assembly-tree.md,Factory (L3),8,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/api-reference/assemblies/IComponent2.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/extract-bom-to-csv.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/get-components.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-csharp-standalone.md,kb/cookbook/connection-setup/connect-csharp-standalone.md,Factory (L3),9,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/add-ins/basic-addin-skeleton.md; phase-4-integration/outputs/knowledge-base/cookbook/add-ins/property-manager-page.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-vba-macro.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-vba-macro.md,kb/cookbook/connection-setup/connect-vba-macro.md,Factory (L3),6,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-csharp-standalone.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/project-setup-dotnet.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/project-setup-dotnet.md,kb/cookbook/connection-setup/project-setup-dotnet.md,Factory (L3),7,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-csharp-standalone.md; phase-4-integration/outputs/knowledge-base/cookbook/document-management/document-manager-metadata.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/data-management/pdm-workflow-automation.md,kb/cookbook/data-management/pdm-workflow-automation.md,Factory (L3),0,,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/document-management/batch-export-pdf.md,kb/cookbook/document-management/batch-export-pdf.md,Factory (L3),11,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IDrawingDoc.md; phase-4-integration/outputs/knowledge-base/cookbook/document-management/batch-export-step.md; phase-4-integration/outputs/knowledge-base/cookbook/document-management/open-save-document.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/document-management/batch-export-step.md,kb/cookbook/document-management/batch-export-step.md,Factory (L3),11,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/document-management/batch-export-pdf.md; phase-4-integration/outputs/knowledge-base/cookbook/document-management/document-manager-metadata.md; phase-4-integration/outputs/knowledge-base/cookbook/document-management/get-set-custom-properties.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/document-management/document-manager-metadata.md,kb/cookbook/document-management/document-manager-metadata.md,Factory (L3),1,phase-4-integration/outputs/knowledge-base/cookbook/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/document-management/get-set-custom-properties.md,kb/cookbook/document-management/get-set-custom-properties.md,Factory (L3),14,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDocExtension.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-vba-macro.md; phase-4-integration/outputs/knowledge-base/cookbook/data-management/pdm-workflow-automation.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/document-management/open-save-document.md,kb/cookbook/document-management/open-save-document.md,Factory (L3),13,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/assemblies/batch-export-components.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-csharp-standalone.md; phase-4-integration/outputs/knowledge-base/cookbook/connection-setup/connect-vba-macro.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/drawings/generate-drawing-views.md,kb/cookbook/drawings/generate-drawing-views.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IDrawingDoc.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/drawings/insert-note-annotation.md,kb/cookbook/drawings/insert-note-annotation.md,Factory (L3),7,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/api-reference/document-management/IDrawingDoc.md; phase-4-integration/outputs/knowledge-base/cookbook/document-management/batch-export-pdf.md; phase-4-integration/outputs/knowledge-base/cookbook/drawings/generate-drawing-views.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/features/configuration-management.md,kb/cookbook/features/configuration-management.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/cookbook/features/sketch-automation.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/features/iterate-feature-tree.md,kb/cookbook/features/iterate-feature-tree.md,Factory (L3),9,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/api-reference/features/ISketch.md; phase-4-integration/outputs/knowledge-base/cookbook/features/configuration-management.md; phase-4-integration/outputs/knowledge-base/cookbook/features/read-extrude-parameters.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/features/mass-properties.md,kb/cookbook/features/mass-properties.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/api-reference/document-management/IModelDocExtension.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/features/read-extrude-parameters.md,kb/cookbook/features/read-extrude-parameters.md,Factory (L3),6,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/api-reference/features/ISketch.md; phase-4-integration/outputs/knowledge-base/cookbook/features/iterate-feature-tree.md; phase-4-integration/outputs/knowledge-base/cookbook/features/suppress-unsuppress-feature.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/features/sketch-automation.md,kb/cookbook/features/sketch-automation.md,Factory (L3),0,,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/features/suppress-unsuppress-feature.md,kb/cookbook/features/suppress-unsuppress-feature.md,Factory (L3),9,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/features/configuration-management.md; phase-4-integration/outputs/knowledge-base/cookbook/features/iterate-feature-tree.md; phase-4-integration/outputs/knowledge-base/cookbook/features/read-extrude-parameters.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/cookbook/index.md,kb/cookbook/index.md,Factory (L3),3,README.md; phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/getting-started.md,kb/getting-started.md,Factory (L3),3,README.md; phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/index.md,kb/index.md,Catalog,0,,regenerate with _tools/index.py
+phase-4-integration/outputs/knowledge-base/meta/coverage-report.md,kb/_meta/coverage-report.md,Catalog,3,README.md; phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/index.md,KB status pages; regenerate where possible
+phase-4-integration/outputs/knowledge-base/meta/gaps-and-next-steps.md,kb/_meta/gaps-and-next-steps.md,Catalog,5,AGENTS.md; CLAUDE.md; phase 1/docs/AGENTS.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md …,KB status pages; regenerate where possible
+phase-4-integration/outputs/knowledge-base/meta/source-attribution.md,kb/_meta/source-attribution.md,Catalog,2,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/index.md,KB status pages; regenerate where possible
+phase-4-integration/outputs/knowledge-base/patterns/anti-patterns.md,kb/patterns/anti-patterns.md,Factory (L3),6,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md; phase-4-integration/outputs/knowledge-base/getting-started.md; phase-4-integration/outputs/knowledge-base/index.md …,add frontmatter
+phase-4-integration/outputs/knowledge-base/patterns/best-practices.md,kb/patterns/best-practices.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/getting-started.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/patterns/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/patterns/index.md,kb/patterns/index.md,Factory (L3),0,,add frontmatter
+phase-4-integration/outputs/knowledge-base/patterns/patterns-library.md,kb/patterns/patterns-library.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/cookbook/index.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/patterns/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/advanced/custom-macro-feature.md,kb/workflows/advanced/custom-macro-feature.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/advanced/high-performance-geometry.md,kb/workflows/advanced/high-performance-geometry.md,Factory (L3),3,phase-4-integration/outputs/knowledge-base/api-reference/geometry/IMathUtility.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/advanced/multi-session-management.md,kb/workflows/advanced/multi-session-management.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/index.md,kb/workflows/index.md,Factory (L3),3,README.md; phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/cookbook/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/intermediate/addin-development-workflow.md,kb/workflows/intermediate/addin-development-workflow.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/getting-started.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/intermediate/assembly-analysis-workflow.md,kb/workflows/intermediate/assembly-analysis-workflow.md,Factory (L3),3,phase-4-integration/outputs/knowledge-base/getting-started.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/intermediate/erp-integration-pattern.md,kb/workflows/intermediate/erp-integration-pattern.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/intermediate/event-driven-automation.md,kb/workflows/intermediate/event-driven-automation.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/intermediate/standalone-app-architecture.md,kb/workflows/intermediate/standalone-app-architecture.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/simple/batch-file-processor.md,kb/workflows/simple/batch-file-processor.md,Factory (L3),4,phase-4-integration/outputs/knowledge-base/README.md; phase-4-integration/outputs/knowledge-base/getting-started.md; phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/simple/drawing-pdf-exporter.md,kb/workflows/simple/drawing-pdf-exporter.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/knowledge-base/workflows/simple/property-reader-writer.md,kb/workflows/simple/property-reader-writer.md,Factory (L3),2,phase-4-integration/outputs/knowledge-base/index.md; phase-4-integration/outputs/knowledge-base/workflows/index.md,add frontmatter
+phase-4-integration/outputs/validation-report.md,_archive/pipeline-v1/phase-4-integration/outputs/validation-report.md,Dead (pipeline),0,,
+phase-4-integration/validation-checklist.md,_archive/pipeline-v1/phase-4-integration/validation-checklist.md,Dead (pipeline),0,,
+report-reader-preview.html,addin/docs/report-reader-preview.html,Product (add-in sample),0,,
+scripts/package.json,_archive/pipeline-v1/scripts/package.json,Dead (pipeline),0,,
+scripts/promote-to-next-phase.js,_archive/pipeline-v1/scripts/promote-to-next-phase.js,Dead (pipeline),0,,
+scripts/run-phase.js,_archive/pipeline-v1/scripts/run-phase.js,Dead (pipeline),0,,
+scripts/validate-phase.js,_archive/pipeline-v1/scripts/validate-phase.js,Dead (pipeline),0,,
+sessions/2026-05-05.md,_archive/sessions/2026-05-05.md,Dead (history),0,,session notes
+sessions/2026-05-07.md,_archive/sessions/2026-05-07.md,Dead (history),1,CODEX_HANDOFF.md,session notes
+solidworks-api-research-2.md,_archive/solidworks-api-research-2.md,Dead (duplicate of kb),5,AGENTS.md; phase 1/docs/AGENTS.md; phase 1/docs/CODEX_HANDOFF.md; phase 1/solidworks-plugin/PLAN.md …,consolidated copy of the 72 kb files
+solidworks-plugin/PLAN.md,addin/PLAN.md,Product (code),5,AGENTS.md; docs/superpowers/plans/2026-11-02-batch-material-assignment.md; phase 1/docs/AGENTS.md; phase 1/handoff/2026-05-05.md …,
+solidworks-plugin/SwClaudeReview.Tests/Program.cs,addin/SwClaudeReview.Tests/Program.cs,Product (code),3,docs/superpowers/plans/2026-11-02-batch-material-assignment.md; sessions/2026-05-07.md; solidworks-plugin/TASKS.md,
+solidworks-plugin/SwClaudeReview.Tests/SwClaudeReview.Tests.csproj,addin/SwClaudeReview.Tests/SwClaudeReview.Tests.csproj,Product (code),1,CODEX_HANDOFF.md,
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/Newtonsoft.Json.dll,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/SolidWorks.Interop.sldworks.dll,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/SolidWorks.Interop.swconst.dll,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/SolidWorks.Interop.swpublished.dll,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/SwClaudeReview.Tests.exe,untrack,Dead (build output),2,CODEX_HANDOFF.md; solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/SwClaudeReview.Tests.pdb,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/SwClaudeReview.dll,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/bin/Release/SwClaudeReview.pdb,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+"solidworks-plugin/SwClaudeReview.Tests/obj/Release/.NETFramework,Version=v4.7.2.AssemblyAttributes.cs",untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.AssemblyReference.cache,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.CoreCompileInputs.cache,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.exe,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.pdb,untrack,Dead (build output),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/SwClaudeReview.Tests.csproj.nuget.dgspec.json,untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/SwClaudeReview.Tests.csproj.nuget.g.props,untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/SwClaudeReview.Tests.csproj.nuget.g.targets,untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/project.assets.json,untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview.Tests/obj/project.nuget.cache,untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview/.gitignore,addin/SwClaudeReview/.gitignore,Product (code),0,,
+solidworks-plugin/SwClaudeReview/Properties/AssemblyInfo.cs,addin/SwClaudeReview/Properties/AssemblyInfo.cs,Product (code),2,phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,
+solidworks-plugin/SwClaudeReview/SwClaudeReview.csproj,addin/SwClaudeReview/SwClaudeReview.csproj,Product (code),3,docs/superpowers/plans/2026-11-02-batch-material-assignment.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,
+solidworks-plugin/SwClaudeReview/SwClaudeReview.sln,addin/SwClaudeReview/SwClaudeReview.sln,Product (code),5,CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; phase 1/solidworks-plugin/TASKS.md; sessions/2026-05-05.md …,
+solidworks-plugin/SwClaudeReview/scripts/Register-Admin.ps1,addin/SwClaudeReview/scripts/Register-Admin.ps1,Product (code),3,phase 1/docs/CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,
+solidworks-plugin/SwClaudeReview/scripts/Register.bat,addin/SwClaudeReview/scripts/Register.bat,Product (code),3,phase 1/docs/CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,
+solidworks-plugin/SwClaudeReview/scripts/Register.ps1,addin/SwClaudeReview/scripts/Register.ps1,Product (code),3,phase 1/docs/CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,
+solidworks-plugin/SwClaudeReview/scripts/Unregister.bat,addin/SwClaudeReview/scripts/Unregister.bat,Product (code),2,phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,
+solidworks-plugin/SwClaudeReview/scripts/register-admin.log,untrack,Dead (build output),2,phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview/scripts/register-phase3.log,untrack,Dead (build output),0,,gitignore bin/ obj/ *.dll *.pdb *.exe *.log
+solidworks-plugin/SwClaudeReview/src/BatchMaterialAssignmentDialog.cs,addin/SwClaudeReview/src/BatchMaterialAssignmentDialog.cs,Product (code),1,docs/superpowers/plans/2026-11-02-batch-material-assignment.md,
+solidworks-plugin/SwClaudeReview/src/BatchMaterialAssignmentService.cs,addin/SwClaudeReview/src/BatchMaterialAssignmentService.cs,Product (code),1,docs/superpowers/plans/2026-11-02-batch-material-assignment.md,
+solidworks-plugin/SwClaudeReview/src/ClaudeClient.cs,addin/SwClaudeReview/src/ClaudeClient.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ClaudeConversationContext.cs,addin/SwClaudeReview/src/ClaudeConversationContext.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ClaudeSessionState.cs,addin/SwClaudeReview/src/ClaudeSessionState.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ClaudeTrafficGovernor.cs,addin/SwClaudeReview/src/ClaudeTrafficGovernor.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ClaudeUsageLedger.cs,addin/SwClaudeReview/src/ClaudeUsageLedger.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/DrawingMaterialSource.cs,addin/SwClaudeReview/src/DrawingMaterialSource.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ExportDatasetBuilder.cs,addin/SwClaudeReview/src/ExportDatasetBuilder.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/MateExtractor.cs,addin/SwClaudeReview/src/MateExtractor.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/MaterialAssignmentDialog.cs,addin/SwClaudeReview/src/MaterialAssignmentDialog.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/MaterialAssignmentService.cs,addin/SwClaudeReview/src/MaterialAssignmentService.cs,Product (code),1,docs/superpowers/plans/2026-11-02-batch-material-assignment.md,
+solidworks-plugin/SwClaudeReview/src/ModelExtractor.cs,addin/SwClaudeReview/src/ModelExtractor.cs,Product (code),2,phase 1/docs/AGENTS.md; phase 1/docs/CODEX_HANDOFF.md,
+solidworks-plugin/SwClaudeReview/src/ModelMemoryLoop.cs,addin/SwClaudeReview/src/ModelMemoryLoop.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/OllamaChat.cs,addin/SwClaudeReview/src/OllamaChat.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/PropertyAssistantDialog.cs,addin/SwClaudeReview/src/PropertyAssistantDialog.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/PropertySuggestionService.cs,addin/SwClaudeReview/src/PropertySuggestionService.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ReportBuilder.cs,addin/SwClaudeReview/src/ReportBuilder.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ReportReaderBuilder.cs,addin/SwClaudeReview/src/ReportReaderBuilder.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/ReviewPanel.cs,addin/SwClaudeReview/src/ReviewPanel.cs,Product (code),5,docs/superpowers/plans/2026-11-02-batch-material-assignment.md; phase 1/docs/CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md …,
+solidworks-plugin/SwClaudeReview/src/ScreenshotCapture.cs,addin/SwClaudeReview/src/ScreenshotCapture.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/SelectionExtractor.cs,addin/SwClaudeReview/src/SelectionExtractor.cs,Product (code),0,,
+solidworks-plugin/SwClaudeReview/src/SpecSheetService.cs,addin/SwClaudeReview/src/SpecSheetService.cs,Product (code),1,sessions/2026-05-07.md,
+solidworks-plugin/SwClaudeReview/src/SwClaudeReviewAddin.cs,addin/SwClaudeReview/src/SwClaudeReviewAddin.cs,Product (code),3,phase 1/docs/CODEX_HANDOFF.md; phase 1/handoff/2026-05-05.md; sessions/2026-05-05.md,
+solidworks-plugin/TASKS.md,addin/TASKS.md,Product (code),6,AGENTS.md; docs/superpowers/plans/2026-11-02-batch-material-assignment.md; phase 1/docs/AGENTS.md; phase 1/handoff/2026-05-05.md …,
+test-output-red/Newtonsoft.Json.dll,untrack,Dead (run debris),0,,gitignore
+test-output-red/SolidWorks.Interop.sldworks.dll,untrack,Dead (run debris),0,,gitignore
+test-output-red/SolidWorks.Interop.swconst.dll,untrack,Dead (run debris),0,,gitignore
+test-output-red/SolidWorks.Interop.swpublished.dll,untrack,Dead (run debris),0,,gitignore
+test-output-red/SwClaudeReview.dll,untrack,Dead (run debris),0,,gitignore
+test-output-red/SwClaudeReview.pdb,untrack,Dead (run debris),0,,gitignore
+test-output-sheetformat/Newtonsoft.Json.dll,untrack,Dead (run debris),0,,gitignore
+test-output-sheetformat/SolidWorks.Interop.sldworks.dll,untrack,Dead (run debris),0,,gitignore
+test-output-sheetformat/SolidWorks.Interop.swconst.dll,untrack,Dead (run debris),0,,gitignore
+test-output-sheetformat/SolidWorks.Interop.swpublished.dll,untrack,Dead (run debris),0,,gitignore
+test-output-sheetformat/SwClaudeReview.Tests.exe,untrack,Dead (run debris),3,CODEX_HANDOFF.md; solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt; solidworks-plugin/TASKS.md,gitignore
+test-output-sheetformat/SwClaudeReview.Tests.pdb,untrack,Dead (run debris),1,solidworks-plugin/SwClaudeReview.Tests/obj/Release/SwClaudeReview.Tests.csproj.FileListAbsolute.txt,gitignore
+test-output-sheetformat/SwClaudeReview.dll,untrack,Dead (run debris),0,,gitignore
+test-output-sheetformat/SwClaudeReview.pdb,untrack,Dead (run debris),0,,gitignore
+tests/agent.md,_archive/stubs/tests/agent.md,Dead (stub),0,,unfilled one-line role
+tmp/pdfs/apex-pdf-review/brief-page-1.png,untrack,Dead (run debris),0,,gitignore
+tmp/pdfs/apex-pdf-review/rules-page-16.png,untrack,Dead (run debris),0,,gitignore
+tmp/pdfs/apex-pdf-review/rules-page-3.png,untrack,Dead (run debris),0,,gitignore
+tmp/pdfs/apex-pdf-review/rules-page-38.png,untrack,Dead (run debris),0,,gitignore
+tmp/pdfs/apex-pdf-review/rules-page-42.png,untrack,Dead (run debris),0,,gitignore
+tmp/pdfs/apex-pdf-review/rules-page-53.png,untrack,Dead (run debris),0,,gitignore
+tmp/pdfs/apex-pdf-review/rules-page-55.png,untrack,Dead (run debris),0,,gitignore
+workflows/agent.md,_archive/stubs/workflows/agent.md,Dead (stub),0,,unfilled one-line role

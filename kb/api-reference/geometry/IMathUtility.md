@@ -165,7 +165,7 @@ Index:  0  1  2    <- rotation row 0 (X axis of local frame in world)
 
 ## Related Classes
 
-- [IComponent2](./IComponent2.md) — `GetTransform2()` returns IMathTransform
+- [IComponent2](../assemblies/IComponent2.md) — `GetTransform2()` returns IMathTransform
 - [IFace2](./geometry-interfaces.md) — `GetNormal()` returns double[] that can be wrapped in IMathVector
 
 ## See Also

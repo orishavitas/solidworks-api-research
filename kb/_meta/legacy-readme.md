@@ -24,20 +24,20 @@ Content is synthesized from official developer documentation, CodeStack communit
 ## How to Use This Knowledge Base
 
 ### "I want to get started"
-- Read [Getting Started](./getting-started.md) — covers setup, first automation, and learning path
-- Run [Connect to SOLIDWORKS from C#](./cookbook/connection-setup/connect-csharp-standalone.md) as your first code
+- Read [Getting Started](../getting-started.md) — covers setup, first automation, and learning path
+- Run [Connect to SOLIDWORKS from C#](../cookbook/connection-setup/connect-csharp-standalone.md) as your first code
 
 ### "I want to do a specific task"
-Use the quick lookup table below, or browse [cookbook/index.md](./cookbook/index.md)
+Use the quick lookup table below, or browse [cookbook/index.md](../cookbook/index.md)
 
 ### "I want to understand an API class"
-Browse [api-reference/index.md](./api-reference/index.md) — organized by category with object hierarchy
+Browse [api-reference/index.md](../api-reference/index.md) — organized by category with object hierarchy
 
 ### "I want to build a full workflow"
-Browse [workflows/index.md](./workflows/index.md) — organized by complexity with decision guide
+Browse [workflows/index.md](../workflows/index.md) — organized by complexity with decision guide
 
 ### "I want to avoid mistakes"
-Read [patterns/anti-patterns.md](./patterns/anti-patterns.md) first — covers the 8 most damaging pitfalls
+Read [patterns/anti-patterns.md](../patterns/anti-patterns.md) first — covers the 8 most damaging pitfalls
 
 ---
 
@@ -45,23 +45,23 @@ Read [patterns/anti-patterns.md](./patterns/anti-patterns.md) first — covers t
 
 | I want to... | Go here |
 |---|---|
-| Connect to SOLIDWORKS from C# | [connect-csharp-standalone.md](./cookbook/connection-setup/connect-csharp-standalone.md) |
-| Write a VBA macro | [connect-vba-macro.md](./cookbook/connection-setup/connect-vba-macro.md) |
-| Set up a .NET project | [project-setup-dotnet.md](./cookbook/connection-setup/project-setup-dotnet.md) |
-| Open and save a document | [open-save-document.md](./cookbook/document-management/open-save-document.md) |
-| Batch export drawings to PDF | [batch-export-pdf.md](./cookbook/document-management/batch-export-pdf.md) |
-| Batch export parts to STEP | [batch-export-step.md](./cookbook/document-management/batch-export-step.md) |
-| Read/write custom properties | [get-set-custom-properties.md](./cookbook/document-management/get-set-custom-properties.md) |
-| Iterate the feature tree | [iterate-feature-tree.md](./cookbook/features/iterate-feature-tree.md) |
-| Read extrude parameters | [read-extrude-parameters.md](./cookbook/features/read-extrude-parameters.md) |
-| Suppress or unsuppress features | [suppress-unsuppress-feature.md](./cookbook/features/suppress-unsuppress-feature.md) |
-| List assembly components | [get-components.md](./cookbook/assemblies/get-components.md) |
-| Navigate the assembly tree | [navigate-assembly-tree.md](./cookbook/assemblies/navigate-assembly-tree.md) |
-| Export all assembly parts | [batch-export-components.md](./cookbook/assemblies/batch-export-components.md) |
-| Insert a note on a drawing | [insert-note-annotation.md](./cookbook/drawings/insert-note-annotation.md) |
-| Build a SOLIDWORKS add-in | [basic-addin-skeleton.md](./cookbook/add-ins/basic-addin-skeleton.md) |
-| Process 100+ files automatically | [batch-file-processor.md](./workflows/simple/batch-file-processor.md) |
-| Build a professional add-in | [addin-development-workflow.md](./workflows/intermediate/addin-development-workflow.md) |
+| Connect to SOLIDWORKS from C# | [connect-csharp-standalone.md](../cookbook/connection-setup/connect-csharp-standalone.md) |
+| Write a VBA macro | [connect-vba-macro.md](../cookbook/connection-setup/connect-vba-macro.md) |
+| Set up a .NET project | [project-setup-dotnet.md](../cookbook/connection-setup/project-setup-dotnet.md) |
+| Open and save a document | [open-save-document.md](../cookbook/document-management/open-save-document.md) |
+| Batch export drawings to PDF | [batch-export-pdf.md](../cookbook/document-management/batch-export-pdf.md) |
+| Batch export parts to STEP | [batch-export-step.md](../cookbook/document-management/batch-export-step.md) |
+| Read/write custom properties | [get-set-custom-properties.md](../cookbook/document-management/get-set-custom-properties.md) |
+| Iterate the feature tree | [iterate-feature-tree.md](../cookbook/features/iterate-feature-tree.md) |
+| Read extrude parameters | [read-extrude-parameters.md](../cookbook/features/read-extrude-parameters.md) |
+| Suppress or unsuppress features | [suppress-unsuppress-feature.md](../cookbook/features/suppress-unsuppress-feature.md) |
+| List assembly components | [get-components.md](../cookbook/assemblies/get-components.md) |
+| Navigate the assembly tree | [navigate-assembly-tree.md](../cookbook/assemblies/navigate-assembly-tree.md) |
+| Export all assembly parts | [batch-export-components.md](../cookbook/assemblies/batch-export-components.md) |
+| Insert a note on a drawing | [insert-note-annotation.md](../cookbook/drawings/insert-note-annotation.md) |
+| Build a SOLIDWORKS add-in | [basic-addin-skeleton.md](../cookbook/add-ins/basic-addin-skeleton.md) |
+| Process 100+ files automatically | [batch-file-processor.md](../workflows/simple/batch-file-processor.md) |
+| Build a professional add-in | [addin-development-workflow.md](../workflows/intermediate/addin-development-workflow.md) |
 
 ---
 
@@ -178,7 +178,7 @@ knowledge-base/
 - **Detail-level method parameters:** Medium confidence (some inferred; verify against official API Help)
 - **IModelDocExtension, IFeatureManager:** Low confidence (stubs only; requires official docs)
 
-See [meta/coverage-report.md](./meta/coverage-report.md) for detailed confidence levels by class.
+See [meta/coverage-report.md](./coverage-report.md) for detailed confidence levels by class.
 
 ---
 
@@ -192,4 +192,4 @@ Content synthesized from:
 - Stack Overflow [solidworks-api] tag
 - SOLIDWORKS user forums
 
-See [meta/source-attribution.md](./meta/source-attribution.md) for full attribution.
+See [meta/source-attribution.md](./source-attribution.md) for full attribution.

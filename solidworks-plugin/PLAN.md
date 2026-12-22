@@ -5,9 +5,9 @@
 A SolidWorks COM add-in that extracts model and assembly data from the active document and sends it to the Claude API for AI-powered design review. The review is displayed in a task pane docked inside SolidWorks.
 
 **Primary sources:**
-- `../CODEX_solidworks_API.md` — build spec with exact code
-- `../solidworks-api-research-2.md` — authoritative SW API reference
-- `../CODEX_HANDOFF.md` — agent handoff with resolved conflicts and gotchas
+- `../_archive/history/CODEX_solidworks_API.md` — build spec with exact code
+- `../_archive/history/solidworks-api-research-2.md` — authoritative SW API reference
+- `../_archive/history/CODEX_HANDOFF.md` — agent handoff with resolved conflicts and gotchas
 
 ---
 
