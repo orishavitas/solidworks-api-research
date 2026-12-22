@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COMPULOCKS Report Reader Preview</title>
+  <style>
+    :root {
+      --compulocks-primary: #1D1F4A;
+      --compulocks-light-navy: #243469;
+      --compulocks-green-dark: #009966;
+      --compulocks-green-light: #1db274;
+      --compulocks-bg-light: #f2f2f2;
+      --compulocks-white: #ffffff;
+      --font-heading: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+      --font-body: 'Barlow', 'Segoe UI', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--compulocks-bg-light);
+      color: var(--compulocks-primary);
+      font-family: var(--font-body);
+    }
+    .page-header {
+      background: var(--compulocks-primary);
+      color: white;
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      font-family: var(--font-heading);
+      font-size: 30px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .brand span { color: var(--compulocks-green-light); }
+    .meta { text-align: right; color: rgba(255,255,255,.72); font-size: 13px; }
+    .meta strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 22px;
+      color: white;
+      font-weight: 500;
+    }
+    .strip {
+      background: var(--compulocks-light-navy);
+      color: rgba(255,255,255,.82);
+      padding: 14px 40px;
+      display: flex;
+      gap: 34px;
+      flex-wrap: wrap;
+    }
+    .stat b {
+      color: var(--compulocks-green-light);
+      font-family: var(--font-heading);
+      font-size: 28px;
+      margin-right: 8px;
+      font-weight: 500;
+    }
+    main { max-width: 1160px; margin: 0 auto; padding: 34px 24px 70px; }
+    .section-label {
+      font-family: var(--font-heading);
+      color: var(--compulocks-green-dark);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-size: 15px;
+      margin: 30px 0 14px;
+    }
+    .toolbar {
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) auto auto auto;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .toolbar input, .toolbar button {
+      border: 1px solid #d8dce5;
+      border-radius: 10px;
+      padding: 11px 13px;
+      font: inherit;
+      background: white;
+      color: var(--compulocks-primary);
+    }
+    .toolbar button {
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toolbar button.active {
+      background: var(--compulocks-green-dark);
+      color: white;
+      border-color: var(--compulocks-green-dark);
+    }
+    .report {
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-left: 6px solid var(--compulocks-green-dark);
+      border-radius: 16px;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+    .report.warn { border-left-color: #f5b945; }
+    .report.critical { border-left-color: #e03e3e; }
+    .report-head {
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      cursor: pointer;
+    }
+    .title {
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 7px;
+    }
+    .summary {
+      color: #4f5670;
+      line-height: 1.45;
+      font-size: 14px;
+    }
+    .badges {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      align-content: start;
+    }
+    .badge {
+      border-radius: 999px;
+      padding: 4px 10px;
+      background: #e6f7f1;
+      color: #007a50;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge.warn { background: #fef8e7; color: #9a6c00; }
+    .badge.critical { background: #fde8e8; color: #c0392b; }
+    .report-body {
+      display: none;
+      border-top: 1px solid #eceef4;
+      padding: 0;
+      background: #fafbfc;
+    }
+    .report.open .report-body { display: block; }
+    .frame {
+      margin: 16px;
+      border: 1px solid #d8dce5;
+      border-radius: 12px;
+      overflow: hidden;
+      background: white;
+    }
+    .frame-bar {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      background: #f2f4f7;
+      color: #5a6278;
+      font-size: 12px;
+      border-bottom: 1px solid #d8dce5;
+    }
+    .report-text {
+      padding: 18px;
+      white-space: pre-wrap;
+      line-height: 1.5;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 13px;
+      max-height: 360px;
+      overflow: auto;
+    }
+    .source-link { color: var(--compulocks-green-dark); font-weight: 700; }
+    @media (max-width: 760px) {
+      .page-header { display: block; }
+      .meta { text-align: left; margin-top: 10px; }
+      .toolbar { grid-template-columns: 1fr 1fr; }
+      .report-head { grid-template-columns: 1fr; }
+      .badges { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="brand">COMPULOCKS <span>.</span> Report Reader</div>
+    <div class="meta"><strong>R&D Design Review Deck</strong>Auto-generated from report folders</div>
+  </header>
+  <div class="strip">
+    <div class="stat"><b>12</b>Reports discovered</div>
+    <div class="stat"><b>5</b>Need attention</div>
+    <div class="stat"><b>18</b>BOM rows</div>
+    <div class="stat"><b>6</b>Missing properties</div>
+  </div>
+  <main>
+    <div class="section-label">Reader Controls</div>
+    <div class="toolbar">
+      <input id="search" placeholder="Search reports, filenames, findings..." oninput="filterReports()" />
+      <button id="allBtn" class="active" onclick="setFilter('all')">All</button>
+      <button id="warnBtn" onclick="setFilter('warn')">Warnings</button>
+      <button id="bomBtn" onclick="setFilter('bom')">BOM</button>
+    </div>
+
+    <div class="section-label">Reports</div>
+    <article class="report critical open" data-tags="critical warn properties bom">
+      <div class="report-head" onclick="toggleReport(this)">
+        <div>
+          <div class="title">Universal EMV Assembly - Full Report</div>
+          <div class="summary">High-priority assembly report. Missing material and finish properties, one unconnected component pair, and BOM fallback available as CSV.</div>
+        </div>
+        <div class="badges">
+          <span class="badge critical">Critical</span>
+          <span class="badge warn">Missing Props</span>
+          <span class="badge">BOM CSV</span>
+        </div>
+      </div>
+      <div class="report-body">
+        <div class="frame">
+          <div class="frame-bar"><span>Frame: original report body</span><a class="source-link" href="#">Open source</a></div>
+          <div class="report-text">Design Review
+
+- Material custom property is empty.
+- Finish custom property is empty.
+- Component pair Bracket-1 / Plate-1 has MateType = NONE.
+- Use components_bom.csv as the canonical fallback if BOM table insertion fails.</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report warn" data-tags="warn properties">
+      <div class="report-head" onclick="toggleReport(this)">
+        <div>
+          <div class="title">Grow Light Multi Core Concept - Property Review</div>
+          <div class="summary">Part report with good mass extraction and bounding box data. Revision and finish need confirmation before release packet export.</div>
+        </div>
+        <div class="badges">
+          <span class="badge warn">Revision</span>
+          <span class="badge warn">Finish</span>
+          <span class="badge">Part</span>
+        </div>
+      </div>
+      <div class="report-body">
+        <div class="frame">
+          <div class="frame-bar"><span>Frame: original report body</span><a class="source-link" href="#">Open source</a></div>
+          <div class="report-text">Summary
+
+Bounding box and mass data are available. Use Property Assistant to write approved values only after review.</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report" data-tags="bom">
+      <div class="report-head" onclick="toggleReport(this)">
+        <div>
+          <div class="title">Spec Sheet Draft Export</div>
+          <div class="summary">Drawing draft and export bundle produced beside the model. BOM table attempted in drawing; CSV remains the readable source of truth.</div>
+        </div>
+        <div class="badges">
+          <span class="badge">Spec Sheet</span>
+          <span class="badge">BOM</span>
+        </div>
+      </div>
+      <div class="report-body">
+        <div class="frame">
+          <div class="frame-bar"><span>Frame: export bundle</span><a class="source-link" href="#">Open folder</a></div>
+          <div class="report-text">Files:
+model_summary.csv
+custom_properties.csv
+components_bom.csv
+connections.csv
+analysis_findings.csv
+model_summary.json</div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <script>
+    let activeFilter = 'all';
+    function toggleReport(head) {
+      head.parentElement.classList.toggle('open');
+    }
+    function setFilter(filter) {
+      activeFilter = filter;
+      document.querySelectorAll('.toolbar button').forEach(b => b.classList.remove('active'));
+      const id = filter === 'all' ? 'allBtn' : filter === 'warn' ? 'warnBtn' : 'bomBtn';
+      document.getElementById(id).classList.add('active');
+      filterReports();
+    }
+    function filterReports() {
+      const q = document.getElementById('search').value.toLowerCase();
+      document.querySelectorAll('.report').forEach(report => {
+        const text = report.innerText.toLowerCase();
+        const tags = report.dataset.tags || '';
+        const filterOk = activeFilter === 'all' || tags.indexOf(activeFilter) >= 0;
+        const searchOk = !q || text.indexOf(q) >= 0;
+        report.style.display = filterOk && searchOk ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

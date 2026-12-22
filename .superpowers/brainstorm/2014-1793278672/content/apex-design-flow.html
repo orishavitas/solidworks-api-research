@@ -1,0 +1,70 @@
+<div style="max-width:1080px;margin:0 auto;font-family:Segoe UI,Arial,sans-serif;color:#18262f">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:6px solid #126f9b;padding:8px 0 18px;margin-bottom:24px">
+    <div>
+      <div style="font:700 12px Consolas,monospace;letter-spacing:.08em;color:#59717e">APEX / DESIGN COPILOT / CONCEPT FLOW</div>
+      <h2 style="font-size:34px;margin:8px 0 0;letter-spacing:-.04em">From a product request to a reviewable SolidWorks design.</h2>
+    </div>
+    <div style="font:700 12px Consolas,monospace;text-align:right;color:#59717e">CONCEPT 01<br>LOCAL-FIRST</div>
+  </div>
+
+  <div class="mockup" style="border:1px solid #b9c8cf;background:#fff;box-shadow:none">
+    <div class="mockup-header" style="background:#1b2c35;color:#fff;padding:12px 16px">Apex Design Copilot <span style="float:right;color:#9fd8ec">Ollama · Gemma 3 4B · local</span></div>
+    <div class="mockup-body" style="padding:0">
+      <div style="padding:20px;border-bottom:1px solid #d7e0e4;background:#f5f8f9">
+        <div class="label">YOUR REQUEST</div>
+        <div style="margin-top:8px;border:1px solid #90a9b4;background:#fff;padding:14px 16px;font-size:18px">Create an Apex enclosure for the new iPad mini 8.</div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:0">
+        <section style="padding:24px;border-right:1px solid #d7e0e4">
+          <div class="label">THE COPILOT’S PROPOSAL</div>
+          <h3 style="font-size:23px;margin:7px 0 12px">Build an Apex family member, not a one-off part.</h3>
+          <ol style="padding-left:22px;margin:0;line-height:1.7">
+            <li>Load the approved Apex tablet-enclosure template and family rules.</li>
+            <li>Confirm the iPad mini 8 physical envelope and connector/camera keep-outs.</li>
+            <li>Generate a new configuration with the correct bezel, back plate, mounts, and cable route.</li>
+            <li>Create the assembly, manufacturing drawing, and BOM from the resulting configuration.</li>
+            <li>Run the existing QC checks and present the output for review.</li>
+          </ol>
+          <div style="margin-top:20px;padding:14px 16px;border-left:4px solid #a86109;background:#fff3df">
+            <strong>Before it creates anything:</strong> it needs to resolve the tablet dimensions and choose the exact Apex family variant. It should never guess those into production geometry.
+          </div>
+        </section>
+
+        <section style="padding:24px;background:#f8fbfc">
+          <div class="label">MACRO PREVIEW</div>
+          <pre style="font-size:12px;line-height:1.55;margin:10px 0 0;padding:14px;background:#172a33;color:#e9f3f6;overflow:auto">CreateApexVariant(
+  device: "iPad mini 8",
+  family: "Apex",
+  sourceTemplate: "Apex_Tablet_Master",
+  outputs: ["assembly", "drawing", "BOM"]
+)
+
+ValidateClearances()
+ExportManufacturingPack()</pre>
+          <p style="font-size:13px;color:#4c6875;margin:14px 0 0">The actual macro is generated from approved Apex operations and shown in full before it can run.</p>
+        </section>
+      </div>
+
+      <div style="padding:20px 24px;border-top:1px solid #d7e0e4">
+        <div class="label">DECISIONS THE COPILOT SHOULD ASK FOR</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:9px">
+          <span style="padding:6px 10px;background:#e7f3f7;border:1px solid #b7dce8">device dimensions / source</span>
+          <span style="padding:6px 10px;background:#e7f3f7;border:1px solid #b7dce8">Apex mounting style</span>
+          <span style="padding:6px 10px;background:#e7f3f7;border:1px solid #b7dce8">power + cable route</span>
+          <span style="padding:6px 10px;background:#e7f3f7;border:1px solid #b7dce8">lock + branding options</span>
+        </div>
+      </div>
+
+      <div style="padding:18px 24px;background:#e9f4f7;display:flex;gap:12px;align-items:center;justify-content:space-between">
+        <strong>The macro never runs silently.</strong>
+        <div class="options" style="display:flex;gap:8px;margin:0">
+          <button class="mock-button option" data-choice="approve-flow" onclick="toggleSelect(this)" style="background:#126f9b;color:#fff;border:0;padding:10px 14px">This approval flow feels right</button>
+          <button class="mock-button option" data-choice="more-autonomy" onclick="toggleSelect(this)" style="background:#fff;color:#126f9b;border:1px solid #126f9b;padding:10px 14px">I want more autonomy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="subtitle" style="margin-top:18px">This is the first design loop, not the full feature list. The key decision is how much the copilot may decide before it must ask you.</p>
+</div>

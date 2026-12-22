@@ -1,0 +1,136 @@
+<style>
+  .brand-demo {
+    --compulocks-primary: #1D1F4A;
+    --compulocks-light-navy: #243469;
+    --compulocks-green-dark: #009966;
+    --compulocks-green-light: #1db274;
+    --compulocks-bg-light: #f2f2f2;
+    --compulocks-white: #ffffff;
+    font-family: Barlow, "Segoe UI", sans-serif;
+  }
+  .direction-card {
+    border: 1px solid #dfe2ec;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #fff;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .direction-card:hover { transform: translateY(-2px); box-shadow: 0 18px 34px rgba(29,31,74,.12); }
+  .mini-header {
+    background: var(--compulocks-primary);
+    color: white;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .mini-brand { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; letter-spacing: 1.6px; text-transform: uppercase; }
+  .mini-dot { color: var(--compulocks-green-light); }
+  .mini-strip {
+    background: var(--compulocks-light-navy);
+    color: rgba(255,255,255,.82);
+    padding: 8px 16px;
+    display: flex;
+    gap: 16px;
+    font-size: 11px;
+  }
+  .mini-num { color: var(--compulocks-green-light); font-weight: 700; font-size: 17px; }
+  .mini-body { padding: 16px; background: #f7f8fa; min-height: 260px; }
+  .micro-report {
+    background: white;
+    border: 1px solid #e2e4ea;
+    border-left: 5px solid var(--compulocks-green-dark);
+    border-radius: 12px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .micro-report .r-head { padding: 10px 12px; display: flex; justify-content: space-between; gap: 8px; }
+  .micro-title { font-weight: 700; color: var(--compulocks-primary); font-size: 13px; }
+  .micro-tag { font-size: 10px; color: #007a50; background: #e6f7f1; border-radius: 14px; padding: 2px 8px; white-space: nowrap; }
+  .micro-summary { padding: 0 12px 12px; color: #4f5670; font-size: 11px; line-height: 1.35; }
+  .micro-frame { margin: 0 12px 12px; height: 52px; border: 1px dashed #cfd5df; border-radius: 8px; background: linear-gradient(90deg,#fff,#f3f6f6); }
+  .split-demo { display: grid; grid-template-columns: 95px 1fr; min-height: 260px; }
+  .split-nav { background: #fff; border-right: 1px solid #e2e4ea; padding: 12px 9px; }
+  .nav-item { height: 24px; border-radius: 14px; background: #eef0f5; margin-bottom: 7px; }
+  .nav-item.active { background: var(--compulocks-green-dark); }
+  .reader-pane { padding: 14px; }
+  .big-frame { height: 150px; border: 1px solid #d7dbe5; background: white; border-radius: 12px; margin-top: 10px; }
+  .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .matrix .micro-report { margin: 0; min-height: 96px; }
+</style>
+
+<h2>Report Reader Direction</h2>
+<p class="subtitle">Based on your Compulocks digest reference: navy command header, green metric strip, dense cards, and readable operational summaries.</p>
+
+<div class="cards brand-demo">
+  <div class="direction-card card" data-choice="digest-stack" onclick="toggleSelect(this)">
+    <div class="mini-header">
+      <div class="mini-brand">COMPULOCKS <span class="mini-dot">·</span> Report Deck</div>
+      <div style="font-size:11px;opacity:.72">Auto-indexed</div>
+    </div>
+    <div class="mini-strip"><span><b class="mini-num">12</b> reports</span><span><b class="mini-num">7</b> warnings</span><span><b class="mini-num">4</b> exports</span></div>
+    <div class="mini-body">
+      <div class="micro-report">
+        <div class="r-head"><div class="micro-title">Grow Light Multi Core</div><div class="micro-tag">Design Review</div></div>
+        <div class="micro-summary">Summary first, key risks second, full report collapsed below.</div>
+        <div class="micro-frame"></div>
+      </div>
+      <div class="micro-report" style="border-left-color:#f5b945">
+        <div class="r-head"><div class="micro-title">Universal EMV Assembly</div><div class="micro-tag">BOM gaps</div></div>
+        <div class="micro-summary">Missing material, finish, suppressed mate, and export links visible before opening.</div>
+        <div class="micro-frame"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Digest Stack</h3>
+      <p>Recommended. One scrollable page with collapsible report frames, top metrics, filters, summaries, and source links.</p>
+    </div>
+  </div>
+
+  <div class="direction-card card" data-choice="left-index" onclick="toggleSelect(this)">
+    <div class="mini-header">
+      <div class="mini-brand">COMPULOCKS <span class="mini-dot">·</span> Reader</div>
+      <div style="font-size:11px;opacity:.72">Focused</div>
+    </div>
+    <div class="split-demo">
+      <div class="split-nav">
+        <div class="nav-item active"></div>
+        <div class="nav-item"></div>
+        <div class="nav-item"></div>
+        <div class="nav-item"></div>
+        <div class="nav-item"></div>
+      </div>
+      <div class="reader-pane">
+        <div class="micro-report">
+          <div class="r-head"><div class="micro-title">Selected Report</div><div class="micro-tag">Open</div></div>
+          <div class="micro-summary">Sidebar index controls one large report frame and its summary.</div>
+        </div>
+        <div class="big-frame"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Left Index Reader</h3>
+      <p>Best for deep review. Cleaner when reports are long, but weaker for comparing many reports at once.</p>
+    </div>
+  </div>
+
+  <div class="direction-card card" data-choice="comparison-wall" onclick="toggleSelect(this)">
+    <div class="mini-header">
+      <div class="mini-brand">COMPULOCKS <span class="mini-dot">·</span> Matrix</div>
+      <div style="font-size:11px;opacity:.72">Compare</div>
+    </div>
+    <div class="mini-strip"><span><b class="mini-num">A/B</b> compare</span><span><b class="mini-num">CSV</b> driven</span></div>
+    <div class="mini-body matrix">
+      <div class="micro-report"><div class="r-head"><div class="micro-title">Report A</div></div><div class="micro-summary">Risks, mass, BOM gaps.</div></div>
+      <div class="micro-report" style="border-left-color:#f5b945"><div class="r-head"><div class="micro-title">Report B</div></div><div class="micro-summary">Risks, mass, BOM gaps.</div></div>
+      <div class="micro-report" style="border-left-color:#243469"><div class="r-head"><div class="micro-title">Report C</div></div><div class="micro-summary">Spec sheet, properties.</div></div>
+      <div class="micro-report" style="border-left-color:#aaa"><div class="r-head"><div class="micro-title">Report D</div></div><div class="micro-summary">No findings.</div></div>
+    </div>
+    <div class="card-body">
+      <h3>Comparison Wall</h3>
+      <p>Good for portfolio scanning and triage. More visual, less comfortable for reading full report bodies.</p>
+    </div>
+  </div>
+</div>

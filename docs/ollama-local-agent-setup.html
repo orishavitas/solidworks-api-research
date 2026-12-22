@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SolidWorks Local AI Setup</title>
+  <style>
+    :root {
+      --ink: #17222d;
+      --steel: #47616f;
+      --paper: #f6f4ee;
+      --panel: #ffffff;
+      --line: #cbd5d9;
+      --blue: #126f9b;
+      --blue-pale: #e5f2f7;
+      --amber: #a86109;
+      --amber-pale: #fff2dc;
+      --green: #2d6a4f;
+      --green-pale: #e6f3eb;
+    }
+
+    * { box-sizing: border-box; }
+    html { background: var(--paper); color: var(--ink); }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Candara, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+    main { width: min(960px, calc(100% - 32px)); margin: 0 auto 64px; }
+    header {
+      border-bottom: 7px solid var(--blue);
+      padding: 42px 0 28px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+    }
+    .kicker {
+      color: var(--steel);
+      font: 700 0.82rem/1.2 Consolas, "Courier New", monospace;
+      letter-spacing: 0.08em;
+      margin: 0 0 8px;
+    }
+    h1 { font-size: clamp(2rem, 6vw, 3.7rem); line-height: 0.98; letter-spacing: -0.045em; margin: 0; }
+    h2 { font-size: 1.45rem; line-height: 1.15; margin: 0; }
+    h3 { font-size: 1rem; margin: 0 0 8px; }
+    p { max-width: 72ch; }
+    .revision {
+      color: var(--steel);
+      font: 600 0.78rem/1.35 Consolas, "Courier New", monospace;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .notice {
+      margin: 30px 0;
+      padding: 16px 18px;
+      border-left: 5px solid var(--amber);
+      background: var(--amber-pale);
+    }
+    .notice p { margin: 0; }
+    .route {
+      margin: 32px 0 26px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+    .route div { padding: 16px; border-right: 1px solid var(--line); }
+    .route div:last-child { border-right: 0; }
+    .route strong { display: block; font-size: 1.05rem; }
+    .route span { color: var(--steel); font-size: 0.9rem; }
+    .steps { counter-reset: setup; }
+    .step {
+      counter-increment: setup;
+      position: relative;
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 18px;
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+    }
+    .step::before {
+      content: counter(setup, decimal-leading-zero);
+      color: var(--blue);
+      font: 700 1.12rem/1 Consolas, "Courier New", monospace;
+      padding-top: 4px;
+    }
+    .step > div > :first-child { margin-top: 0; }
+    code { font-family: Consolas, "Courier New", monospace; font-size: 0.9em; }
+    pre {
+      margin: 14px 0;
+      padding: 16px 18px;
+      overflow-x: auto;
+      background: #192830;
+      color: #ecf5f7;
+      border-radius: 2px;
+      box-shadow: inset 4px 0 0 var(--blue);
+    }
+    pre code { font-size: 0.88rem; }
+    .check {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 5px 9px;
+      color: var(--green);
+      background: var(--green-pale);
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .after-update {
+      margin: 36px 0;
+      padding: 24px;
+      background: var(--blue-pale);
+      border: 1px solid #afd4e3;
+    }
+    .after-update h2 { color: #07577d; }
+    .troubleshoot { border-top: 1px solid var(--line); padding-top: 28px; }
+    details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+    summary { cursor: pointer; font-weight: 700; }
+    footer { color: var(--steel); font-size: 0.86rem; padding-top: 20px; }
+    @media (max-width: 650px) {
+      header { grid-template-columns: 1fr; }
+      .revision { text-align: left; }
+      .route { grid-template-columns: 1fr; }
+      .route div { border-right: 0; border-bottom: 1px solid var(--line); }
+      .route div:last-child { border-bottom: 0; }
+      .step { grid-template-columns: 40px 1fr; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="kicker">SOLIDWORKS / LOCAL AI / SETUP CARD</p>
+        <h1>Run the review agent on this workstation.</h1>
+      </div>
+      <p class="revision">LOCAL ROUTE<br>REV 1 · 29 OCT 2026</p>
+    </header>
+
+    <aside class="notice">
+      <p><strong>No <code>.env.local</code> is required.</strong> The SolidWorks add-in is a .NET Framework desktop application. It reads Windows user environment variables when needed; local Ollama needs no secret at all.</p>
+    </aside>
+
+    <section class="route" aria-label="Data route">
+      <div><strong>SolidWorks</strong><span>Extracts a model summary and optional screenshot.</span></div>
+      <div><strong>Ollama on this PC</strong><span>Receives the review request at <code>localhost:11434</code>.</span></div>
+      <div><strong>Gemma 3 4B</strong><span>Generates the response on the local GPU.</span></div>
+    </section>
+
+    <section class="steps" aria-label="Setup steps">
+      <article class="step">
+        <div>
+          <h2>Confirm Ollama is running</h2>
+          <p>Open PowerShell and check the Docker container. The status should say <code>Up</code>, with port <code>11434</code> published.</p>
+          <pre><code>docker ps --filter name=ollama</code></pre>
+          <p class="check">Expected: an ollama/ollama container listening on 0.0.0.0:11434.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div>
+          <h2>Download the local model</h2>
+          <p>Pull Gemma 3 4B into the existing Ollama volume. It is a vision-capable 4B model, useful for the plugin's model metadata and screenshots.</p>
+          <pre><code>docker exec -it ollama ollama pull gemma3:4b</code></pre>
+          <p>This is a one-time download of about 3.4 GB. The RTX 2000 Ada laptop GPU has enough memory for this quantized model; keep the initial context size modest for responsive reviews.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div>
+          <h2>Talk to Gemma directly</h2>
+          <p>Before connecting SolidWorks, make sure the model can answer locally.</p>
+          <pre><code>docker exec -it ollama ollama run gemma3:4b</code></pre>
+          <p>Ask: <code>Give me a three-item checklist for reviewing a mechanical part.</code> Type <code>/bye</code> when finished.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="after-update">
+      <h2>After the plugin gets local-provider support</h2>
+      <p>The current add-in only calls Anthropic. After the provider layer is added, set these Windows user variables once, then fully close and reopen SolidWorks.</p>
+      <pre><code>[Environment]::SetEnvironmentVariable("SW_AI_PROVIDER", "ollama", "User")
+[Environment]::SetEnvironmentVariable("OLLAMA_HOST", "http://localhost:11434", "User")
+[Environment]::SetEnvironmentVariable("OLLAMA_MODEL", "gemma3:4b", "User")</code></pre>
+      <p>These are settings, not secrets. A local-only setup sends the model summary and screenshot nowhere beyond this workstation.</p>
+    </section>
+
+    <section class="troubleshoot">
+      <h2>Quick checks</h2>
+      <details>
+        <summary>Ollama container is not listed</summary>
+        <p>Start Docker Desktop first, then run <code>docker start ollama</code>. If the container does not exist, use the original <code>docker run</code> command to create it.</p>
+      </details>
+      <details>
+        <summary>Gemma is slow or returns an out-of-memory error</summary>
+        <p>Close GPU-heavy applications, use <code>gemma3:1b</code> for a lightweight test, or reduce the context sent by the plugin. Do not use the 12B Gemma model on this 8 GB GPU.</p>
+      </details>
+      <details>
+        <summary>The plugin still says it needs an Anthropic key</summary>
+        <p>That is expected until the provider layer has been implemented and deployed. The environment variables above alone cannot change the currently released add-in.</p>
+      </details>
+    </section>
+
+    <footer>
+      The local route is deliberately separate from cloud API credentials. Keep a cloud provider as an explicit option, not an automatic fallback, when CAD data is confidential.
+    </footer>
+  </main>
+</body>
+</html>

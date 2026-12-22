@@ -8,7 +8,11 @@ A 4-phase research pipeline that builds a SOLIDWORKS API knowledge base from com
 
 **Phase 5 complete (2026-03-27)** — Knowledge base has 70+ documents. All critical stubs filled. All top-10 community-requested automations covered.
 
-**SwClaudeReview Phase 1 mostly complete (2026-05-05)** — The SOLIDWORKS COM add-in scaffold builds, registers, and loads/unloads successfully in local SOLIDWORKS automation. Remaining Phase 1 gate item is human visual confirmation that the `Claude Review` task pane renders the `Review Active Model` button and output box in the SOLIDWORKS UI.
+**SwClaudeReview active plugin expansion (2026-05-07)** - The SOLIDWORKS COM add-in now has review, QC checklist, connection analysis, full report, selection review, export data, property assistant, spec-sheet draft generation, Ask Claude, Reset Claude, per-model memory, and local smoke tests. The Release DLL was rebuilt into `solidworks-plugin/SwClaudeReview/bin/Release/SwClaudeReview.dll`; existing COM registration points to that DLL. Remaining live gates are SOLIDWORKS UI retests, especially `Generate Spec Sheet` after reopening SOLIDWORKS.
+
+**AI usage optimization status (2026-05-07)** - Current Claude calls use a local estimate only: `ceil(serializedPayload.Length / 4.0) + max_tokens`, tracked by a 10,000 estimated-token/minute governor. The plugin does not yet parse Anthropic `usage` or write per-call usage logs. Prompt caching and local Gemma 4 routing are design decisions only; implementation is pending.
+
+**SwClaudeReview local provider update (2026-10-29)** - The Release DLL now supports explicit local routing: `SW_AI_PROVIDER=ollama` sends every AI review action to `OLLAMA_HOST` (default `http://localhost:11434`) using `OLLAMA_MODEL` (default `gemma3:4b`). It sends model text and Full Report screenshots locally, needs no API key, and has no automatic cloud fallback. Any other setting retains the Anthropic route. Anthropic usage logging is already implemented. The normal Release DLL rebuilt successfully while SOLIDWORKS was closed; remaining gate is a live local review after reopening SOLIDWORKS.
 
 ### Knowledge Base Location
 
@@ -72,13 +76,17 @@ meta/                   # coverage-report, gaps-and-next-steps
 - **IPropertyManagerPage2 handler = separate [ComVisible] class** — not the add-in class.
 - **IExtrudeFeatureData2 requires AccessSelections/ReleaseSelectionAccess** around parameter access.
 - **GetComponents(true)** = top-level only; **GetComponents(false)** = all descendants flat.
+- **Claude token accounting is estimated, not actual** - `ClaudeClient` currently records `ceil(request JSON chars / 4) + max_tokens`; add actual `usage` parsing before trusting cost reports.
+- **Prompt caching should cache stable prefixes only** - cache system/model-context blocks, not volatile user questions, screenshots, recent answer text, or timestamps.
+- **Local model path should be provider-based** - use a provider abstraction and config file before adding Gemma 4/Ollama/llama.cpp so Claude remains the fallback for critical design review.
 
 ## SwClaudeReview Next Steps
 
-1. Manually confirm the Phase 1 task pane renders in SOLIDWORKS.
-2. If visual confirmation passes, mark the Phase 1 gate complete in `solidworks-plugin/TASKS.md`, `TODO.md`, and `CHANGELOG.md`.
-3. Start Phase 2 by implementing `solidworks-plugin/SwClaudeReview/src/ModelExtractor.cs` with `ModelSummary`, `ComponentSummary`, `MassSummary`, and `BoundingBoxSummary`.
-4. Wire the Phase 2 review button to extract and `Debug.Print` serialized model summaries only; do not start Claude API work until Phase 2 gates pass.
+1. Reopen SOLIDWORKS so it loads the rebuilt Release DLL, then test `Generate Spec Sheet` on a saved part and a saved assembly.
+2. If spec-sheet generation still fails, capture the exact new error; next suspect is SOLIDWORKS rejecting the chosen `.slddrt` inside `IDrawingDoc.SetupSheet5`, not path discovery.
+3. Implement per-call AI usage logging: parse Anthropic `usage`, log local estimate vs actual usage to `SwClaudeReviewExports\<model>\ai_usage.jsonl`, and surface last-call tokens in the task pane.
+4. Add provider abstraction for local Gemma 4 E4B via llama.cpp/Ollama-compatible local endpoint, with Claude as fallback for final reports and critical review.
+5. Add prompt caching only after actual usage logging exists, so cache writes/reads are verified instead of assumed.
 
 ## Gaps (Not Yet Documented)
 

@@ -6,7 +6,13 @@ A 4-phase research pipeline that builds a SOLIDWORKS API knowledge base from com
 
 ## Current Status
 
+**SwClaudeReview batch material assignment (2026-11-02)** - `Batch Assign Materials` is deployed and loaded in SOLIDWORKS. It recursively discovers saved parts under the active assembly and subassemblies, including unloaded parts opened silently for inspection. It takes each configuration's `Material` custom property or matching drawing notes, resolves only installed `.sldmat` definitions, and shows a review table where unknowns can be entered manually or explicitly unchecked to skip. All selected rows validate before any material is applied. A normal Release rebuild passed with 0 warnings/0 errors, the live action displayed its expected no-document message, and 25 isolated smoke tests passed. Remaining live acceptance: a disposable saved assembly with nested components, a manually resolved unknown, and an approved skip.
+
+**SwClaudeReview material assignment (2026-11-02)** - Source now adds an `Assign Material` task-pane action. It resolves a labeled text request or drawing-note callout against configured `.sldmat` databases, rejects ambiguous matches, requires explicit confirmation, applies the exact part material per active configuration, and synchronizes that configuration's `Material` custom property. A clean temporary Release build and 19 smoke tests passed; deployment and a live part/drawing test are pending because SOLIDWORKS is locking `bin\Release\SwClaudeReview.dll`.
+
 **Phase 5 complete (2026-03-27)** — Knowledge base has 70+ documents. All critical stubs filled. All top-10 community-requested automations covered.
+
+**SwClaudeReview local provider update (2026-10-29)** - The rebuilt add-in supports explicit local routing through Ollama: set `SW_AI_PROVIDER=ollama`, `OLLAMA_HOST=http://localhost:11434`, and `OLLAMA_MODEL=gemma3:4b`, then restart SOLIDWORKS. The local path needs no API key and has no automatic cloud fallback; the remaining gate is a live local review after reopening SOLIDWORKS.
 
 ### Knowledge Base Location
 

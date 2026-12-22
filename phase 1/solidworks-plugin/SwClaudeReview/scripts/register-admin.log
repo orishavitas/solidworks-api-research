@@ -1,0 +1,38 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260505173623
+Username: AzureAD\OriShavit
+RunAs User: AzureAD\OriShavit
+Configuration Name: 
+Machine: R-D1 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\OriShavit\Documents\GitHub\solidworks-api-research\solidworks-plugin\SwClaudeReview\scripts\Register-Admin.ps1
+Process ID: 17084
+PSVersion: 5.1.26100.8115
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8115
+BuildVersion: 10.0.26100.8115
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Microsoft .NET Framework Assembly Registration Utility version 4.8.9221.0
+for Microsoft .NET Framework version 4.8.9221.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+Types un-registered successfully
+Microsoft .NET Framework Assembly Registration Utility version 4.8.9221.0
+for Microsoft .NET Framework version 4.8.9221.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+RegAsm : warning RA0000 : Registering an unsigned assembly with /codebase can cause your assembly to interfere with othe
+r applications that may be installed on the same computer. The /codebase switch is intended to be used only with signed
+assemblies. Please give your assembly a strong name and re-register it.
+Types registered successfully
+Registration complete. Run Register.ps1 as Administrator, then restart SOLIDWORKS.
+SOLIDWORKS add-in registry entry created for {8d4025db-3f0a-4b6d-ae83-77d9527deae2}. Restart SOLIDWORKS.
+Admin registration completed.
+**********************
+Windows PowerShell transcript end
+End time: 20260505173624
+**********************

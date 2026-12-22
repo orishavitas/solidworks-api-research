@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "vPIq5p2MBKSY1/pY9df2czFxgcDcrC5SNRYx9vbgSvizJwBB6UNXQgl0yGGrRik9oJhywJVRnTW9edeAbuqyeg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\OriShavit\\documents\\github\\solidworks-api-research\\solidworks-plugin\\SwClaudeReview.Tests\\SwClaudeReview.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\OriShavit\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512",
+    "C:\\Users\\OriShavit\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
