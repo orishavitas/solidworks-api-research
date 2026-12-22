@@ -710,18 +710,18 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1793628557.289395,
-    "ast_hash": "bb6b93d52abcce7727217859c32cc8ff",
+    "mtime": 1793633068.982079,
+    "ast_hash": "de371028d1b1db0fa55dc83fb4534d19",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1793628555.2927747,
-    "ast_hash": "d8687e83796cfe51eb964e8bdf5b136f",
+    "mtime": 1793633067.111923,
+    "ast_hash": "f26eaa9bbbf8ca6cede09f59c66d7d1c",
     "semantic_hash": ""
   },
   "CODEX_HANDOFF.md": {
-    "mtime": 1793628558.2834592,
-    "ast_hash": "7d37ecc8464d1770327e6c99ec06788a",
+    "mtime": 1793633069.851107,
+    "ast_hash": "b299a61812f67e30b9aaaef3aa06c9b9",
     "semantic_hash": ""
   },
   "CODEX_solidworks_API.md": {
@@ -740,8 +740,8 @@
     "semantic_hash": ""
   },
   "TODO.md": {
-    "mtime": 1793628556.2907841,
-    "ast_hash": "8d27962095ff6bdd8f41bc0f4adf275f",
+    "mtime": 1793633068.0158496,
+    "ast_hash": "4cedda680292495f9e5696d30c3062a7",
     "semantic_hash": ""
   },
   "docs/Architecture.md": {
@@ -1715,13 +1715,13 @@
     "semantic_hash": ""
   },
   "solidworks-plugin/SwClaudeReview/obj/Release/SwClaudeReview.csproj.FileListAbsolute.txt": {
-    "mtime": 1793628542.1664994,
+    "mtime": 1793632843.8855476,
     "ast_hash": "2e3c0392b965d99b1b59b057a62b5fe2",
     "semantic_hash": ""
   },
   "solidworks-plugin/TASKS.md": {
-    "mtime": 1793628559.284239,
-    "ast_hash": "d1137c752c25ffd67147f777fd34da98",
+    "mtime": 1793633070.838203,
+    "ast_hash": "dbeff53361a6ea4648d4e578c77ab46d",
     "semantic_hash": ""
   },
   "tests/agent.md": {
@@ -1825,18 +1825,23 @@
     "semantic_hash": ""
   },
   ".superpowers/sdd/2026-11-02-batch-material-assignment/progress.md": {
-    "mtime": 1793628560.3312461,
-    "ast_hash": "6ae0244f37bf46900cd37245ca43e111",
+    "mtime": 1793633071.7441685,
+    "ast_hash": "e31b369c86a6e48c3fbc021ff5ae9052",
     "semantic_hash": ""
   },
   "docs/superpowers/plans/2026-11-02-batch-material-assignment.md": {
-    "mtime": 1793628491.6052134,
-    "ast_hash": "c4e9821e6f69d5f8ee8924804820a3a0",
+    "mtime": 1793628583.325311,
+    "ast_hash": "a30d4867cbd7c5c439e75080230080d1",
     "semantic_hash": ""
   },
   "docs/superpowers/specs/2026-11-02-batch-material-assignment-design.md": {
     "mtime": 1793628086.529829,
     "ast_hash": "b88c4f7a686129e178638a10305049c4",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md": {
+    "mtime": 1793714938.4225645,
+    "ast_hash": "16b7c29f5546f80b02dea77eb7c739d2",
     "semantic_hash": ""
   }
 }

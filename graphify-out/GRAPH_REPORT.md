@@ -1,16 +1,16 @@
-# Graph Report - solidworks-api-research  (2026-11-02)
+# Graph Report - solidworks-api-research  (2026-12-22)
 
 ## Corpus Check
-- 346 files · ~328,287 words
+- 347 files · ~329,524 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 5697 nodes · 6212 edges · 457 communities (429 shown, 28 thin omitted)
+- 5710 nodes · 6224 edges · 458 communities (430 shown, 28 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 52 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c9d6a686`
+- Built from commit: `4bea32fa`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -451,6 +451,7 @@
 - [[_COMMUNITY_Community 454|Community 454]]
 - [[_COMMUNITY_Community 455|Community 455]]
 - [[_COMMUNITY_Community 456|Community 456]]
+- [[_COMMUNITY_Community 457|Community 457]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `thread` - 34 edges
@@ -471,7 +472,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (457 total, 28 thin omitted)
+## Communities (458 total, 28 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.16
@@ -1898,16 +1899,16 @@ Cohesion: 0.40
 Nodes (3): ISldWorks, ScreenshotCapture, SwClaudeReview
 
 ### Community 370 - "Community 370"
-Cohesion: 0.33
-Nodes (5): cases, E_MPa, limitations, model, status
+Cohesion: 0.40
+Nodes (4): E_MPa, limitations, model, status
 
 ### Community 371 - "Community 371"
 Cohesion: 0.40
 Nodes (5): H1800_F1, base_moment_Nm, I_mm4, root_bending_stress_MPa, tip_deflection_mm
 
 ### Community 372 - "Community 372"
-Cohesion: 0.40
-Nodes (5): H1800_F10, base_moment_Nm, I_mm4, root_bending_stress_MPa, tip_deflection_mm
+Cohesion: 0.33
+Nodes (6): cases, H1800_F10, base_moment_Nm, I_mm4, root_bending_stress_MPa, tip_deflection_mm
 
 ### Community 373 - "Community 373"
 Cohesion: 0.40
@@ -2105,8 +2106,12 @@ Nodes (7): Batch Material Assignment Implementation Plan, Global Constraints, Re
 Cohesion: 0.29
 Nodes (6): Batch Material Assignment Design, Boundaries, Intent, Live acceptance criteria, Review and apply contract, Source precedence
 
+### Community 457 - "Community 457"
+Cohesion: 0.15
+Nodes (12): Acceptance criteria, Agent responsibilities, ECO export contract, Goals, Intent, Material registry, Non-goals for the first release, Product boundary and mass policy (+4 more)
+
 ## Knowledge Gaps
-- **3687 isolated node(s):** `allow`, `PreToolUse`, `format_version`, `chunk_size_bytes`, `files` (+3682 more)
+- **3698 isolated node(s):** `allow`, `PreToolUse`, `format_version`, `chunk_size_bytes`, `files` (+3693 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -2115,10 +2120,8 @@ _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ReviewPanel` connect `Community 0` to `Community 55`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
-- **Why does `ClaudeSessionState` connect `Community 2` to `Community 241`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **What connects `allow`, `PreToolUse`, `format_version` to the rest of the system?**
-  _3703 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _3714 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 3` be split into smaller, more focused modules?**
   _Cohesion score 0.13675213675213677 - nodes in this community are weakly interconnected._
 - **Should `Community 14` be split into smaller, more focused modules?**
@@ -2127,3 +2130,5 @@ _Questions this graph is uniquely positioned to answer:_
   _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
 - **Should `Community 22` be split into smaller, more focused modules?**
   _Cohesion score 0.05632360471070148 - nodes in this community are weakly interconnected._
+- **Should `Community 23` be split into smaller, more focused modules?**
+  _Cohesion score 0.06236786469344609 - nodes in this community are weakly interconnected._

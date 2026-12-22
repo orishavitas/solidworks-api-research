@@ -1910,7 +1910,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "verification_g03_mechanical_screening_cases",
-      "community": 370,
+      "community": 372,
       "norm_label": "cases"
     },
     {
@@ -10120,7 +10120,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "phase_1_solidworks_plugin_swclaudereview_obj_project_assets_json_obj_project_assets_targets_netframework_version_v4_7_2_win",
-      "community": 245,
+      "community": 225,
       "norm_label": ".netframework,version=v4.7.2/win"
     },
     {
@@ -10180,7 +10180,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "phase_1_solidworks_plugin_swclaudereview_obj_project_assets_json_obj_project_assets_targets_netframework_version_v4_7_2_win_x86",
-      "community": 225,
+      "community": 245,
       "norm_label": ".netframework,version=v4.7.2/win-x86"
     },
     {
@@ -14250,7 +14250,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "solidworks_plugin_swclaudereview_obj_project_assets_json_obj_project_assets_targets_netframework_version_v4_7_2",
-      "community": 239,
+      "community": 254,
       "norm_label": ".netframework,version=v4.7.2"
     },
     {
@@ -14360,7 +14360,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "solidworks_plugin_swclaudereview_obj_project_assets_json_obj_project_assets_targets_netframework_version_v4_7_2_win",
-      "community": 254,
+      "community": 239,
       "norm_label": ".netframework,version=v4.7.2/win"
     },
     {
@@ -23222,6 +23222,136 @@
       "id": "specs_2026_11_02_batch_material_assignment_design_live_acceptance_criteria",
       "community": 455,
       "norm_label": "live acceptance criteria"
+    },
+    {
+      "label": "2026-11-03-solidworks-eco-material-workflow-design.md",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design",
+      "community": 457,
+      "norm_label": "2026-11-03-solidworks-eco-material-workflow-design.md"
+    },
+    {
+      "label": "SOLIDWORKS ECO Material Workflow Design",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "community": 457,
+      "norm_label": "solidworks eco material workflow design"
+    },
+    {
+      "label": "Intent",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_intent",
+      "community": 457,
+      "norm_label": "intent"
+    },
+    {
+      "label": "Goals",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_goals",
+      "community": 457,
+      "norm_label": "goals"
+    },
+    {
+      "label": "Non-goals for the first release",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_non_goals_for_the_first_release",
+      "community": 457,
+      "norm_label": "non-goals for the first release"
+    },
+    {
+      "label": "Product boundary and mass policy",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_product_boundary_and_mass_policy",
+      "community": 457,
+      "norm_label": "product boundary and mass policy"
+    },
+    {
+      "label": "Material registry",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_material_registry",
+      "community": 457,
+      "norm_label": "material registry"
+    },
+    {
+      "label": "SOLIDWORKS integration",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_integration",
+      "community": 457,
+      "norm_label": "solidworks integration"
+    },
+    {
+      "label": "UX",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L62",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_ux",
+      "community": 457,
+      "norm_label": "ux"
+    },
+    {
+      "label": "ECO export contract",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L76",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_eco_export_contract",
+      "community": 457,
+      "norm_label": "eco export contract"
+    },
+    {
+      "label": "Verification and review",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L87",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_verification_and_review",
+      "community": 457,
+      "norm_label": "verification and review"
+    },
+    {
+      "label": "Agent responsibilities",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_agent_responsibilities",
+      "community": 457,
+      "norm_label": "agent responsibilities"
+    },
+    {
+      "label": "Acceptance criteria",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "specs_2026_11_03_solidworks_eco_material_workflow_design_acceptance_criteria",
+      "community": 457,
+      "norm_label": "acceptance criteria"
     },
     {
       "label": "agent.md",
@@ -85254,6 +85384,126 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_acceptance_criteria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_agent_responsibilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_eco_export_contract",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_goals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_intent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_material_registry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_non_goals_for_the_first_release",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_product_boundary_and_mass_policy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_integration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_ux",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/superpowers/specs/2026-11-03-solidworks-eco-material-workflow-design.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "specs_2026_11_03_solidworks_eco_material_workflow_design_solidworks_eco_material_workflow_design",
+      "target": "specs_2026_11_03_solidworks_eco_material_workflow_design_verification_and_review",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "integrations/agent.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -119433,5 +119683,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c9d6a6868a088b32b483f5ce96d1219f3af363ca"
+  "built_at_commit": "4bea32fadd03b8a5b7ad6f3fe6c579bd1f150a2a"
 }
