@@ -1,0 +1,125 @@
+{
+ "schema": "solidworks-agent-method/1.0",
+ "asOf": "2026-11-17",
+ "environment": {
+  "os": "Windows 11",
+  "cad": "SolidWorks 2021 SP5.1, already running with the user's files open",
+  "compiler": "C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /platform:x64",
+  "references": [
+   "SolidWorks.Interop.sldworks.dll",
+   "SolidWorks.Interop.swconst.dll"
+  ],
+  "shell": "PowerShell, one process per step",
+  "attach": "(SldWorks)Marshal.GetActiveObject(\"SldWorks.Application\")"
+ },
+ "programLayout": {
+  "pattern": "one executable per job; main builder takes <step> [SAVE]",
+  "guards": [
+   "abort unless ActiveDoc.GetPathName() ends with the expected file name",
+   "if GetActiveSketch2() != null, set AddToDB=false and InsertSketch(true) before anything else",
+   "register an UnhandledException handler that closes an open sketch",
+   "SetUserPreferenceToggle(swInputDimValOnCreate, false) so no dimension dialogs appear"
+  ],
+  "guardOverride": "Use a FULL-path match (case-insensitive), as the method's prose states, not the ends-with-file-name match in guards[0].",
+  "naming": "rename every new feature: Feature.Name = '<PREFIX>_<What>'"
+ },
+ "apiByTask": {
+  "activateFile": "SldWorks.ActivateDoc3(title, false, swDontRebuildActiveDoc, ref err); verify by path",
+  "openSketchOnPlane": "Extension.SelectByID2(planeName, 'PLANE', 0,0,0, false, 0, null, 0); SketchManager.InsertSketch(true)",
+  "openSketchOnFace": "((Entity)face).Select4(false, null); SketchManager.InsertSketch(true)",
+  "modelToSketch": "(MathTransform)Sketch.ModelToSketchTransform; convert every model point before drawing",
+  "fastDrawing": "SketchManager.AddToDB = true while drawing, false before closing",
+  "draw": [
+   "CreateLine",
+   "CreateArc",
+   "Create3PointArc",
+   "CreateCircleByRadius",
+   "CreateSpline2",
+   "SketchOffset2",
+   "CreateFillet"
+  ],
+  "referencePlane": "FeatureManager.InsertRefPlane(8, distance, 0,0,0,0); check the plane transform, flip (8|256) if wrong side",
+  "extrude": "FeatureManager.FeatureExtrusion3(...); Merge=false gives a separate body",
+  "cut": "FeatureManager.FeatureCut4(...); single direction, blind or through-all",
+  "scopeToBody": "select sketch, then Body2.Select2(true, SelectData with Mark = 8); FeatureCut4 with UseFeatScope=true, UseAutoSelect=false",
+  "fillet": "FeatureManager.FeatureFillet3(options, r1, r2, rho, type, overflow, profile, ...); asymmetric = swFeatureFilletAsymmetric + r1/r2, conic = swFeatureFilletConicRho",
+  "loftCut": "select section sketches with mark 1 in order, target body with mark 8, FeatureManager.InsertCutBlend(...)",
+  "combine": "select bodies with mark 2, FeatureManager.InsertCombineFeature(SWBODYADD, null, null)",
+  "insertPart": "PartDoc.InsertPart3(path, swInsertPartImportSolids, '') then InsertMoveCopyBody2 to position",
+  "editExistingSketch": "select sketch feature, ModelDoc2.EditSketch(), delete all segments, redraw, InsertSketch(true)",
+  "delete": "Feature.Select2(false, 0); Extension.DeleteSelection2(0 or swDelete_Absorbed)",
+  "rebuild": "ForceRebuild3(false)",
+  "errors": "walk FirstFeature/GetNextFeature, GetErrorCode2(out warning); skip suppressed features",
+  "save": "Save3(1, ref err, ref warn) only when errors == 0",
+  "screenshot": "ShowNamedView2(view), ViewZoomTo2(region in view coordinates), Extension.SaveAs(png)"
+ },
+ "measurement": {
+  "trust": [
+   "Body2.GetExtremePoint(dx,dy,dz)",
+   "Edge.GetCurveParams3 start/end points",
+   "Surface.PlaneParams / CylinderParams",
+   "Curve.CircleParams",
+   "Face2.GetArea",
+   "Body2.GetMassProperties volume"
+  ],
+  "doNotTrust": [
+   "Body2.GetBodyBox",
+   "Face2.GetBox on curved faces"
+  ],
+  "clash": "Body2.Copy both bodies, Operations2(SWBODYINTERSECT), sum volumes; pass = 0"
+ },
+ "stepLoop": [
+  "guard: right file, no open sketch",
+  "sketch geometry from dimensions",
+  "create feature",
+  "measure the result against the intended value",
+  "if wrong: delete the feature, try the other direction or order, measure again",
+  "rebuild and read all error codes",
+  "save only at zero errors",
+  "clash check and screenshot for human review"
+ ],
+ "pitfalls": [
+  {
+   "symptom": "late-bound scripting cannot call the API",
+   "fix": "compiled C# with interop DLLs"
+  },
+  {
+   "symptom": "SetCoords fails on constrained sketch points",
+   "fix": "delete and redraw"
+  },
+  {
+   "symptom": "feature scope set after creation does not stick",
+   "fix": "preselect the body with mark 8"
+  },
+  {
+   "symptom": "exception leaves a sketch open; later steps fail",
+   "fix": "close open sketches at start and in a crash handler"
+  },
+  {
+   "symptom": "RPC_E_DISCONNECTED on a face",
+   "fix": "face object went stale after a feature; look it up again"
+  },
+  {
+   "symptom": "fillet error code 13 after editing an earlier sketch",
+   "fix": "delete the fillet and recreate it at the end of the tree"
+  },
+  {
+   "symptom": "find-by-box picks the wrong face",
+   "fix": "select faces by exact plane parameters, not by box"
+  },
+  {
+   "symptom": "leftover sketch named like a new one",
+   "fix": "delete orphan sketches (no children) before a step"
+  },
+  {
+   "symptom": "user switches windows while a step runs",
+   "fix": "activate by path before every step"
+  }
+ ],
+ "humanInTheLoop": [
+  "never write to the original file; work in copies",
+  "change only what was asked",
+  "show a screenshot after every visible change",
+  "read a drawing dimension's datum (end or centre, which surface) before using it, and show the reading"
+ ]
+}

@@ -1,3 +1,15 @@
+---
+title: "Geometry API Reference"
+type: api-card
+layer: B
+tasks: [readme, geometry, api-card]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Geometry API Reference
 
 This section covers the core SOLIDWORKS geometry interfaces used for body, face, and edge interrogation.

@@ -1,3 +1,15 @@
+---
+title: ".NET Project Setup for SOLIDWORKS API Development"
+type: recipe
+layer: B
+tasks: [project-setup-dotnet, setup-dotnet, connection-setup, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # .NET Project Setup for SOLIDWORKS API Development
 
 **Difficulty:** Basic

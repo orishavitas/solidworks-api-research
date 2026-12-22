@@ -1,3 +1,15 @@
+---
+title: "High-Performance Geometry Operations"
+type: workflow
+layer: B
+tasks: [high-performance-geometry, performance-geometry, advanced, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # High-Performance Geometry Operations
 
 **Complexity:** Advanced

@@ -1,3 +1,16 @@
+---
+title: "IExtrudeFeatureData2"
+type: api-card
+layer: B
+interface: IExtrudeFeatureData2
+tasks: [extrude-feature-data2, feature-data2, features, api-card]
+confidence: high
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IExtrudeFeatureData2
 
 **Namespace:** SolidWorks.Interop.sldworks

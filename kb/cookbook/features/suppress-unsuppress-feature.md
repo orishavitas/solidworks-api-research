@@ -1,3 +1,15 @@
+---
+title: "Suppress and Unsuppress Features"
+type: recipe
+layer: B
+tasks: [suppress-unsuppress-feature, unsuppress-feature, features, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Suppress and Unsuppress Features
 
 **Difficulty:** Basic

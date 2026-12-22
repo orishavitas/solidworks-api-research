@@ -1,3 +1,15 @@
+---
+title: "Get All Assembly Components"
+type: recipe
+layer: B
+tasks: [get-components, assemblies, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Get All Assembly Components
 
 **Difficulty:** Basic

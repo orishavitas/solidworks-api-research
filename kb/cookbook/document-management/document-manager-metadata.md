@@ -1,3 +1,15 @@
+---
+title: "Document Manager API — Metadata Without SOLIDWORKS"
+type: recipe
+layer: B
+tasks: [document-manager-metadata, manager-metadata, document-management, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Document Manager API — Metadata Without SOLIDWORKS
 
 **Difficulty:** Intermediate

@@ -1,3 +1,15 @@
+---
+title: "Drawing-to-PDF Batch Exporter"
+type: workflow
+layer: B
+tasks: [drawing-pdf-exporter, pdf-exporter, simple, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Drawing-to-PDF Batch Exporter
 
 **Complexity:** Simple

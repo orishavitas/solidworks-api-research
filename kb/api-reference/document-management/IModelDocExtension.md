@@ -1,3 +1,16 @@
+---
+title: "IModelDocExtension"
+type: api-card
+layer: B
+interface: IModelDocExtension
+tasks: [model-doc-extension, doc-extension, document-management, api-card]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IModelDocExtension
 
 **Namespace:** SolidWorks.Interop.sldworks

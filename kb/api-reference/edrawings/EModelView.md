@@ -1,3 +1,16 @@
+---
+title: "EModelView"
+type: api-card
+layer: B
+interface: EModelView
+tasks: [e-model-view, model-view, edrawings, api-card]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # EModelView
 
 **Namespace:** SolidWorks.Interop.eDrawings

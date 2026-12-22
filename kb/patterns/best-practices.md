@@ -1,3 +1,15 @@
+---
+title: "SOLIDWORKS API Best Practices"
+type: pattern
+layer: B
+tasks: [best-practices, patterns, pattern]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # SOLIDWORKS API Best Practices
 
 Consolidated best practices organized by topic.

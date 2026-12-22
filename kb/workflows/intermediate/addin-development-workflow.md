@@ -1,3 +1,15 @@
+---
+title: "Add-in Development Workflow"
+type: workflow
+layer: B
+tasks: [addin-development-workflow, development-workflow, intermediate, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Add-in Development Workflow
 
 **Complexity:** Moderate

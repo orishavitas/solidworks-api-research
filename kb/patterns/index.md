@@ -1,3 +1,15 @@
+---
+title: "Patterns — Navigation"
+type: pattern
+layer: B
+tasks: [index, patterns, pattern]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Patterns — Navigation
 
 Three documents cover patterns, practices, and pitfalls for SOLIDWORKS API development.

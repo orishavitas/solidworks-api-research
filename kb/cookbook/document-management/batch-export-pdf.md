@@ -1,3 +1,15 @@
+---
+title: "Batch Export Drawings to PDF"
+type: recipe
+layer: B
+tasks: [batch-export-pdf, export-pdf, document-management, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Batch Export Drawings to PDF
 
 **Difficulty:** Intermediate

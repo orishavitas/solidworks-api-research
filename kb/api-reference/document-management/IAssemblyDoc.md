@@ -1,3 +1,16 @@
+---
+title: "IAssemblyDoc"
+type: api-card
+layer: B
+interface: IAssemblyDoc
+tasks: [assembly-doc, document-management, api-card]
+confidence: high
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IAssemblyDoc
 
 **Namespace:** SolidWorks.Interop.sldworks

@@ -1,3 +1,15 @@
+---
+title: "Event-Driven Automation"
+type: workflow
+layer: B
+tasks: [event-driven-automation, driven-automation, intermediate, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Event-Driven Automation
 
 **Complexity:** Moderate

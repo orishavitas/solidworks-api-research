@@ -1,3 +1,16 @@
+---
+title: "ICustomPropertyManager"
+type: api-card
+layer: B
+interface: ICustomPropertyManager
+tasks: [custom-property-manager, property-manager, custom-properties, api-card]
+confidence: high
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # ICustomPropertyManager
 
 **Namespace:** SolidWorks.Interop.sldworks

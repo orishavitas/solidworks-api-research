@@ -1,3 +1,15 @@
+---
+title: "Custom Macro Feature Development"
+type: workflow
+layer: B
+tasks: [custom-macro-feature, macro-feature, advanced, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Custom Macro Feature Development
 
 **Complexity:** Advanced

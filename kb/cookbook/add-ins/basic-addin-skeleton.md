@@ -1,3 +1,15 @@
+---
+title: "Basic SOLIDWORKS Add-in Skeleton"
+type: recipe
+layer: B
+tasks: [basic-addin-skeleton, addin-skeleton, add-ins, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Basic SOLIDWORKS Add-in Skeleton
 
 **Difficulty:** Intermediate

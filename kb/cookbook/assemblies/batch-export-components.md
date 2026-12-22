@@ -1,3 +1,15 @@
+---
+title: "Batch Export Assembly Components"
+type: recipe
+layer: B
+tasks: [batch-export-components, export-components, assemblies, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Batch Export Assembly Components
 
 **Difficulty:** Intermediate

@@ -1,3 +1,16 @@
+---
+title: "IConfiguration"
+type: api-card
+layer: B
+interface: IConfiguration
+tasks: [configuration, document-management, api-card]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IConfiguration
 
 **Namespace:** SolidWorks.Interop.sldworks

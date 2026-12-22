@@ -1,3 +1,15 @@
+---
+title: "Batch File Processor"
+type: workflow
+layer: B
+tasks: [batch-file-processor, file-processor, simple, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Batch File Processor
 
 **Complexity:** Simple

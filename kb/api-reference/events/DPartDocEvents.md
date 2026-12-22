@@ -1,3 +1,16 @@
+---
+title: "DPartDocEvents"
+type: api-card
+layer: B
+interface: DPartDocEvents
+tasks: [part-doc-events, doc-events, events, api-card]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # DPartDocEvents
 
 **Namespace:** SolidWorks.Interop.sldworks

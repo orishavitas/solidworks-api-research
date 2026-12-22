@@ -1,3 +1,15 @@
+---
+title: "Extract Bill of Materials to CSV"
+type: recipe
+layer: B
+tasks: [extract-bom-to-csv, bom-to-csv, assemblies, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Extract Bill of Materials to CSV
 
 **Difficulty:** Intermediate

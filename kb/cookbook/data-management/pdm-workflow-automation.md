@@ -1,3 +1,15 @@
+---
+title: "PDM Workflow Automation — Batch State Transitions"
+type: recipe
+layer: B
+tasks: [pdm-workflow-automation, workflow-automation, data-management, recipe]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # PDM Workflow Automation — Batch State Transitions
 
 **Difficulty:** Advanced

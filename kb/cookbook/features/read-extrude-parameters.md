@@ -1,3 +1,15 @@
+---
+title: "Read and Set Extrude Feature Parameters"
+type: recipe
+layer: B
+tasks: [read-extrude-parameters, extrude-parameters, features, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Read and Set Extrude Feature Parameters
 
 **Difficulty:** Intermediate

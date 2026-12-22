@@ -1,3 +1,15 @@
+---
+title: "Anti-Patterns Catalog"
+type: pattern
+layer: B
+tasks: [anti-patterns, patterns, pattern]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Anti-Patterns Catalog
 
 What NOT to do when working with the SOLIDWORKS API. Each anti-pattern is documented with what goes wrong and how to fix it.

@@ -1,3 +1,15 @@
+---
+title: "Standalone App Architecture"
+type: workflow
+layer: B
+tasks: [standalone-app-architecture, app-architecture, intermediate, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Standalone App Architecture
 
 **Complexity:** Moderate

@@ -1,3 +1,15 @@
+---
+title: "Geometry Interfaces: IBody2, IFace2, IEdge"
+type: api-card
+layer: B
+tasks: [geometry-interfaces, geometry, api-card]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Geometry Interfaces: IBody2, IFace2, IEdge
 
 **Namespace:** SolidWorks.Interop.sldworks

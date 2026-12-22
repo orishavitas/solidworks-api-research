@@ -1,3 +1,16 @@
+---
+title: "ISwAddin"
+type: api-card
+layer: B
+interface: ISwAddin
+tasks: [sw-addin, add-ins, api-card]
+confidence: high
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # ISwAddin
 
 **Namespace:** SolidWorks.Interop.sldworks

@@ -1,3 +1,15 @@
+---
+title: "Read and Write Custom Properties"
+type: recipe
+layer: B
+tasks: [get-set-custom-properties, set-custom-properties, document-management, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Read and Write Custom Properties
 
 **Difficulty:** Basic

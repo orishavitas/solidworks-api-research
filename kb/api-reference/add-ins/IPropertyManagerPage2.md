@@ -1,3 +1,16 @@
+---
+title: "IPropertyManagerPage2"
+type: api-card
+layer: B
+interface: IPropertyManagerPage2
+tasks: [property-manager-page2, manager-page2, add-ins, api-card]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IPropertyManagerPage2
 
 **Namespace:** SolidWorks.Interop.sldworks

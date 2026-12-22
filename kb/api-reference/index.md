@@ -1,3 +1,15 @@
+---
+title: "API Reference — Navigation"
+type: api-card
+layer: B
+tasks: [index, api-reference, api-card]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # API Reference — Navigation
 
 **16 classes documented** | Synthesized from Phase 2 NotebookLM baseline summaries

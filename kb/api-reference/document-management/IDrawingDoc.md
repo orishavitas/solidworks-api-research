@@ -1,3 +1,16 @@
+---
+title: "IDrawingDoc"
+type: api-card
+layer: B
+interface: IDrawingDoc
+tasks: [drawing-doc, document-management, api-card]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IDrawingDoc
 
 **Namespace:** SolidWorks.Interop.sldworks

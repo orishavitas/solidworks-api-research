@@ -1,3 +1,15 @@
+---
+title: "Connect to SOLIDWORKS from C# Standalone Application"
+type: recipe
+layer: B
+tasks: [connect-csharp-standalone, csharp-standalone, connection-setup, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Connect to SOLIDWORKS from C# Standalone Application
 
 **Difficulty:** Basic

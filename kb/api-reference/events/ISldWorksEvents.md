@@ -1,3 +1,16 @@
+---
+title: "ISldWorksEvents"
+type: api-card
+layer: B
+interface: ISldWorksEvents
+tasks: [sldworks-events, events, api-card]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # ISldWorksEvents
 
 **Namespace:** SolidWorks.Interop.sldworks

@@ -1,3 +1,16 @@
+---
+title: "IFeature"
+type: api-card
+layer: B
+interface: IFeature
+tasks: [feature, features, api-card]
+confidence: high
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IFeature
 
 **Namespace:** SolidWorks.Interop.sldworks

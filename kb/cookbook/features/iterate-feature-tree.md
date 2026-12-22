@@ -1,3 +1,15 @@
+---
+title: "Iterate Through Feature Tree"
+type: recipe
+layer: B
+tasks: [iterate-feature-tree, feature-tree, features, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Iterate Through Feature Tree
 
 **Difficulty:** Basic

@@ -1,3 +1,15 @@
+---
+title: "Generate Drawing Views from 3D Model"
+type: recipe
+layer: B
+tasks: [generate-drawing-views, drawing-views, drawings, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Generate Drawing Views from 3D Model
 
 **Difficulty:** Advanced

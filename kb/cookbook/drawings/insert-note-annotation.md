@@ -1,3 +1,15 @@
+---
+title: "Insert Text Note Annotation on Drawing"
+type: recipe
+layer: B
+tasks: [insert-note-annotation, note-annotation, drawings, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Insert Text Note Annotation on Drawing
 
 **Difficulty:** Intermediate

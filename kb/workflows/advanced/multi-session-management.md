@@ -1,3 +1,15 @@
+---
+title: "Multi-Session SOLIDWORKS Management"
+type: workflow
+layer: B
+tasks: [multi-session-management, session-management, advanced, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Multi-Session SOLIDWORKS Management
 
 **Complexity:** Advanced

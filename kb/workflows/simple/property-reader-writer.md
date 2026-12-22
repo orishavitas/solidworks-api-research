@@ -1,3 +1,15 @@
+---
+title: "Property Reader-Writer"
+type: workflow
+layer: B
+tasks: [property-reader-writer, reader-writer, simple, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Property Reader-Writer
 
 **Complexity:** Simple

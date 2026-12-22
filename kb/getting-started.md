@@ -1,3 +1,15 @@
+---
+title: "Getting Started with SOLIDWORKS API"
+type: guide
+layer: B
+tasks: [getting-started, guide]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Getting Started with SOLIDWORKS API
 
 A practical guide for developers new to SOLIDWORKS API automation. You'll go from zero to running code in under 30 minutes.

@@ -1,0 +1,16 @@
+{
+  "job": "<job name>",
+  "source": "<drawing / photo / chat, with path>",
+  "units": "mm",
+  "dimensions": [
+    {
+      "feature": "<what it sizes>",
+      "value_mm": 0.0,
+      "datum": "<from what: end or centre, which surface>",
+      "tolerance": "<+/- mm, or 'not stated'>",
+      "view": "<drawing sheet/view, or photo>",
+      "certainty": "stated | inferred | unknown"
+    }
+  ],
+  "confirmed_by_user": false
+}

@@ -1,3 +1,15 @@
+---
+title: "Sketch Automation — Create and Constrain Geometry"
+type: recipe
+layer: B
+tasks: [sketch-automation, features, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Sketch Automation — Create and Constrain Geometry
 
 **Difficulty:** Advanced

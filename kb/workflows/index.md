@@ -1,3 +1,15 @@
+---
+title: "Workflows — Navigation"
+type: workflow
+layer: B
+tasks: [index, workflows, workflow]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Workflows — Navigation
 
 **11 workflow guides** across 3 complexity levels

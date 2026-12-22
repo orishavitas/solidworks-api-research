@@ -1,3 +1,15 @@
+---
+title: "VBA Macro Entry Point and Connection Pattern"
+type: recipe
+layer: B
+tasks: [connect-vba-macro, vba-macro, connection-setup, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # VBA Macro Entry Point and Connection Pattern
 
 **Difficulty:** Basic

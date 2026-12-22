@@ -1,3 +1,16 @@
+---
+title: "ICommandManager"
+type: api-card
+layer: B
+interface: ICommandManager
+tasks: [command-manager, add-ins, api-card]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # ICommandManager
 
 **Namespace:** SolidWorks.Interop.sldworks

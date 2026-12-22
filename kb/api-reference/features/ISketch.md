@@ -1,3 +1,16 @@
+---
+title: "ISketch"
+type: api-card
+layer: B
+interface: ISketch
+tasks: [sketch, features, api-card]
+confidence: medium
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # ISketch
 
 **Namespace:** SolidWorks.Interop.sldworks

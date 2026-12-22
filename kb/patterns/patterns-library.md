@@ -1,3 +1,15 @@
+---
+title: "SOLIDWORKS API Patterns Library"
+type: pattern
+layer: B
+tasks: [patterns-library, patterns, pattern]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # SOLIDWORKS API Patterns Library
 
 Quick reference guide for common design patterns used across all SOLIDWORKS automation projects.

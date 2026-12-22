@@ -1,3 +1,15 @@
+---
+title: "Open and Save SOLIDWORKS Documents"
+type: recipe
+layer: B
+tasks: [open-save-document, save-document, document-management, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Open and Save SOLIDWORKS Documents
 
 **Difficulty:** Basic

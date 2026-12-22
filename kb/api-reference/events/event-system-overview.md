@@ -1,3 +1,15 @@
+---
+title: "Event System Overview"
+type: api-card
+layer: B
+tasks: [event-system-overview, system-overview, events, api-card]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Event System Overview
 
 **Namespace:** SolidWorks.Interop.sldworks

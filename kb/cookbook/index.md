@@ -1,3 +1,15 @@
+---
+title: "Cookbook — Recipe Index"
+type: recipe
+layer: B
+tasks: [index, cookbook, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # Cookbook — Recipe Index
 
 **21 recipes** across 6 categories | C# and VBA examples

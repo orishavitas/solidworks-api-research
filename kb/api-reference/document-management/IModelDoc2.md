@@ -1,3 +1,16 @@
+---
+title: "IModelDoc2"
+type: api-card
+layer: B
+interface: IModelDoc2
+tasks: [model-doc2, document-management, api-card]
+confidence: high
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # IModelDoc2
 
 **Namespace:** SolidWorks.Interop.sldworks

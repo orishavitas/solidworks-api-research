@@ -1,5 +1,13 @@
 ﻿# Changelog
 
+## 2026-12-22 - ICM restructure (branch icm-restructure)
+
+- Restructured the repo with the Interpretable Context Methodology (Van Clief & McDermott, arXiv:2603.16021) after the SolidWorks bible review. Entry is now `AGENTS.md` (`CLAUDE.md` is the one-line pointer `@AGENTS.md`); the job pipeline is `stages/01_brief` to `05_promote`; the knowledge base moved from `phase-4-integration/outputs/knowledge-base/` to `kb/` with its own router; factory files live in `_shared/`, starters in `_templates/`, scripts in `_tools/`.
+- Archived the finished v1 research pipeline (phases 1-4, scripts, v1 docs, agentos.json) to `_archive/pipeline-v1/`, including the 60 phase-3 files that duplicated the KB byte for byte. Archived `phase 1/` (older plugin snapshot), handoffs, session notes, the v1 AGENTS.md and CLAUDE.md, and the role stubs.
+- Untracked generated files, build output and run debris (graphify-out, bin/obj, DLL/PDB/EXE, logs, tmp, test-output-*, .superpowers, .playwright-mcp); they remain on disk and are now gitignored.
+- Fixed the 4 broken KB links and relinked the moved KB index pages. Full old-to-new map with ICM roles and referrers: `_meta/icm-migration-map.csv`.
+- Held: `solidworks-plugin/` keeps its name and `docs/plugin ref docs/` stays in place, because the add-in hard-codes the sheet-format path and is registered from its current folder. Both move together with a rebuild, re-registration and the smoke tests.
+
 ## 2026-11-02 - SwClaudeReview Batch Material Assignment
 
 - Added `Batch Assign Materials`, a recursive assembly/subassembly part scan with saved-part opening, unique part/configuration de-duplication, configuration custom-property and matching drawing-note sources, and exact installed-database resolution.

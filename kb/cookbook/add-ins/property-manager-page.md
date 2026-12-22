@@ -1,3 +1,15 @@
+---
+title: "PropertyManager Page — Full Example"
+type: recipe
+layer: B
+tasks: [property-manager-page, manager-page, add-ins, recipe]
+confidence: unknown
+sw_checked: none
+verified_sw2021: false
+status: unverified
+compiles_csharp5: unknown
+---
+
 # PropertyManager Page — Full Example
 
 **Difficulty:** Advanced
