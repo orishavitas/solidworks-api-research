@@ -5,7 +5,7 @@ One job: hold what is known about the SolidWorks 2021 API, so a build step loads
 ## How to read it
 1. Layer A (always): `_shared/rules.md`. Not in this folder; load it first.
 2. Layer B (by task): find the card in `_index.md` (verified first), then grep the one heading you need (Signature, Parameters, Example, Pitfalls). Never load a whole folder.
-3. Layer C (evidence): `verified/` cards and the add-in source in `solidworks-plugin/SwClaudeReview/src/`, when a claim needs checking.
+3. Layer C (evidence): `verified/` cards and the retired add-in's source in `_archive/addin-swclaudereview/SwClaudeReview/src/` (compiled against 29.5; several features confirmed live), when a claim needs checking.
 4. Not in the shelf: check the interop DLL or the official API help, then record what you found as a card.
 
 ## What is here

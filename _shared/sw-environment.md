@@ -2,7 +2,7 @@
 
 | Item | Value |
 |---|---|
-| SolidWorks | 2021 SP5.1, interop 29.5.1.1. Source: `solidworks-plugin/PLAN.md:74` (`29.5.1.0001`). Confirm with `swApp.RevisionNumber()` (expect `29.5...`) |
+| SolidWorks | 2021 SP5.1, interop 29.5.1.1. Source: `_archive/addin-swclaudereview/PLAN.md:74` (`29.5.1.0001`). Confirm with `swApp.RevisionNumber()` (expect `29.5...`) |
 | Interop DLLs | `C:\Program Files\SOLIDWORKS Corp\SOLIDWORKS\api\redist\` : `SolidWorks.Interop.sldworks.dll`, `.swconst.dll`, `.swpublished.dll` (add-ins) |
 | Default compiler | `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe` (C# 5 only) |
 | Alternative | Roslyn `csc.exe` / MSBuild (VS or Build Tools) |

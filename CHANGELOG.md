@@ -1,5 +1,10 @@
 ﻿# Changelog
 
+## 2026-12-22 - SwClaudeReview add-in retired
+
+- Ori retired the SwClaudeReview add-in: Claude Code driving the running SolidWorks through `stages/` and the solidworks-api-driver skill replaces it. Its tracked source, tests, docs and `docs/plugin ref docs/` moved to `_archive/addin-swclaudereview/`; the code stays as layer C evidence of calls that compile against interop 29.5.
+- Untracked build output (`solidworks-plugin/**/bin`, `obj`) was left where it is, so the registered DLL still loads until it is unregistered: untick Claude Review in SolidWorks Tools > Add-ins, then run (admin) `RegAsm.exe /u /codebase solidworks-plugin\SwClaudeReview\bin\Release\SwClaudeReview.dll`; after that the leftover `solidworks-plugin/` folder can be deleted.
+
 ## 2026-12-22 - ICM restructure (branch icm-restructure)
 
 - Restructured the repo with the Interpretable Context Methodology (Van Clief & McDermott, arXiv:2603.16021) after the SolidWorks bible review. Entry is now `AGENTS.md` (`CLAUDE.md` is the one-line pointer `@AGENTS.md`); the job pipeline is `stages/01_brief` to `05_promote`; the knowledge base moved from `phase-4-integration/outputs/knowledge-base/` to `kb/` with its own router; factory files live in `_shared/`, starters in `_templates/`, scripts in `_tools/`.
