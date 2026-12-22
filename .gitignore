@@ -2,3 +2,22 @@
 # local only
 .claude/settings.local.json
 CANOPY/
+
+# ICM restructure: generated, build output, run debris (files stay on disk)
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.log
+graphify-out/
+test-output-*/
+tmp/
+logs/
+.superpowers/
+.playwright-mcp/
+# job run artifacts: keep only check.md and summary.md
+stages/*/output/**
+!stages/*/output/**/
+!stages/*/output/**/check.md
+!stages/*/output/**/summary.md
